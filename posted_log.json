@@ -1,26 +1,6 @@
 {
-  "count": 264,
+  "count": 265,
   "posts": [
-    {
-      "at": "2026-11-08 20:32",
-      "topic": "서울에서 3시간, 사람 없는 조용한 여행지를 찾는 사람들에게",
-      "hook": "compare",
-      "cta": "recommend",
-      "text": "가평 대신 갔다가 주차장에서 괜히 불안해짐\n\n11월 첫 주에 서울에서 차로 3시간 걸려 갔는데, 무료 주차 50대 자리가 절반도 안 차 있어서 우리만 잘못 온 줄 알았음 ㅋㅋ 마이산 단풍 끝물을 보는데도 줄 설 일이 없었음 🍁 내려와서는 호텔 앞 잔디밭 장작 사우나에서 몸 데웠는데 22시 마감까지 느긋했음 🔥 난 단풍은 사람 많은 데서 보면 뒤통수만 남는다고 봄. 마이산이랑 사우나 사진은 인스타 @hongsamhotel 가면 있음\n서울 근교 한적한 곳 너만 아는 데 지역명 한 단어만\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 290,
-      "images": [
-        "68.png",
-        "47.png",
-        "79.jpg"
-      ],
-      "post_id": "18156924685578369",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Dfep6O3EU8X",
-      "views": 18,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": "ig_hotel"
-    },
     {
       "at": "2026-11-09 08:31",
       "topic": "호캉스 대신 별멍, 진안고원의 밤하늘",
@@ -1015,9 +995,9 @@
       ],
       "post_id": "18100341476135388",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgKbe7em2Yv",
-      "views": 165,
+      "views": 166,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": "ig_hotel"
     },
@@ -1035,7 +1015,7 @@
       ],
       "post_id": "18183969211442656",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgLtz4rHBIC",
-      "views": 165,
+      "views": 166,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1055,7 +1035,7 @@
       ],
       "post_id": "18233508682331617",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgMQH3hANHq",
-      "views": 145,
+      "views": 146,
       "replies": 0,
       "views_final": false,
       "slot": 2,
@@ -1075,7 +1055,7 @@
       ],
       "post_id": "18101967314390646",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgNAM_Dkfxr",
-      "views": 79,
+      "views": 81,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1095,7 +1075,7 @@
       ],
       "post_id": "17908666416600574",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgOSlr3oEl4",
-      "views": 195,
+      "views": 201,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1115,7 +1095,7 @@
       ],
       "post_id": "18225486778343255",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgO08LWgI3S",
-      "views": 89,
+      "views": 94,
       "replies": 0,
       "views_final": false,
       "slot": 2,
@@ -1135,7 +1115,7 @@
       ],
       "post_id": "18117711836332672",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgPk_ZPoHaS",
-      "views": 318,
+      "views": 327,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1155,7 +1135,7 @@
       ],
       "post_id": "18385329577232857",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgQ3YXmFmqs",
-      "views": 3318,
+      "views": 6045,
       "replies": 1,
       "views_final": false,
       "slot": 1,
@@ -1175,7 +1155,7 @@
       ],
       "post_id": "18094303367228151",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgRZuIAkU5A",
-      "views": 26,
+      "views": 34,
       "replies": 0,
       "views_final": false,
       "slot": 2,
@@ -1195,16 +1175,36 @@
       ],
       "post_id": "18220251976361147",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgSJyB0FMir",
-      "views": null,
-      "replies": null,
+      "views": 200,
+      "replies": 0,
       "views_final": false,
       "slot": 3,
       "cross": "ig_hotel"
+    },
+    {
+      "at": "2026-11-29 08:31",
+      "topic": "서울에서 3시간, 사람 없는 조용한 여행지를 찾는 사람들에게",
+      "hook": "insider",
+      "cta": "ab",
+      "text": "11월 말에 사람 없는 데 찾는 사람만 아는 팁 푼다\n\n서울에서 차로 3시간 내려가 홍삼빌호텔에 짐 던지고, 해 진 뒤에 호텔 앞 잔디밭 장작 사우나에 들어갔음 ㅋㅋ 단풍 지고 첫눈 오기 전이라 그런지 밤엔 나 말곤 아무도 없었고, 어두운 마이산 실루엣 보면서 몸 데우다 나오니까 찬 공기가 그렇게 좋을 수가 없었음 🌙 예약순에 22시 마감이라 늦으면 못 하니까 도착하면 시간부터 잡아둬. 난 사우나는 낮보다 밤이 두 배 낫다고 봄.\n사우나는 A 낮 B 밤, 너네는? A/B로만\n#홍삼빌호텔 #진안여행 #마이산",
+      "len": 285,
+      "images": [
+        "40.png",
+        "69.png",
+        "breakfast.png"
+      ],
+      "post_id": "17920691520522102",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DgTcLqIHDfE",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 1,
+      "cross": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-11-28 20:30"
+    "checked_at": "2026-11-29 08:30"
   }
 }
