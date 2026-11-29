@@ -268,7 +268,7 @@ def generate_caption(topic, slot, cta_type, cta_text, cfg, log, fmt="캐러셀")
 {question_rule}
    아래 중 하나 이상을 자연스럽게 녹일 것:
    - 순간(퇴근 후 / 주말 낮술 / 홈파티 / 선물 / 캠핑 / 비 오는 날)
-   - 스토리(100년 양조장, 진안 성수면, 진안의 순수한 물, 3대째, 국산 딸기, 2025 우리술품평회 저도수탁주 부문 최우수상, 2026 K-라이스페스타 저도수탁주 부문 우수상)
+   - 스토리(100년 양조장, 진안 성수면, 진안의 순수한 물, 3대째, 국산 딸기, 2025 우리술품평회 저도수탁주 부문 최우수상, 2026 K-라이스페스타 품평회 우리술 저도발효주 부문 최우수상)
    - 정보(6도, 750ml, 페어링 음식, 차갑게 마시는 법, 냉장 보관)
 4) 빈 줄
 5) CTA 한 줄 — 반드시 아래 문장을 거의 그대로, 캡션 마지막 문장으로 단독 배치:
@@ -784,12 +784,102 @@ def update_github_secret(new_token):
 
 
 # ─────────────────────────────────────────────
+# 7. 특집 게시물 (수상 소식 등 — 사람이 미리 써둔 글·지정 사진을 그대로 발행)
+#    seongsu_instagram_special.json 의 queue 에 넣어두면, 다음 회차부터 한 회차에 1건씩
+#    일반 자동 글 대신 먼저 나갑니다. 발행한 id 는 로그의 special_done 에 기록되어 재발행되지 않습니다.
+#    특집 발행이 실패하면 그 회차는 평소처럼 일반 글이 나가고, 특집은 다음 회차에 다시 시도합니다.
+# ─────────────────────────────────────────────
+SPECIAL_FILE = "seongsu_instagram_special.json"
+SPECIAL_IMAGE_DIR = "images_sungsu_special"   # 인스타 규격(정사각형 JPG)으로 미리 변환해 둔 사진
+
+
+def pick_special(log):
+    if not os.path.exists(SPECIAL_FILE):
+        return None
+    try:
+        with open(SPECIAL_FILE, encoding="utf-8") as f:
+            queue = json.load(f).get("queue", [])
+    except Exception as e:
+        print(f"⚠️ {SPECIAL_FILE} 를 읽지 못해 특집을 건너뜁니다: {e}")
+        return None
+    done = set(log.get("special_done", []))
+    now = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
+    for item in queue:
+        if item.get("id") and item["id"] not in done and item.get("not_before", "") <= now:
+            return item
+    return None
+
+
+def post_special(item, slot, log, cfg):
+    caption = (item.get("caption") or "").strip()
+    images = item.get("images") or []
+    if len(HASHTAG_RE.sub("", caption).strip()) < 30 or len(caption) > 2200:
+        raise RuntimeError("특집 캡션 길이가 맞지 않습니다 (30~2,200자).")
+    if len(HASHTAG_RE.findall(caption)) > MAX_HASHTAGS:
+        raise RuntimeError("특집 캡션 해시태그가 30개를 넘습니다.")
+    if not 2 <= len(images) <= 10:
+        raise RuntimeError("특집 사진은 2~10장이어야 합니다.")
+    for name in images:
+        if not os.path.isfile(os.path.join(SPECIAL_IMAGE_DIR, name)):
+            raise RuntimeError(f"특집 사진이 없습니다: {SPECIAL_IMAGE_DIR}/{name}")
+    urls = [
+        f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/{SPECIAL_IMAGE_DIR}/{urllib.parse.quote(n)}"
+        for n in images
+    ]
+    print(f"⭐ 특집 게시물 [{item['id']}] {item.get('title', '')}")
+    print(f"✍️ 캡션 ({len(caption)}자):\n{caption}\n")
+    print(f"🖼️ 지정 사진: {images}")
+    if DRY_RUN:
+        print("🧪 DRY_RUN=1 → 게시하지 않고 종료")
+        return
+
+    post_id = post_to_instagram(caption, urls)
+    print(f"🚀 특집 게시 완료! media id = {post_id}")
+    # 여기부터는 게시가 끝난 상태 — 기록부터 저장해 같은 특집이 두 번 나가지 않게 한다
+    log["count"] += 1
+    log.setdefault("special_done", []).append(item["id"])
+    log["posts"].append({
+        "at": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
+        "slot": slot,
+        "topic": "[특집] " + item.get("title", item["id"]),
+        "cta_type": item.get("cta_type", "댓글"),
+        "text": caption,
+        "images": images,
+        "format": "carousel",
+        "post_id": post_id,
+        "special_id": item["id"],
+    })
+    log["posts"] = log["posts"][-30:]
+    with open(LOG_FILE, "w", encoding="utf-8") as f:
+        json.dump(log, f, ensure_ascii=False, indent=2)
+
+    time.sleep(5)
+    post_fixed_comment(post_id, cfg.get("fixed_comment", ""))
+    update_github_secret(refresh_token_if_needed())
+
+
+# ─────────────────────────────────────────────
 # 메인
 # ─────────────────────────────────────────────
 def main():
     log = load_log()
     cfg = load_cfg()
     slot = current_slot()
+
+    special = pick_special(log)
+    if special:
+        done_before = len(log.get("special_done", []))
+        try:
+            post_special(special, slot, log, cfg)
+            return
+        except Exception as e:
+            if len(log.get("special_done", [])) > done_before:
+                # 게시·기록은 끝났고 뒷정리(댓글·토큰)에서만 문제 → 일반 글을 또 올리지 않는다
+                print(f"⚠️ 특집 게시 후 뒷정리 중 오류 (게시는 완료): {e}")
+                return
+            print(f"⚠️ 특집 게시 실패 → 이번 회차는 일반 글로 진행, 특집은 다음 회차에 재시도: {e}")
+            log = load_log()
+
     topic = pick_topic(cfg, log)
     cta_type, cta_text = pick_cta(cfg, log)
     print(f"📌 회차 {log['count']+1} | 슬롯 {slot} | 주제: {topic}")
