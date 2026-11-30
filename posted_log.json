@@ -1,26 +1,6 @@
 {
-  "count": 270,
+  "count": 271,
   "posts": [
-    {
-      "at": "2026-11-11 08:31",
-      "topic": "객실 창으로 마이산 보며 멍때리기",
-      "hook": "compare",
-      "cta": "recommend",
-      "text": "바다멍만 알던 내가 산멍에 진 이유\n\n11월 둘째 주 평일에 마이산 뷰 객실에서 1박 했는데, 창가에 의자 당겨 앉아서 40분을 아무것도 안 하고 봄 ㅋㅋ 말 귀처럼 솟은 봉우리가 해 질 때 색이 계속 바뀌어서 폰 볼 틈이 없었음 🌄 뷰 객실은 43실 중 14실뿐이라 예약할 때 그것만 확인하면 됨. 난 바다멍은 10분이면 질리는데 산멍은 오래 간다고 봄 ☕\n멍때리기 좋은 풍경 바다 산 도시 중 하나만\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 243,
-      "images": [
-        "18.png",
-        "26.png",
-        "12.png"
-      ],
-      "post_id": "18102654320382618",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DflF3-kDq_U",
-      "views": 14,
-      "replies": 0,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-11-11 13:31",
       "topic": "마이산 탑사 돌탑, 사진이랑 실물이 다른 이유",
@@ -1017,7 +997,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgPk_ZPoHaS",
       "views": 333,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": "ig_hotel"
     },
@@ -1035,7 +1015,7 @@
       ],
       "post_id": "18385329577232857",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgQ3YXmFmqs",
-      "views": 6111,
+      "views": 6112,
       "replies": 1,
       "views_final": false,
       "slot": 1,
@@ -1095,7 +1075,7 @@
       ],
       "post_id": "17920691520522102",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgTcLqIHDfE",
-      "views": 3949,
+      "views": 3952,
       "replies": 2,
       "views_final": false,
       "slot": 1,
@@ -1115,7 +1095,7 @@
       ],
       "post_id": "17958899295282676",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgT-ihDEU3M",
-      "views": 396,
+      "views": 397,
       "replies": 0,
       "views_final": false,
       "slot": 2,
@@ -1135,7 +1115,7 @@
       ],
       "post_id": "17983115619121467",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgUulkrkVtM",
-      "views": 445,
+      "views": 446,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1155,7 +1135,7 @@
       ],
       "post_id": "17965240917000371",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgWA-ZkiS3b",
-      "views": 494,
+      "views": 509,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1175,7 +1155,7 @@
       ],
       "post_id": "18374289412243601",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgWjTxbl5EX",
-      "views": 196,
+      "views": 200,
       "replies": 0,
       "views_final": false,
       "slot": 2,
@@ -1195,16 +1175,36 @@
       ],
       "post_id": "18481275196113653",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgXTX7Uljhr",
+      "views": 202,
+      "replies": 0,
+      "views_final": false,
+      "slot": 3,
+      "cross": null
+    },
+    {
+      "at": "2026-12-01 08:31",
+      "topic": "객실 창으로 마이산 보며 멍때리기",
+      "hook": "number",
+      "cta": "number",
+      "text": "체크인하고 창문 앞에 앉았다가 95분이 사라짐\n\n12월 첫 주 평일에 혼자 내려가서 마이산 뷰 객실에 들어가자마자 의자를 창 쪽으로 돌려 앉았는데, 마이산이 창에 꽉 차서 폰 볼 생각이 안 들었음 ㅋㅋ 정신 차려보니 95분이 지났고 믹스커피는 이미 식어 있었음 ☕ 홍삼빌호텔 마이산 뷰 객실은 43실 중 14실뿐이라 예약할 때 뷰 객실인지 꼭 확인해. 난 호캉스는 나가서 노는 것보다 창 앞에 앉아 있는 게 본전 뽑는 거라고 봄.\n너네 폰 안 보고 멍때리는 시간 하루 몇 분? 숫자만\n#홍삼빌호텔 #진안여행 #마이산",
+      "len": 288,
+      "images": [
+        "41.png",
+        "55.png",
+        "19.png"
+      ],
+      "post_id": "17992255296091791",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DgYlxTJgMLS",
       "views": null,
       "replies": null,
       "views_final": false,
-      "slot": 3,
+      "slot": 1,
       "cross": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-11-30 20:30"
+    "checked_at": "2026-12-01 08:30"
   }
 }
