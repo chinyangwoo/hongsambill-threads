@@ -1,9 +1,16 @@
 {
- "updated": "2026-11-30 08:44",
+ "updated": "2026-11-30 12:42",
  "average_rating": "4.7",
- "total_review_count": "261",
- "count": 261,
+ "total_review_count": "262",
+ "count": 262,
  "reviews": [
+  {
+   "id": "AbFvOqmr1OgzDGRmt0v6n0IfOP0aMC8p6MH-XwC9TMebLuBECAcvQvbqZIjx2YbRFajconpZpaMxsA",
+   "stars": 5,
+   "text": "룸컨디션 깨끗하고, 매니저님도 아주 친절합니다. 객실창밖으로 마니산도 보이고, 밤에는 야외사우나에서 군고구마도 먹으며 재밌게보내구.",
+   "created": "2026-11-30",
+   "replied": false
+  },
   {
    "id": "AbFvOqlHiFCXxUkqF6kh0wMC21kNLHmirhjWyOiQaPsg8NYwPa0D3apvxT_-6IVEgISKXMdaoo07nA",
    "stars": 5,
