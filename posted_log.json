@@ -1,26 +1,6 @@
 {
-  "count": 271,
+  "count": 272,
   "posts": [
-    {
-      "at": "2026-11-11 13:31",
-      "topic": "마이산 탑사 돌탑, 사진이랑 실물이 다른 이유",
-      "hook": "fail",
-      "cta": "handsup",
-      "text": "사진만 믿고 30분 컷으로 잡은 게 내 최대 실수였음\n\n11월 둘째 주 평일에 전주역 KTX 내려서 차로 45분 와서 마이산 탑사부터 갔는데, 사진으론 돌탑이 아담해 보여서 금방 보겠다 싶었음 ㅋㅋ 근데 실물은 말 귀처럼 솟은 봉우리 바로 밑에 탑이 붙어 있어서 올려다보는 순간 스케일이 달라짐 🏔️ 결국 1시간 넘게 서 있었고, 호텔이 마이산 도보권이라 다음 날 아침에 한 번 더 감. 난 탑사는 사진 찍는 곳이 아니라 올려다보는 곳이라고 봄 🍁\n사진 보고 갔다가 실물에 당황해본 사람 손\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 292,
-      "images": [
-        "33.png",
-        "35.png",
-        "hotel.png"
-      ],
-      "post_id": "17929417914432321",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DfloMVIFOs4",
-      "views": 15,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": null
-    },
     {
       "at": "2026-11-11 20:31",
       "topic": "제주·강원 대신 진안을 고른 이유",
@@ -1017,7 +997,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgQ3YXmFmqs",
       "views": 6112,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null
     },
@@ -1095,7 +1075,7 @@
       ],
       "post_id": "17958899295282676",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgT-ihDEU3M",
-      "views": 397,
+      "views": 398,
       "replies": 0,
       "views_final": false,
       "slot": 2,
@@ -1115,7 +1095,7 @@
       ],
       "post_id": "17983115619121467",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgUulkrkVtM",
-      "views": 446,
+      "views": 447,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1135,7 +1115,7 @@
       ],
       "post_id": "17965240917000371",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgWA-ZkiS3b",
-      "views": 509,
+      "views": 510,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1155,7 +1135,7 @@
       ],
       "post_id": "18374289412243601",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgWjTxbl5EX",
-      "views": 200,
+      "views": 201,
       "replies": 0,
       "views_final": false,
       "slot": 2,
@@ -1175,7 +1155,7 @@
       ],
       "post_id": "18481275196113653",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgXTX7Uljhr",
-      "views": 202,
+      "views": 204,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1195,16 +1175,36 @@
       ],
       "post_id": "17992255296091791",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgYlxTJgMLS",
+      "views": 135,
+      "replies": 0,
+      "views_final": false,
+      "slot": 1,
+      "cross": null
+    },
+    {
+      "at": "2026-12-01 13:31",
+      "topic": "마이산 탑사 돌탑, 사진이랑 실물이 다른 이유",
+      "hook": "compare",
+      "cta": "recommend",
+      "text": "설악산 대신 간 곳, 사진이랑 실물이 왜 다른지 알겠더라\n\n12월 첫 주 평일에 홍삼빌호텔 무료 주차장에 차 세워두고 걸어서 탑사까지 갔는데, 사진으로 본 돌탑은 그냥 작고 아담해 보였거든 ㅋㅋ 근데 막상 앞에 서니까 돌이 하나하나 삐뚤게 얹혀 있는 게 보여서 고개 젖히고 8분을 서 있었음 🪨 사진엔 뒤에 솟은 암봉이 안 담겨서 크기가 하나도 안 느껴짐. 난 이런 덴 사진 많이 보고 가는 것보다 아무것도 안 보고 가는 게 낫다고 봄.\n사진이랑 실물 제일 달랐던 여행지 하나만 알려줘\n#홍삼빌호텔 #진안여행 #마이산",
+      "len": 289,
+      "images": [
+        "70.png",
+        "hotel.png",
+        "42.png"
+      ],
+      "post_id": "18117564383175264",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DgZIG-5DhpC",
       "views": null,
       "replies": null,
       "views_final": false,
-      "slot": 1,
+      "slot": 2,
       "cross": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-01 08:30"
+    "checked_at": "2026-12-01 13:30"
   }
 }
