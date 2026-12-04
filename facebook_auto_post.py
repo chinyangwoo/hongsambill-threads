@@ -554,7 +554,8 @@ def git_push_cache(names):
 
 
 def pick_images(cfg, log):
-    files = list_drive_images(cfg["drive_folder_id"])
+    import drive_images
+    files = list_drive_images(drive_images.resolve_folder(cfg, GDRIVE_API_KEY, IMAGE_COUNT))
     if len(files) < IMAGE_COUNT:
         raise RuntimeError(f"Drive 폴더에 이미지가 {len(files)}장뿐입니다 (최소 {IMAGE_COUNT}장).")
     recent = {n for p in log["posts"][-4:] for n in p.get("images", [])}

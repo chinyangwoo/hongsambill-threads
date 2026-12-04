@@ -36,7 +36,7 @@ jobs:
           python-version: "3.12"
 
       - name: 의존성 설치
-        run: pip install pynacl
+        run: pip install pynacl pillow
 
       - name: 스레드 포스팅 실행
         env:
@@ -44,6 +44,7 @@ jobs:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
           GH_PAT: ${{ secrets.GH_PAT }}
+          GDRIVE_API_KEY: ${{ secrets.GDRIVE_API_KEY }}   # 드라이브 공유 폴더 사진 읽기용
           SLOT: ${{ inputs.slot }}
           SNS_WRITE_SECRET: ${{ secrets.SNS_WRITE_SECRET }}
         run: python threads_auto_post.py

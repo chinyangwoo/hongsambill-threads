@@ -154,7 +154,9 @@ def generate_post(review, cfg):
 # 3. Drive 사진 1장 → JPG → 공개 URL
 # ─────────────────────────────────────────────
 def pick_image(cfg):
-    q = f"'{cfg['drive_folder_id']}' in parents and trashed = false and mimeType contains 'image/'"
+    import drive_images
+    folder_id = drive_images.resolve_folder(cfg, GDRIVE_API_KEY, 1)
+    q = f"'{folder_id}' in parents and trashed = false and mimeType contains 'image/'"
     params = {"q": q, "fields": "files(id,name)", "pageSize": 1000, "key": GDRIVE_API_KEY}
     files = http_json(f"{DRIVE_API}/files?{urllib.parse.urlencode(params)}").get("files", [])
     if not files:

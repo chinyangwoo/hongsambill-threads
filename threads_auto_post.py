@@ -608,7 +608,17 @@ def generate_post(topic, cfg, log, hook, cta, ctx=None):
 # ─────────────────────────────────────────────
 # 4. 랜덤 이미지 3장 → 공개 URL
 # ─────────────────────────────────────────────
-def pick_images():
+def pick_images(cfg=None):
+    # 1순위: 구글 드라이브 공유 폴더 (topics.json 의 drive_folder_id). 대표님이 폴더에 사진을 넣고 빼면 그대로 반영된다.
+    # 폴더를 못 읽으면(공유 해제·3장 미만·네트워크) 아래 예전 방식(저장소 images/ 폴더)으로 발행한다.
+    folder_id = (cfg or {}).get("drive_folder_id")
+    api_key = os.environ.get("GDRIVE_API_KEY")
+    if folder_id and api_key:
+        try:
+            import drive_images
+            return drive_images.pick(folder_id, api_key, REPO, BRANCH, "threads_cache", IMAGE_COUNT)
+        except Exception as e:
+            print("⚠️ 드라이브 폴더 사진 사용 실패 → images/ 폴더로 대체: " + str(e)[:200])
     files = [
         f for f in os.listdir(IMAGE_DIR)
         if os.path.splitext(f)[1].lower() in IMAGE_EXTS
@@ -768,7 +778,7 @@ def main():
     print("\n최종 글 (" + str(len(text)) + "자):\n" + text + "\n")
 
     # 4) 이미지 + 게시
-    chosen, urls = pick_images()
+    chosen, urls = pick_images(cfg)
     print("선택된 이미지: " + str(chosen))
     post_id = post_to_threads(text, urls)
     print("게시 완료! post id = " + str(post_id))
