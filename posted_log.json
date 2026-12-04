@@ -1,26 +1,6 @@
 {
-  "count": 281,
+  "count": 282,
   "posts": [
-    {
-      "at": "2026-11-14 20:32",
-      "topic": "고기만 사 오면 되는 항아리바베큐, 진안 흑돼지 구워 먹는 저녁",
-      "hook": "compare",
-      "cta": "recommend",
-      "text": "맛집 웨이팅 걸어놓고 먹던 저녁, 이번엔 안 했음\n\n11월 둘째 주 평일에 셋이 진안 가서 가는 길에 정육점 들러 흑돼지 1.2kg 사 갔음 🔥 호텔 바베큐장은 이용이 무료인데 고기는 직접 챙겨야 해서 그것만 하면 됨. 항아리바베큐 뚜껑 열 때 올라오는 김에 다 같이 말없어짐 ㅋㅋ 줄 설 일도, 예약 시간에 쫓길 일도 없어서 난 흑돼지는 식당보다 직접 굽는 쪽이 맞다고 봄\n고기 구울 때 곁들이는 거 딱 하나만 적어줘\n#홍삼빌호텔 #진안여행 #진안가볼만한곳",
-      "len": 256,
-      "images": [
-        "49.png",
-        "38.png",
-        "66.png"
-      ],
-      "post_id": "18140685355746498",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DfuGq6GEVU6",
-      "views": 14,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": null
-    },
     {
       "at": "2026-11-15 08:31",
       "topic": "객실 창으로 마이산 보며 멍때리기",
@@ -1017,7 +997,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgZIG-5DhpC",
       "views": 33,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": null
     },
@@ -1115,7 +1095,7 @@
       ],
       "post_id": "18119186162123246",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgdvXWnj93I",
-      "views": 2627,
+      "views": 2637,
       "replies": 1,
       "views_final": false,
       "slot": 1,
@@ -1135,7 +1115,7 @@
       ],
       "post_id": "17998771118995040",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgeRsPVDp4X",
-      "views": 87,
+      "views": 88,
       "replies": 0,
       "views_final": false,
       "slot": 2,
@@ -1155,7 +1135,7 @@
       ],
       "post_id": "18120092258271527",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgfBxhoG6TF",
-      "views": 618,
+      "views": 622,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1175,7 +1155,7 @@
       ],
       "post_id": "17995870752117656",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DggUKPbidZV",
-      "views": 653,
+      "views": 703,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1195,16 +1175,36 @@
       ],
       "post_id": "18131336906487721",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgg2idaDY-x",
+      "views": 361,
+      "replies": 0,
+      "views_final": false,
+      "slot": 2,
+      "cross": null
+    },
+    {
+      "at": "2026-12-04 20:31",
+      "topic": "고기만 사 오면 되는 항아리바베큐, 진안 흑돼지 구워 먹는 저녁",
+      "hook": "compare",
+      "cta": "blank",
+      "text": "제주 흑돼지 웨이팅에 지쳐서 이번엔 딴 데로 갔는데\n12월 첫 주에 홍삼빌호텔 바베큐장(16~22시, 이용 무료)을 쓰려고 근처 정육점에서 진안 흑돼지만 사 들고 감 ㅋㅋ 숯 4인분 2만원 사서 항아리바베큐에 넣고 찬바람 맞으며 기다리다 뚜껑 열었는데 올라오는 김이 진짜 반칙이었음 🔥 집게도 빌려줘서 내가 한 건 고기 사 온 것뿐임. 근데 고기는 식당보다 직접 구워야 두 배 맛있다는 생각은 안 바뀜.\n고기 구울 때 제일 먼저 올리는 거: ___ 한 단어로\n#홍삼빌호텔 #진안여행 #마이산",
+      "len": 274,
+      "images": [
+        "40.png",
+        "21.png",
+        "56.png"
+      ],
+      "post_id": "17904834768387169",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DghmjrwkTJb",
       "views": null,
       "replies": null,
       "views_final": false,
-      "slot": 2,
+      "slot": 3,
       "cross": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-04 13:30"
+    "checked_at": "2026-12-04 20:30"
   }
 }
