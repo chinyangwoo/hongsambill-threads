@@ -487,7 +487,49 @@ def git_push_cache(names):
     time.sleep(10)   # raw URL 반영 대기
 
 
+DRIVE_KEEP_DIR = os.path.join(IMAGE_DIR, "drive")   # 드라이브 사진의 영구 사본 (블로그 글은 사진 주소가 계속 살아 있어야 함)
+
+
+def pick_images_from_drive():
+    """구글 드라이브 '호텔블로그 사진' 폴더(topics.json 의 drive_folder_id)에서 3장.
+    SNS용은 캐시 폴더에, 블로그용은 images/drive/ 에 영구 보관한다. 실패하면 예외 → 예전 images/ 방식."""
+    import drive_images
+    api_key = os.environ["GDRIVE_API_KEY"]
+    with open("topics.json", encoding="utf-8") as fp:
+        folder_id = json.load(fp)["drive_folder_id"]
+    files = drive_images.list_images(folder_id, api_key)
+    if len(files) < IMAGE_COUNT:
+        raise RuntimeError(f"드라이브 폴더에서 사진을 {len(files)}장만 읽음")
+    picked = random.sample(files, IMAGE_COUNT)
+
+    os.makedirs(CACHE_DIR, exist_ok=True)
+    os.makedirs(DRIVE_KEEP_DIR, exist_ok=True)
+    prune_cache()
+    stamp = datetime.now(KST).strftime("%Y%m%d_%H%M")
+    names, urls, chosen = [], [], []
+    for i, f in enumerate(picked, 1):
+        jpg = to_sns_jpg(drive_images._download(f["id"], api_key))
+        name = f"{stamp}_{i}.jpg"
+        with open(os.path.join(CACHE_DIR, name), "wb") as fp:
+            fp.write(jpg)
+        keep = os.path.join(DRIVE_KEEP_DIR, f["id"] + ".jpg")
+        with open(keep, "wb") as fp:
+            fp.write(jpg)
+        names.append(name)
+        urls.append(f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/{CACHE_DIR}/{name}")
+        chosen.append("drive/" + f["id"] + ".jpg")      # BLOG_IMAGE_BASE 뒤에 붙는 경로
+        print(f"   {f['name']} → {name} ({len(jpg)//1024} KB)")
+    subprocess.run(["git", "add", "-A", DRIVE_KEEP_DIR], check=True)
+    git_push_cache(names)
+    return chosen, urls
+
+
 def pick_images():
+    if os.environ.get("GDRIVE_API_KEY"):
+        try:
+            return pick_images_from_drive()
+        except Exception as e:
+            print("⚠️ 드라이브 폴더 사진 사용 실패 → images/ 폴더로 대체: " + str(e)[:200])
     files = [
         f for f in os.listdir(IMAGE_DIR)
         if os.path.splitext(f)[1].lower() in IMAGE_EXTS
