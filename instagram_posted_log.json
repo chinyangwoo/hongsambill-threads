@@ -1,19 +1,6 @@
 {
-  "count": 269,
+  "count": 270,
   "posts": [
-    {
-      "at": "2026-11-25 07:31",
-      "topic": "짐 풀자마자 개가 먼저 뻗은 이유 — 반려견 동반 1박 타임라인",
-      "text": "",
-      "images": [
-        "43.png",
-        "48.png",
-        "3.png"
-      ],
-      "post_id": "18646233022016240",
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-11-25 12:31",
       "topic": "총지배견 천둥이가 손님 캐리어에 올라타 안 내려온 날 — 근무태만 고발하는 톤으로",
@@ -389,6 +376,20 @@
       ],
       "post_id": "17966335287249676",
       "slot": 3,
+      "cross": "threads_hotel"
+    },
+    {
+      "at": "2026-12-05 07:31",
+      "topic": "딸기막걸리 처음 마셔본 사람들 반응 모음 (성수주조장)",
+      "text": "",
+      "images": [
+        "KakaoTalk_261120_123048_01.jpg",
+        "33.png",
+        "KakaoTalk_261120_123048_11.jpg"
+      ],
+      "post_id": "17935625073427559",
+      "permalink": "https://www.instagram.com/p/DgiyF6jIQZM/",
+      "slot": 1,
       "cross": "threads_hotel"
     }
   ]
