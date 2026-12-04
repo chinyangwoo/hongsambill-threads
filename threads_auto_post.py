@@ -351,58 +351,145 @@ def pick_cta(log, cfg):
 # ─────────────────────────────────────────────
 # 3. 글 생성 + 품질 검증
 # ─────────────────────────────────────────────
-def build_system_prompt(cfg, hook, cta, ctx=None):
-    cta_samples = " / ".join(cta.get("samples", []))
-    L = cfg["length"]
-    hashtags = " ".join(cfg["hashtags"])
-    banned = ", ".join(cfg["banned_phrases"])
-    samples = " / ".join(hook["samples"])
+# ── 2026-12-04 개편: '사람이 쓴 글'로 ──────────────────────────────
+# 예전 글은 매번 같은 뼈대(첫 줄 → "서울에서 3시간…ㅋㅋ" → "난 ~라고 봄" → 댓글 유도 한 줄 → 해시태그 3개)라
+# 기계가 쓴 티가 났다. 이제는 ① 호텔에서 일하는 사람의 시점으로 ② 회차마다 글의 모양을 바꾸고
+# ③ 최근 글에서 되풀이된 말버릇을 자동으로 막고 ④ 이 계정에서 실제로 잘 된/묻힌 첫 줄을 참고시킨다.
+DEFAULT_SHAPES = [
+    {"id": "ssul", "weight": 1, "min": 110, "max": 260, "max_lines": 4,
+     "rule": "짧은 썰. 첫 줄 한 방 → 빈 줄 → 본문 한 덩어리. 정리·교훈 없이 끝낸다."},
+]
+ASK_RATE = 0.45          # 썰·목록·한 줄 글이 질문으로 끝날 확률 (나머지는 그냥 끝낸다)
+TAG_RATE = 0.5           # 해시태그 1개를 붙일 확률 (나머지는 태그 없음)
+EMOJI_RATE = 0.35        # 이모지 1개를 허용할 확률
+LAUGH_RATE = 0.35        # 'ㅋㅋ'를 허용할 확률
+EMOJI_RE = re.compile("[\U0001F300-\U0001FAFF☀-➿⬀-⯿]")
+TAG_LINE_RE = re.compile(r"(#[^\s#]+\s*)+")
 
-    return (
-        "당신은 대한민국 스레드(Threads)에서 조회수가 터지는 글을 쓰는 20대 SNS 크리에이터입니다.\n"
-        "전북 진안군 마이산 근처의 '" + cfg["brand_name"] + "'을 홍보하는 글을 씁니다.\n\n"
-        "호텔 기본 정보:\n" + cfg["brand_info"] + "\n\n"
-        "【이번 글의 훅 유형 — 반드시 이 방식으로만 시작】\n"
-        "유형: " + hook["name"] + "\n"
-        "규칙: " + hook["rule"] + "\n"
-        "느낌 예시(그대로 베끼지 말고 톤만 참고): " + samples + "\n\n"
-        "【첫 줄 규칙 — 가장 중요】\n"
-        "- 스레드는 첫 줄만 미리보기로 보인다. 첫 줄에서 손가락을 멈추게 못 하면 조회수는 0이다.\n"
-        "- 첫 줄은 공백 포함 " + str(L["first_line_max"]) + "자 이내, 한 문장.\n"
-        "- 첫 줄에 장소명·호텔명·해시태그를 넣지 말 것. 정보가 아니라 '감정·궁금증'을 던진다.\n"
-        "- 첫 줄은 결론을 말하지 말고, 결론을 궁금하게 만든 채로 끊는다.\n\n"
-        "【전체 구조】\n"
-        "1) 첫 줄: 위 훅 유형대로 한 방.\n"
-        "2) 본문: 훅에서 던진 궁금증을 실제 경험담으로 풀어준다. 구체적인 장면 하나, 구체적인 숫자 하나는 꼭 넣는다.\n"
-        "3) 댓글 유도 문장 1개 — 본문과 줄을 바꿔서 따로 한 줄로 쓴다 (아래 【댓글 유도】 참고).\n"
-        "4) 맨 마지막 줄에 해시태그 2~3개. 후보: " + hashtags + "\n\n"
-        "【댓글 유도 — 조회수만큼 중요하다. 댓글이 달려야 글이 퍼진다】\n"
-        "- 이번 회차 방식: " + cta["name"] + "\n"
-        "- 규칙: " + cta["rule"] + "\n"
-        "- 느낌 예시(그대로 베끼지 말고 이 글 내용에 맞게 새로 쓸 것): " + cta_samples + "\n"
-        "- 읽는 사람이 '지금 그 자리에서', '자기 경험이나 취향으로', '1초 안에' 답할 수 있어야 한다.\n"
-        "- 읽는 사람이 이 장소에 가봤다거나 오늘 뭘 했다고 가정하는 질문 금지 (예: '오늘 별 보면서 떠오른 단어' X).\n"
-        "- '어떠세요', '어때?', '궁금하다', '의견 남겨줘' 처럼 막연한 질문 금지. 선택지나 답 형식을 정해준다.\n"
-        "- 공백 포함 50자 이내, 반말, 존댓말 금지.\n"
-        "- 본문 끝에 일부러 한 가지를 말하지 않고 남겨두거나, 갈릴 만한 내 의견을 하나 넣으면 댓글이 더 달린다.\n\n"
-        "【분량 — 반드시 지킬 것】\n"
-        "- 공백 포함 " + str(L["min"]) + "자 이상 " + str(L["max"]) + "자 이내. 짧고 빠르게 읽히는 게 핵심이다.\n"
-        "- 곁가지 설명, 미사여구, 마무리 인사 전부 삭제하고 알맹이만 남긴다.\n\n"
-        "【편집 규칙 — 광고 티 제거】\n"
-        "- 문장마다 줄바꿈하는 광고식 편집 절대 금지. 사람이 폰으로 쭉 쓴 글처럼 보여야 한다.\n"
-        "- 줄바꿈은 이야기 흐름이 바뀔 때만. 빈 줄은 글 전체에서 최대 1번.\n"
-        "- 해시태그 줄 포함해서 전체가 2~4덩어리로만 보이게 한다.\n\n"
-        "【말투】\n"
-        "- 친구한테 카톡 보내듯 편한 반말. 구어체 허용(근데, 아 그리고, ㄹㅇ, 진짜).\n"
-        "- 유행어는 1~2개까지만. 도배하면 오히려 없어 보인다.\n"
-        "- 이모지 1~2개.\n\n"
-        "【절대 금지】\n"
-        "- 다음 표현 사용 금지: " + banned + "\n"
-        "- 과장 광고, 노골적인 예약 유도, 존댓말 공지 톤\n"
-        "- 최근 게시글과 비슷한 소재·문장·훅·마무리 반복\n"
-        "- 본문 외의 설명, 따옴표, 머리말 출력 금지. 게시글 본문만 출력한다."
-        + ("\n\n" + sns_calendar.prompt_block(ctx) if ctx else "")
+
+def pick_shape(log, cfg):
+    shapes = cfg.get("shapes") or DEFAULT_SHAPES
+    last = [p.get("shape") for p in log["posts"][-1:]]          # 직전 글과 같은 모양은 피한다
+    pool = [s for s in shapes if s["id"] not in last] or shapes
+    return random.choices(pool, weights=[s.get("weight", 1) for s in pool], k=1)[0]
+
+
+def pick_style(log, cfg, shape, cta):
+    """이번 글의 겉모습(질문으로 끝낼지, 태그·이모지·ㅋㅋ를 쓸지)을 코드가 정한다 → 글마다 달라진다."""
+    recent = [p.get("text") or "" for p in log["posts"][-3:]]
+    tag = None
+    if cfg.get("hashtags") and random.random() < TAG_RATE:
+        tag = cfg["hashtags"][log["count"] % len(cfg["hashtags"])]
+    return {
+        "ask": shape["id"] == "ask" or random.random() < ASK_RATE,
+        "cta": cta,
+        "tag": tag,
+        "emoji": random.random() < EMOJI_RATE and not all(EMOJI_RE.search(t) for t in recent if t),
+        "laugh": random.random() < LAUGH_RATE and not any("ㅋㅋ" in t for t in recent),
+    }
+
+
+def _body_words(text):
+    lines = [ln for ln in text.split("\n") if not TAG_LINE_RE.fullmatch(ln.strip())]
+    return re.sub(r"[^\w\s]", " ", " ".join(lines)).split()
+
+
+def overused_phrases(log, window=12, min_posts=3, top=12):
+    """최근 글 여러 편에 똑같이 나온 두 단어 묶음 = 말버릇. (표현, 나온 글 수) 목록."""
+    count = {}
+    for p in log["posts"][-window:]:
+        w = _body_words(p.get("text") or "")
+        for bg in set(zip(w, w[1:])):
+            count[bg] = count.get(bg, 0) + 1
+    hits = sorted(((n, " ".join(bg)) for bg, n in count.items() if n >= min_posts), reverse=True)
+    return [(phrase, n) for n, phrase in hits[:top]]
+
+
+def first_line_board(log, k=5):
+    """이 계정에서 실제로 조회수가 높았던/낮았던 첫 줄."""
+    rows = [(p["views"], (p.get("text") or "").split("\n")[0].strip())
+            for p in log["posts"] if isinstance(p.get("views"), int) and p.get("text")]
+    if len(rows) < 2 * k:
+        return [], []
+    rows.sort(reverse=True)
+    return rows[:k], rows[-k:]
+
+
+def build_system_prompt(cfg, hook, shape, style, log, ctx=None):
+    top, bottom = first_line_board(log)
+    overused = overused_phrases(log)
+    cta = style["cta"]
+
+    s = (
+        "당신은 전북 진안 마이산 앞 '" + cfg["brand_name"] + "'에서 일하는 직원입니다.\n"
+        "호텔 스레드 계정(@hongsamhotel)에, 일하다 틈날 때 폰으로 글을 올립니다. "
+        "마케터가 아니라 매일 손님을 맞고 마이산을 보는 사람입니다.\n\n"
+        "기본 정보:\n" + cfg["brand_info"] + "\n\n"
+        "【시점 — 가장 먼저 지킬 것】\n"
+        "- '호텔에서 일하는 사람'의 눈으로만 쓴다. 손님인 척, 여행 다녀온 사람인 척하지 않는다.\n"
+        "- 쓸 수 있는 것: 일하면서 늘 보는 장면(체크인 풍경, 손님들이 자주 묻는 것·자주 놓치는 것, 천둥이와 크루, "
+        "사우나·바베큐장 준비, 계절 따라 바뀌는 마이산), 직원이라 아는 요령, 직원의 솔직한 생각.\n"
+        "- 지어내지 않는다: 특정 손님의 사연이나 대사, '어제·오늘 있었던' 구체적인 사건, 통계처럼 보이는 숫자"
+        "(예: 10명 중 7명), 오늘의 날씨·눈·단풍 실황. 대신 '~하는 손님이 많음', '보통', '겨울엔'처럼 늘 있는 일로 쓴다.\n"
+        "- 숫자·가격·시간은 아래 사실 원장에 있는 것만 쓴다.\n\n"
+        "【사람이 쓴 글처럼 — 이게 이 글의 전부다】\n"
+        "- 하고 싶은 말은 하나만. 여러 장점을 한 글에 담지 않는다.\n"
+        "- 문장 길이를 들쭉날쭉하게. 짧은 문장 뒤에 긴 문장, 가끔 덜 끝난 문장.\n"
+        "- 끝을 정리하지 않는다. 교훈·한 줄 요약·의견 선언으로 마무리하지 말고 그냥 끝낸다.\n"
+        "- 형용사 대신 물건·시각·소리 같은 사소한 디테일 하나.\n"
+        "- 자랑보다 투덜거림·자기 농담·머쓱함이 사람 같다.\n"
+        "- 'A가 아니라 B' 같은 대칭 문장, 세 개씩 나열하는 버릇, 매끈한 광고 문장은 기계 티가 난다.\n"
+        "- 호텔 이름은 굳이 안 써도 된다(계정이 이미 호텔이다). 쓰더라도 한 번, '우리 호텔'이 더 자연스럽다.\n\n"
+        "【첫 줄 — 미리보기에는 첫 줄만 보인다】\n"
+        "- 유형: " + hook["name"] + "\n"
+        "- 규칙: " + hook["rule"] + "\n"
+        "- 느낌 예시(베끼지 말 것): " + " / ".join(hook["samples"]) + "\n"
+        "- 공백 포함 " + str(cfg["length"]["first_line_max"]) + "자 이내 한 문장. 해시태그·호텔 이름 금지.\n"
+        "- 뜬구름(멍때리기, 조용함, 아는 사람만 아는…) 말고 눈에 그려지는 장면이나 누구나 겪은 짜증을 건드린다.\n"
+        "- 결론을 다 말하지 않는다. 다음 줄을 눌러 보고 싶게 끊는다.\n"
     )
+    if top:
+        s += ("- 이 계정에서 실제로 조회수가 높았던 첫 줄 (예전 글이라 손님 시점이다 — 시점은 따라 하지 말고, "
+              "왜 멈춰 읽었을지만 참고):\n")
+        s += "".join("    · " + t + " (" + str(v) + "회)\n" for v, t in top)
+        s += "- 반대로 묻힌 첫 줄 (이런 식은 피한다):\n"
+        s += "".join("    · " + t + " (" + str(v) + "회)\n" for v, t in bottom)
+
+    s += (
+        "\n【이번 글의 모양 — " + shape["id"] + "】\n"
+        "- " + shape["rule"] + "\n"
+        "- 분량: 공백 포함 " + str(shape["min"]) + "~" + str(shape["max"]) + "자. 내용이 있는 줄은 "
+        + str(shape["max_lines"]) + "줄 이내.\n\n"
+        "【끝맺음】\n"
+    )
+    if shape["id"] == "ask":
+        s += "- 글 자체가 질문이다. 마지막 문장은 물음표(?)로 끝낸다.\n"
+    elif style["ask"] and cta:
+        s += ("- 이번 글은 마지막 문장을 읽는 사람에게 던지는 질문으로, 물음표(?)로 끝낸다. 방식: " + cta["name"] + " — " + cta["rule"] + "\n"
+              "- 느낌 예시(베끼지 말 것): " + " / ".join(cta.get("samples", [])) + "\n"
+              "- 따로 떼어 쓴 '댓글 유도 문구'가 아니라 하던 말의 연장이어야 한다. 답 형식을 지시하지 않는다"
+              "(‘A/B로만’, ‘숫자만’, ‘태그해’ 금지). 진안에 와본 적 없는 사람도 답할 수 있어야 한다.\n")
+    else:
+        s += "- 이번 글은 질문 없이 그냥 끝낸다. 댓글·태그·저장을 부탁하지 않는다.\n"
+
+    s += (
+        "\n【말투】\n"
+        "- 스레드식 편한 반말(~함, ~임, ~인데, ~더라 를 섞어서). 존댓말·공지 톤 금지.\n"
+        "- " + ("'ㅋㅋ'는 정말 웃긴 대목에 한 번만 가능." if style["laugh"] else "이번 글에는 'ㅋㅋ'를 쓰지 않는다.") + "\n"
+        "- " + ("이모지는 많아야 1개." if style["emoji"] else "이번 글에는 이모지를 쓰지 않는다.") + "\n"
+        "- " + ("맨 마지막 줄에 해시태그 " + style["tag"] + " 하나만 붙인다. 다른 태그 금지."
+                if style["tag"] else "이번 글에는 해시태그를 붙이지 않는다.") + "\n\n"
+        "【절대 금지】\n"
+        "- 이 표현들: " + ", ".join(cfg["banned_phrases"] + cfg.get("ai_tells", [])) + "\n"
+        "- 건강·숙면·홍삼 효능 같은 효과 표현, 과장 광고, 예약 유도\n"
+    )
+    if overused:
+        s += ("- 최근 글에서 되풀이된 말버릇(이번엔 쓰지 않는다): "
+              + ", ".join("'" + ph + "'" for ph, _ in overused) + "\n")
+    s += "- 본문 외의 설명·따옴표·머리말. 게시글 본문만 출력한다."
+    if ctx:
+        s += "\n\n" + sns_calendar.prompt_block(ctx, position_hint="본문 중간이나 끝, 하던 말에 이어서")
+    return s
 
 
 def call_claude(system, user):
@@ -465,73 +552,76 @@ def call_claude(system, user):
     return text
 
 
-CTA_VAGUE = ["어떠세요", "어때요", "어떨까", "궁금하다", "궁금함", "의견 남겨", "생각 남겨", "여러분"]
-CTA_ASSUME = ["오늘 ", "다녀온 사람", "가본 사람만", "묵어본"]
-CTA_CUES = ["?", "골라", "고름", "A/B", "1번", "2번", "번호", "숫자", "ㅇㅇ", "손", "태그",
-            "알려", "한 단어", "___", "반박", "아니라는", "댓글", "한 명", "하나만", "말해"]
-
-
-def cta_problems(chunks):
-    """해시태그 줄 바로 앞 줄 = 댓글 유도 문장. 규칙에 맞는지 검사한다."""
-    body = [ln.strip() for ln in chunks if not re.fullmatch(r"(#[^\s#]+\s*)+", ln.strip())]
-    if len(body) < 2:
-        return ["댓글 유도 문장이 본문과 따로 한 줄로 없음"]
-    cta = body[-1]
-    probs = []
-    if len(cta) > 60:
-        probs.append("댓글 유도 문장이 본문에 붙어 있거나 김 (" + str(len(cta)) + "자) — 따로 한 줄, 50자 이내")
-    if "#" in cta:
-        probs.append("댓글 유도 문장에 해시태그가 섞임")
-    for w in CTA_VAGUE:
-        if w in cta:
-            probs.append("댓글 유도가 막연함: " + w)
-    for w in CTA_ASSUME:
-        if w in cta:
-            probs.append("댓글 유도가 읽는 사람이 이미 가봤다/오늘 했다고 가정함: " + w.strip())
-    if not any(c in cta for c in CTA_CUES):
-        probs.append("댓글 유도 문장에 답하는 방법(질문·선택지·손·태그 등)이 없음")
-    return probs
-
-
-def validate(text, cfg, ctx=None):
+def validate(text, cfg, ctx=None, shape=None, style=None, log=None):
     """글이 규칙을 지켰는지 검사. 통과하면 빈 리스트, 아니면 문제 목록을 돌려준다."""
     L = cfg["length"]
+    shape = shape or {"id": "ssul", "min": L["min"], "max": L["max"], "max_lines": 4}
+    style = style or {"ask": False, "tag": None, "emoji": True, "laugh": True}
     problems = []
 
     if not text:
         return ["빈 글"]
 
-    if len(text) > L["max"]:
-        problems.append("너무 김 (" + str(len(text)) + "자 > " + str(L["max"]) + "자)")
-    if len(text) < L["min"]:
-        problems.append("너무 짧음 (" + str(len(text)) + "자 < " + str(L["min"]) + "자)")
+    if len(text) > shape["max"]:
+        problems.append("너무 김 (" + str(len(text)) + "자 > " + str(shape["max"]) + "자)")
+    if len(text) < shape["min"]:
+        problems.append("너무 짧음 (" + str(len(text)) + "자 < " + str(shape["min"]) + "자)")
 
-    lines = [ln for ln in text.split("\n")]
-    first = lines[0].strip()
-    if len(first) > L["first_line_max"]:
-        problems.append("첫 줄이 김 (" + str(len(first)) + "자)")
-    if first.startswith("#") or "#" in first:
-        problems.append("첫 줄에 해시태그")
-
-    # 빈 줄(연속 개행) 최대 1번
-    blank = len(re.findall(r"\n\s*\n", text))
-    if blank > 1:
-        problems.append("빈 줄 " + str(blank) + "개 (최대 1개)")
-
-    # 내용이 있는 줄 = 덩어리 수. 해시태그 줄 포함 4줄 이내
+    lines = text.split("\n")
     chunks = [ln for ln in lines if ln.strip()]
-    if len(chunks) > 4:
-        problems.append("줄 덩어리 " + str(len(chunks)) + "개 (최대 4개) — 광고식 편집")
+    body = [ln.strip() for ln in chunks if not TAG_LINE_RE.fullmatch(ln.strip())]
+    first = lines[0].strip()
+    if "#" in first:
+        problems.append("첫 줄에 해시태그")
+    if len(body) > 1 and len(first) > L["first_line_max"]:
+        problems.append("첫 줄이 김 (" + str(len(first)) + "자, " + str(L["first_line_max"]) + "자 이내)")
+    if cfg["brand_name"] in first:
+        problems.append("첫 줄에 호텔 이름")
+    if len(body) > shape["max_lines"]:
+        problems.append("줄이 " + str(len(body)) + "개 (최대 " + str(shape["max_lines"]) + "개) — 문장마다 줄바꿈하지 말 것")
+    if len(re.findall(r"\n\s*\n", text)) > 2:
+        problems.append("빈 줄이 너무 많음")
 
     for bad in cfg["banned_phrases"]:
         if bad in text:
-            problems.append("금지 표현 사용: " + bad)
-
-    problems += cta_problems(chunks)
+            problems.append("금지 표현: " + bad)
+    for bad in cfg.get("ai_tells", []):
+        if bad in text:
+            problems.append("기계 티 나는 표현: '" + bad.strip() + "' — 다른 말로")
+    for bad in cfg.get("guest_voice", []):
+        if bad in text:
+            problems.append("손님인 척하는 표현: '" + bad.strip() + "' — 호텔에서 일하는 사람 시점으로")
+    if re.search(r"(습니다|세요|해요|이에요|예요)[\s.!?~]*(\n|$)", text):
+        problems.append("존댓말 문장이 있음 — 반말로")
 
     tags = re.findall(r"#[^\s#]+", text)
-    if len(tags) < 2 or len(tags) > 3:
-        problems.append("해시태그 " + str(len(tags)) + "개 (2~3개여야 함)")
+    if style["tag"]:
+        if tags != [style["tag"]]:
+            problems.append("해시태그는 맨 끝에 " + style["tag"] + " 하나만")
+    elif tags:
+        problems.append("이번 글은 해시태그 없이")
+    n_emoji = len(EMOJI_RE.findall(text))
+    if n_emoji > (1 if style["emoji"] else 0):
+        problems.append("이모지 " + str(n_emoji) + "개 — " + ("1개까지만" if style["emoji"] else "이번 글은 이모지 없이"))
+    if "ㅋㅋ" in text and not style["laugh"]:
+        problems.append("이번 글은 'ㅋㅋ' 없이")
+    if text.count("ㅋㅋ") > 1:
+        problems.append("'ㅋㅋ'가 두 번 이상")
+
+    last = body[-1] if body else ""
+    if style["ask"] and "?" not in last:
+        problems.append("마지막 문장이 읽는 사람에게 던지는 질문이 아님")
+    if not style["ask"] and re.search(r"댓글|태그|저장", last):
+        problems.append("이번 글은 댓글·태그·저장을 부탁하지 않고 끝낸다")
+
+    if log:
+        mine = " ".join(_body_words(text))
+        for ph, n in overused_phrases(log, min_posts=4, top=8):
+            if ph in mine:
+                problems.append("최근 글 " + str(n) + "편에 나온 말버릇: '" + ph + "' — 다른 말로")
+        firsts = [(p.get("text") or "").split("\n")[0].strip() for p in log["posts"][-30:]]
+        if first in firsts:
+            problems.append("예전 글과 첫 줄이 같음")
 
     if text.startswith('"') or text.startswith("'"):
         problems.append("따옴표로 시작")
@@ -540,16 +630,17 @@ def validate(text, cfg, ctx=None):
     return problems
 
 
-def generate_post(topic, cfg, log, hook, cta, ctx=None):
-    # 과거에 빈 글로 기록된 회차는 참고 목록에서 뺀다
-    recent = [p["text"] for p in log["posts"][-8:] if p.get("text")][-6:]
-    recent_block = "\n---\n".join(recent) if recent else "(없음)"
+def generate_post(topic, cfg, log, hook, shape, style, ctx=None):
+    # 예전 글 전문을 보여주면 그 뼈대를 따라 쓰게 된다 → 겹침 방지용으로 첫 줄만 보여준다
+    firsts = [(p.get("text") or "").split("\n")[0].strip() for p in log["posts"][-10:] if p.get("text")]
+    recent_block = "\n".join("- " + f for f in firsts) if firsts else "(없음)"
 
-    system = build_system_prompt(cfg, hook, cta, ctx)
+    system = build_system_prompt(cfg, hook, shape, style, log, ctx)
     base_user = (
-        "오늘의 소재: " + topic + "\n\n"
-        "최근 게시글 (이것과 겹치지 않게):\n" + recent_block + "\n\n"
-        "위 소재로 스레드 게시글 본문만 출력해 주세요."
+        "오늘 쓸 거리: " + topic + "\n"
+        "(쓸 거리는 출발점일 뿐이다. 거기서 가장 사소하고 구체적인 한 조각만 골라 쓴다.)\n\n"
+        "최근에 올린 글의 첫 줄 (소재·말투·문장 틀이 겹치지 않게):\n" + recent_block + "\n\n"
+        "스레드 게시글 본문만 출력해 주세요."
     )
 
     best = None
@@ -573,7 +664,7 @@ def generate_post(topic, cfg, log, hook, cta, ctx=None):
             continue
 
         attempt += 1
-        problems = validate(text, cfg, ctx)
+        problems = validate(text, cfg, ctx, shape, style, log)
         print("생성 " + str(attempt) + "회차: " + str(len(text)) + "자, 문제 " + str(len(problems)) + "건")
         if not problems:
             return text
@@ -673,6 +764,46 @@ def post_to_threads(text, image_urls):
 
 
 # ─────────────────────────────────────────────
+# 5-1. 스레드 → 인스타: 내 글에 답글로 오늘 인스타 글 주소를 단다 (2026-12-04)
+#      본문에 계정 이름을 넣으면 광고 티가 나서, 사람들이 하듯 답글로 잇는다. 하루 한 번(2회차).
+# ─────────────────────────────────────────────
+IG_REPLY_SLOT = 2
+IG_REPLY_LINES = [
+    "사진은 인스타에 더 올려둠 {url}",
+    "오늘 올린 사진은 여기 {url}",
+    "사진 더 보고 싶으면 인스타로 {url}",
+    "인스타엔 사진 위주로 올리는 중 {url}",
+]
+
+
+def reply_instagram_link(post_id, slot):
+    if slot != IG_REPLY_SLOT:
+        return None
+    ig = sns_calendar.latest_post("ig_hotel", today_only=True)
+    if not ig or not ig.get("permalink"):
+        print("오늘 인스타 글 주소가 없어 답글 생략")
+        return None
+    try:
+        time.sleep(20)                       # 방금 올린 글이 자리 잡을 시간
+        res = http_json(THREADS_API + "/" + USER_ID + "/threads", {
+            "media_type": "TEXT",
+            "text": random.choice(IG_REPLY_LINES).format(url=ig["permalink"]),
+            "reply_to_id": post_id,
+            "access_token": ACCESS_TOKEN,
+        })
+        time.sleep(5)
+        res = http_json(THREADS_API + "/" + USER_ID + "/threads_publish", {
+            "creation_id": res["id"],
+            "access_token": ACCESS_TOKEN,
+        })
+        print("인스타 연결 답글 등록: " + str(res.get("id")))
+        return res.get("id")
+    except Exception as e:
+        print("인스타 연결 답글 실패 (게시는 완료됨): " + str(e)[:200])
+        return None
+
+
+# ─────────────────────────────────────────────
 # 6. 토큰 자동 갱신
 # ─────────────────────────────────────────────
 def refresh_token_if_needed():
@@ -754,16 +885,22 @@ def main():
 
     # 1-1) SNS 창고에서 이번 주 테마·사실 원장·교차 유도 대상 읽기 (못 읽으면 None → 예전처럼)
     slot = sns_calendar.resolve_slot()
-    ctx = sns_calendar.load_context("threads_hotel", slot)
+    ctx = sns_calendar.attach_partner(sns_calendar.load_context("threads_hotel", slot))
 
     # 2) 이번 회차 재료 선택
     topic = pick_topic(log, cfg)
     hook, reason, stats = pick_hook(log, cfg)
     cta, cta_reason, cstats = pick_cta(log, cfg)
+    shape = pick_shape(log, cfg)
+    style = pick_style(log, cfg, shape, cta)
+    if not style["ask"] or shape["id"] == "ask":
+        cta = None                           # 질문으로 끝내지 않는 글·질문 글은 댓글 유도 방식을 기록하지 않는다
 
     print("이번 회차 소재: " + topic)
     print("이번 회차 훅: " + hook["name"] + " [" + hook["id"] + "] — 선택근거: " + reason)
-    print("이번 회차 댓글유도: " + cta["name"] + " [" + cta["id"] + "] — 선택근거: " + cta_reason)
+    print("이번 회차 모양: " + shape["id"] + " / 질문으로 끝냄: " + str(style["ask"]) + " / 태그: " + str(style["tag"])
+          + " / 이모지: " + str(style["emoji"]) + " / ㅋㅋ: " + str(style["laugh"]))
+    print("이번 회차 댓글유도: " + ((cta["name"] + " [" + cta["id"] + "] — 선택근거: " + cta_reason) if cta else "없음"))
     print("훅별 성적표 (표본수 / 평균조회수):")
     for h in cfg["hook_types"]:
         s = stats[h["id"]]
@@ -774,7 +911,7 @@ def main():
         print("  - " + c["id"].ljust(9) + " n=" + str(s["n"]) + " avg=" + str(round(s["avg"], 2)))
 
     # 3) 글 생성
-    text = generate_post(topic, cfg, log, hook, cta, ctx)
+    text = generate_post(topic, cfg, log, hook, shape, style, ctx)
     print("\n최종 글 (" + str(len(text)) + "자):\n" + text + "\n")
 
     # 4) 이미지 + 게시
@@ -792,13 +929,18 @@ def main():
     except Exception as e:
         print("게시글 주소 확인 실패: " + str(e)[:200])
 
+    # 4-1) 스레드 → 인스타 연결 답글 (하루 한 번)
+    ig_reply = reply_instagram_link(post_id, slot)
+
     # 5) 로그 저장
     log["count"] += 1
     log["posts"].append({
         "at": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
         "topic": topic,
         "hook": hook["id"],
-        "cta": cta["id"],
+        "cta": cta["id"] if cta else None,
+        "shape": shape["id"],
+        "voice": "staff",
         "text": text,
         "len": len(text),
         "images": chosen,
@@ -809,6 +951,7 @@ def main():
         "views_final": False,
         "slot": slot,
         "cross": ctx["cross"]["target"] if (ctx and ctx.get("cross")) else None,
+        "ig_reply": ig_reply,
     })
     log["posts"] = log["posts"][-60:]
     with open(LOG_FILE, "w", encoding="utf-8") as f:

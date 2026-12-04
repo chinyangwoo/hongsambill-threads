@@ -162,6 +162,43 @@ def load_context(channel, slot=None, today=None):
 
 
 # ─────────────────────────────────────────────
+# 1-1. 짝 글 — 가리키는 계정에 '실제로' 올라가 있는 최근 글 (2026-12-04)
+#      "거기에 써놨음" 이라고 해놓고 그런 글이 없는 일을 막는다.
+# ─────────────────────────────────────────────
+PARTNER_LOG = {"ig_hotel": "instagram_posted_log.json", "threads_hotel": "posted_log.json"}
+
+
+def latest_post(channel, base_dir=".", today_only=False, today=None):
+    """같은 저장소의 발행 기록에서 그 계정의 가장 최근 글을 읽는다. 없으면 None."""
+    name = PARTNER_LOG.get(channel)
+    if not name:
+        return None
+    try:
+        with open(os.path.join(base_dir, name), encoding="utf-8") as f:
+            posts = [p for p in json.load(f).get("posts", []) if p.get("text") and p.get("post_id")]
+    except Exception:
+        return None
+    if not posts:
+        return None
+    p = posts[-1]
+    day = (today or datetime.now(KST).date()).isoformat()
+    if today_only and not str(p.get("at", "")).startswith(day):
+        return None
+    lines = [ln.strip() for ln in p["text"].split("\n") if ln.strip() and not ln.strip().startswith("#")]
+    return {"channel": channel, "at": p.get("at"), "topic": p.get("topic"),
+            "first_line": (lines[0] if lines else "")[:80],
+            "last_line": (lines[-1] if len(lines) > 1 else "")[:80],
+            "permalink": p.get("permalink"), "post_id": p.get("post_id")}
+
+
+def attach_partner(ctx, base_dir="."):
+    """교차 유도 대상이 같은 저장소에 기록이 있는 계정이면, 그 계정의 실제 최근 글을 문맥에 붙인다."""
+    if ctx and ctx.get("cross"):
+        ctx["partner"] = latest_post(ctx["cross"]["target"], base_dir)
+    return ctx
+
+
+# ─────────────────────────────────────────────
 # 2. 프롬프트 덩어리
 # ─────────────────────────────────────────────
 def prompt_block(ctx, position_hint=None):
@@ -195,9 +232,21 @@ def prompt_block(ctx, position_hint=None):
             "【교차 유도 — 이 글에서 반드시 한 번】",
             "- 글 안에서 \"" + c["handle"] + "\" 를 정확히 한 번 언급한다. 거기에 있는 것: " + c["there"] + ".",
             "- 위치: " + pos + ", 본문 흐름 안에 한 문장으로.",
+            "- 지어내지 마라: 그 계정에 없는 글·없는 이야기를 '거기 써놨다'고 하지 않는다. 아래 '실제 글'이 있으면 그것만, 없으면 그 계정에 늘 있는 것만 말한다.",
+        ]
+        pt = ctx.get("partner")
+        if pt and pt.get("first_line"):
+            lines.append("- 그 계정에 실제로 올라가 있는 최근 글: 첫 줄 «" + pt["first_line"] + "»"
+                         + (" / 끝 줄 «" + pt["last_line"] + "»" if pt.get("last_line") else "")
+                         + ". 이 글을 가리키려면 내용을 바꾸지 말고 있는 그대로 가리킨다 (예: 거기서 이 얘기로 댓글 받는 중, 그때 사진은 거기 있음).")
+        lines += [
             "- 시간에 묶지 마라: \"방금\", \"오늘 아침\" 금지. \"이번 주\", \"가면 있음\"처럼 며칠 뒤 읽어도 맞게.",
             "- 안내문 톤 금지: \"자세한 내용은 ○○ 참고\" 같은 문장은 쓰지 않는다.",
-            "- 광고 티 없이. 예: \"이 사진 찍은 날 천둥이가 한 짓은 " + c["platform"] + "(" + c["at"] + ")에 써놨음\" 같은 톤.",
+            "- 광고 티 없이, 지나가는 말처럼. 예: \"" + {
+                "ig_hotel": "사진은 인스타 @hongsamhotel 에 더 있음",
+                "threads_hotel": "이 얘기 댓글은 스레드 @hongsamhotel 에서 받는 중",
+                "threads_sauna": "사우나 가격이랑 구성은 스레드 @jinan.sauna 에 있음",
+            }[c["target"]] + "\" 같은 톤.",
         ]
         exclude = [a for a in set(AT.values()) if a != c["at"]]
         if exclude:

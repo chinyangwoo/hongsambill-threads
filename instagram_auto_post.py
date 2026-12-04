@@ -379,6 +379,37 @@ def post_fixed_comment(media_id, text):
         return None
 
 
+def fetch_permalink(media_id):
+    """방금 올린 글의 주소. 스레드 쪽에서 '사진은 인스타에' 답글을 달 때 쓴다 (2026-12-04)."""
+    try:
+        q = urllib.parse.urlencode({"fields": "permalink", "access_token": ACCESS_TOKEN})
+        res = http_json(f"{IG_API}/{media_id}?{q}")
+        print(f"▶ 게시글 주소: {res.get('permalink')}")
+        return res.get("permalink")
+    except Exception as e:
+        print(f"⚠️ 게시글 주소 확인 실패 (게시는 완료됨): {e}")
+        return None
+
+
+THREADS_COMMENT_SLOT = 3   # 인스타 → 스레드 연결 댓글은 하루 한 번(저녁 글)
+THREADS_COMMENT_LINES = [
+    "글로 쓴 얘기는 스레드에 있음 → {url}",
+    "사진 말고 글은 스레드에 올리는 중 → {url}",
+    "호텔 일하는 사람 얘기는 스레드에서 → {url}",
+]
+
+
+def post_threads_link_comment(media_id, slot):
+    """오늘 스레드에 실제로 올라간 글의 주소를 댓글로 단다. 없는 글을 가리키지 않는다."""
+    if slot != THREADS_COMMENT_SLOT:
+        return None
+    th = sns_calendar.latest_post("threads_hotel", today_only=True)
+    if not th or not th.get("permalink"):
+        print("오늘 스레드 글 주소가 없어 연결 댓글 생략")
+        return None
+    return post_fixed_comment(media_id, random.choice(THREADS_COMMENT_LINES).format(url=th["permalink"]))
+
+
 # ─────────────────────────────────────────────
 # 5. 토큰 자동 갱신 (60일 만료 → 40일마다 갱신)
 # ─────────────────────────────────────────────
@@ -454,7 +485,7 @@ def main():
     print(f"📌 이번 회차 주제: {topic}")
 
     slot = sns_calendar.resolve_slot()
-    ctx = sns_calendar.load_context("ig_hotel", slot)
+    ctx = sns_calendar.attach_partner(sns_calendar.load_context("ig_hotel", slot))
     caption = generate_caption(topic, cfg, log, ctx)
     print(f"✍️ 생성된 캡션 ({len(caption)}자):\n{caption}\n")
 
@@ -466,6 +497,8 @@ def main():
     print(f"🚀 게시 완료! media id = {post_id}")
     time.sleep(5)
     post_fixed_comment(post_id, cfg.get("fixed_comment", ""))
+    permalink = fetch_permalink(post_id)
+    post_threads_link_comment(post_id, slot)
     sns_calendar.log_cross("ig_hotel", post_id, None, slot, ctx, caption)
 
     log["count"] += 1
@@ -475,6 +508,7 @@ def main():
         "text": caption,
         "images": chosen,
         "post_id": post_id,
+        "permalink": permalink,
         "slot": slot,
         "cross": ctx["cross"]["target"] if (ctx and ctx.get("cross")) else None,
     })
