@@ -175,7 +175,7 @@ def latest_post(channel, base_dir=".", today_only=False, today=None):
         return None
     try:
         with open(os.path.join(base_dir, name), encoding="utf-8") as f:
-            posts = [p for p in json.load(f).get("posts", []) if p.get("text") and p.get("post_id")]
+            posts = [p for p in json.load(f).get("posts", []) if p.get("post_id")]
     except Exception:
         return None
     if not posts:
@@ -184,7 +184,7 @@ def latest_post(channel, base_dir=".", today_only=False, today=None):
     day = (today or datetime.now(KST).date()).isoformat()
     if today_only and not str(p.get("at", "")).startswith(day):
         return None
-    lines = [ln.strip() for ln in p["text"].split("\n") if ln.strip() and not ln.strip().startswith("#")]
+    lines = [ln.strip() for ln in (p.get("text") or "").split("\n") if ln.strip() and not ln.strip().startswith("#")]
     return {"channel": channel, "at": p.get("at"), "topic": p.get("topic"),
             "first_line": (lines[0] if lines else "")[:80],
             "last_line": (lines[-1] if len(lines) > 1 else "")[:80],

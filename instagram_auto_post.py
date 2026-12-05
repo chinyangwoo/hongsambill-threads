@@ -162,7 +162,7 @@ def generate_caption(topic, cfg, log, ctx=None):
     def ask(user_text):
         body = json.dumps({
             "model": "claude-sonnet-5",
-            "max_tokens": 1200,
+            "max_tokens": 8000,   # 2026-12-05: 1200이면 모델의 '생각'이 한도를 다 써서 캡션이 비거나 잘렸다
             "system": system,
             "messages": [{"role": "user", "content": user_text}],
         }).encode()
@@ -178,16 +178,30 @@ def generate_caption(topic, cfg, log, ctx=None):
         with urllib.request.urlopen(req, timeout=120) as res:
             data = json.loads(res.read().decode())
         text = "".join(b["text"] for b in data["content"] if b["type"] == "text").strip()
+        if not text or data.get("stop_reason") == "max_tokens":
+            print(f"  ※ 캡션이 비었거나 잘림 — stop_reason={data.get('stop_reason')}, "
+                  f"출력토큰={(data.get('usage') or {}).get('output_tokens')}")
+            if data.get("stop_reason") == "max_tokens":
+                return ""                      # 잘린 캡션은 쓰지 않는다
         return clean_caption(text)[:2190]
 
     # 교차 유도·시간 표현·옛 정보 검사 → 문제가 있으면 최대 2회 다시 쓰게 한다 (창고 없으면 검사는 핸들·시간만)
     caption = ask(user)
+    for retry in range(3):                     # 빈 캡션이면 다시 받는다 (사진만 올라가는 것 방지)
+        if caption:
+            break
+        print(f"⚠️ 빈 캡션 → 5초 후 다시 요청 ({retry + 1}/3)")
+        time.sleep(5)
+        caption = ask(user)
+    if not caption:
+        raise RuntimeError("캡션 생성 실패: 빈 응답만 받았습니다. 사진만 올라가는 것을 막기 위해 이번 회차는 게시하지 않습니다.")
     for attempt in range(2):
         problems = sns_calendar.check_cross(caption, ctx)
         if not problems:
             break
         print(f"⚠️ 캡션 검사 {attempt + 1}회차 실패: {problems}")
-        caption = ask(user + "\n\n[재작성 요청] 다음 문제를 고쳐서 캡션만 다시 출력: " + "; ".join(problems))
+        fixed = ask(user + "\n\n[재작성 요청] 다음 문제를 고쳐서 캡션만 다시 출력: " + "; ".join(problems))
+        caption = fixed or caption             # 다시 쓴 것이 비어 있으면 앞의 캡션을 유지
         time.sleep(2)
     return caption
 
