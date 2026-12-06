@@ -1,26 +1,6 @@
 {
-  "count": 287,
+  "count": 288,
   "posts": [
-    {
-      "at": "2026-11-16 20:31",
-      "topic": "마이산 처음 갈 때 모르면 손해 보는 것",
-      "hook": "twist",
-      "cta": "metoo",
-      "text": "다녀왔다고 했더니 친구가 갑자기 정색함\n11월 셋째 주 평일에 탑사만 보고 1시간 만에 내려와서 뿌듯해하고 있었는데, 은수사는 봤냐는 말에 할 말을 잃음 ㅋㅋ 처음 가면 탑사에서 끝인 줄 알기 쉬운데 난 은수사까지 한 번에 묶는 게 맞다고 봄 🍂 숙소가 도보권이라 다시 올라갈 수도 있었는데 그걸 몰랐음. 내려와서 언 몸 녹인 장작 사우나 패키지 가격이랑 구성은 스레드 @jinan.sauna 가면 있음\n하나만 보고 다 본 줄 아는 거 나만 그럼? 맞으면 ㅇㅇ\n#마이산 #진안여행 #국내여행추천",
-      "len": 276,
-      "images": [
-        "hotel_slide3.png",
-        "68.png",
-        "69.png"
-      ],
-      "post_id": "18099617105652777",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DfzQPuTlhfc",
-      "views": 14,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": "threads_sauna"
-    },
     {
       "at": "2026-11-17 08:31",
       "topic": "서울에서 3시간, 사람 없는 조용한 여행지를 찾는 사람들에게",
@@ -1017,7 +997,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgeRsPVDp4X",
       "views": 110,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": null
     },
@@ -1095,7 +1075,7 @@
       ],
       "post_id": "17904834768387169",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DghmjrwkTJb",
-      "views": 370,
+      "views": 371,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1163,7 +1143,7 @@
       ],
       "post_id": "18000226635071740",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgkLXzfm7qC",
-      "views": 328,
+      "views": 332,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1186,7 +1166,7 @@
       ],
       "post_id": "18116478338622280",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgldyqgkd21",
-      "views": 200,
+      "views": 204,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1209,17 +1189,40 @@
       ],
       "post_id": "18117128822590243",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgmAF7XjuUZ",
-      "views": null,
-      "replies": null,
+      "views": 223,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": null,
       "ig_reply": "18610498432065651"
+    },
+    {
+      "at": "2026-12-06 20:32",
+      "topic": "주차하고 나면 차를 다시 안 쓰는 손님들 (무료 주차, 마이산 도보권)",
+      "hook": "compare",
+      "cta": null,
+      "shape": "ssul",
+      "voice": "staff",
+      "text": "도착한 날 저녁 주차장이랑 다음 날 아침 주차장이 똑같음\n\n무료 주차 50대인데 체크인하고 나면 그 칸에 그대로 서 있는 차가 꽤 많음. 마이산까지 걸어갈 수 있으니 키 꺼낼 일이 없는 건데, 겨울엔 퇴실하는 날 아침에야 앞유리 성에를 긁음. 스크래퍼 없어서 카드로 긁는 분도 있고. 창가에서 보는 내 손이 괜히 시림\n\n#홍삼빌호텔",
+      "len": 185,
+      "images": [
+        "KakaoTalk_261120_123130_181.jpg",
+        "25.png",
+        "KakaoTalk_20261031_165010605_07.jpg"
+      ],
+      "post_id": "17957613228337211",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DgmwKW0latA",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": null,
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-06 13:30"
+    "checked_at": "2026-12-06 20:30"
   }
 }
