@@ -1,26 +1,6 @@
 {
-  "count": 286,
+  "count": 287,
   "posts": [
-    {
-      "at": "2026-11-16 13:31",
-      "topic": "마이산 한 바퀴 돌고 바베큐장에서 저녁 먹는 하루",
-      "hook": "secret",
-      "cta": "recommend",
-      "text": "아 이거 올리면 사람 몰릴 텐데 너무 아까움\n\n11월 셋째 주에 마이산 한 바퀴 돌고 내려오니 4시 반인데 벌써 해가 넘어가서 바로 바베큐장으로 직행함. 숯 4인분 2만원 사서 직화구이기에 올리는데 손 시려서 장갑 낀 채로 집게 잡음 ㅋㅋ 첫눈 오기 직전 찬 공기에 고기 냄새 퍼지는 게 ㄹㅇ 반칙이었음 🔥 난 겨울 고기는 추워야 맛있다고 봄. 이 하루에 장작 사우나까지 붙인 패키지 가격이랑 구성은 스레드 @jinan.sauna 가면 있음\n초겨울 밖에서 먹으면 제일 맛있는 거 하나만 적어줘\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 293,
-      "images": [
-        "26.png",
-        "coldplunge.png",
-        "67.png"
-      ],
-      "post_id": "18066086363530695",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DfygLgaFf40",
-      "views": 13,
-      "replies": 1,
-      "views_final": true,
-      "slot": 2,
-      "cross": "threads_sauna"
-    },
     {
       "at": "2026-11-16 20:31",
       "topic": "마이산 처음 갈 때 모르면 손해 보는 것",
@@ -1017,7 +997,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgdvXWnj93I",
       "views": 2667,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null
     },
@@ -1075,7 +1055,7 @@
       ],
       "post_id": "17995870752117656",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DggUKPbidZV",
-      "views": 762,
+      "views": 766,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1095,7 +1075,7 @@
       ],
       "post_id": "18131336906487721",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgg2idaDY-x",
-      "views": 437,
+      "views": 441,
       "replies": 0,
       "views_final": false,
       "slot": 2,
@@ -1115,7 +1095,7 @@
       ],
       "post_id": "17904834768387169",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DghmjrwkTJb",
-      "views": 365,
+      "views": 370,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1137,7 +1117,7 @@
       ],
       "post_id": "17900530890682691",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgi4-Afl3-L",
-      "views": 784,
+      "views": 787,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1160,7 +1140,7 @@
       ],
       "post_id": "18107642333529754",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgjbTbHlXed",
-      "views": 306,
+      "views": 310,
       "replies": 0,
       "views_final": false,
       "slot": 2,
@@ -1183,7 +1163,7 @@
       ],
       "post_id": "18000226635071740",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgkLXzfm7qC",
-      "views": 324,
+      "views": 328,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1206,17 +1186,40 @@
       ],
       "post_id": "18116478338622280",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgldyqgkd21",
-      "views": null,
-      "replies": null,
+      "views": 200,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
       "ig_reply": null
+    },
+    {
+      "at": "2026-12-06 13:32",
+      "topic": "체크인할 때 손님들이 제일 먼저 묻는 것 — 마이산까지 걸어갈 수 있냐는 질문",
+      "hook": "question",
+      "cta": null,
+      "shape": "one",
+      "voice": "staff",
+      "text": "여행지에서 또 시동 걸어야 하나 고민하는 사람\n체크인하면 카드키 받기도 전에 마이산 걸어가요? 부터 묻는 분이 많음. 나는 말보다 손가락이 먼저 나감\n\n#마이산",
+      "len": 89,
+      "images": [
+        "KakaoTalk_261120_123016_41.jpg",
+        "45.png",
+        "88.png"
+      ],
+      "post_id": "18117128822590243",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DgmAF7XjuUZ",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 2,
+      "cross": null,
+      "ig_reply": "18610498432065651"
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-06 08:30"
+    "checked_at": "2026-12-06 13:30"
   }
 }
