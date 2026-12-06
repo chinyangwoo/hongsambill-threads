@@ -1,26 +1,6 @@
 {
-  "count": 288,
+  "count": 289,
   "posts": [
-    {
-      "at": "2026-11-17 08:31",
-      "topic": "서울에서 3시간, 사람 없는 조용한 여행지를 찾는 사람들에게",
-      "hook": "provoke",
-      "cta": "ab",
-      "text": "사람 없는 여행지는 비행기 타야 나온다는 거 거짓말임\n11월 셋째 주 평일에 서울에서 3시간 운전해서 갔는데, 마이산 보이는 잔디밭 텐트 사우나에 나랑 일행 둘뿐이었음 ㅋㅋ 2인용 텐트에서 땀 빼고 나와 찬바람 맞는데 첫눈 오기 직전 공기가 ㄹㅇ 달았음 🔥 22시 마감인데 8시 넘어서 갔더니 기다림 0분이었고, 수건이랑 사우나복, 생수는 다 무료라 진짜 몸만 가면 됨. 난 조용함이 목적이면 성수기 제주보다 11월 진안이 낫다고 봄 ❄️\n조용한 여행 가면 A 땀 쫙 빼기 vs B 하염없이 걷기, A/B로만\n#홍삼빌호텔 #진안여행 #국내여행추천",
-      "len": 305,
-      "images": [
-        "75.png",
-        "90.png",
-        "16.png"
-      ],
-      "post_id": "18103787084342415",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Df0io15kZFF",
-      "views": 9,
-      "replies": 0,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-11-17 13:31",
       "topic": "호캉스 대신 별멍, 진안고원의 밤하늘",
@@ -1017,7 +997,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgfBxhoG6TF",
       "views": 650,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": null
     },
@@ -1075,7 +1055,7 @@
       ],
       "post_id": "17904834768387169",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DghmjrwkTJb",
-      "views": 371,
+      "views": 372,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1120,7 +1100,7 @@
       ],
       "post_id": "18107642333529754",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgjbTbHlXed",
-      "views": 310,
+      "views": 312,
       "replies": 0,
       "views_final": false,
       "slot": 2,
@@ -1143,7 +1123,7 @@
       ],
       "post_id": "18000226635071740",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgkLXzfm7qC",
-      "views": 332,
+      "views": 333,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1166,7 +1146,7 @@
       ],
       "post_id": "18116478338622280",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgldyqgkd21",
-      "views": 204,
+      "views": 205,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1189,7 +1169,7 @@
       ],
       "post_id": "18117128822590243",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgmAF7XjuUZ",
-      "views": 223,
+      "views": 233,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1212,10 +1192,33 @@
       ],
       "post_id": "17957613228337211",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgmwKW0latA",
+      "views": 609,
+      "replies": 1,
+      "views_final": false,
+      "slot": 3,
+      "cross": null,
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-07 08:32",
+      "topic": "총지배견 천둥이의 근무 태도 — 짖지 않고 사람만 좋아하는 허스키",
+      "hook": "number",
+      "cta": null,
+      "shape": "ask",
+      "voice": "staff",
+      "text": "객실 43실인데 이름이 제일 먼저 불리는 건 천둥이임\n허스키라 울음소리 걱정부터 했는데 짖는 걸 못 들어봄\n원래 허스키가 이렇게 안 짖는 편임?\n\n#전북여행",
+      "len": 87,
+      "images": [
+        "KakaoTalk_20261031_165010605_04.jpg",
+        "KakaoTalk_261120_123110_21.jpg",
+        "KakaoTalk_261120_123130_181.jpg"
+      ],
+      "post_id": "18105124931401226",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DgoClM5lK0a",
       "views": null,
       "replies": null,
       "views_final": false,
-      "slot": 3,
+      "slot": 1,
       "cross": null,
       "ig_reply": null
     }
@@ -1223,6 +1226,6 @@
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-06 20:30"
+    "checked_at": "2026-12-07 08:30"
   }
 }
