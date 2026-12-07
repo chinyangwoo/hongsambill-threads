@@ -1,26 +1,6 @@
 {
-  "count": 291,
+  "count": 292,
   "posts": [
-    {
-      "at": "2026-11-18 08:31",
-      "topic": "총지배견 천둥이(허스키), 아이들이 체크인보다 먼저 찾는 이유",
-      "hook": "question",
-      "cta": "number",
-      "text": "체크인도 전에 애가 어디론가 뛰어간 적 있는 사람\n\n11월 셋째 주에 친구네 6살 애랑 갔는데 차에서 내리자마자 짐은 쳐다도 안 보고 소나무 그늘 견사로 직행함. 총지배견 허스키 천둥이가 거기 있는데 짖지도 않고 사람을 엄청 좋아해서, 애가 울타리 앞에서 20분을 안 떨어짐 ㅋㅋ 체크인은 어른들끼리 했음 🐺 난 애랑 가는 숙소는 방 컨디션보다 만날 친구가 있는 게 먼저라고 봄.\n길에서 강아지 만나면 몇 초 멈춰 섬? 숫자로만\n#홍삼빌호텔 #진안여행 #진안호텔",
-      "len": 258,
-      "images": [
-        "83.png",
-        "16.png",
-        "51.png"
-      ],
-      "post_id": "17867898489686809",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Df3HcFPG4BZ",
-      "views": 15,
-      "replies": 0,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-11-18 13:31",
       "topic": "사람 몰리는 단풍 명소 대신 조용한 마이산 단풍",
@@ -1017,7 +997,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DghmjrwkTJb",
       "views": 374,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": null
     },
@@ -1060,7 +1040,7 @@
       ],
       "post_id": "18107642333529754",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgjbTbHlXed",
-      "views": 314,
+      "views": 315,
       "replies": 0,
       "views_final": false,
       "slot": 2,
@@ -1083,7 +1063,7 @@
       ],
       "post_id": "18000226635071740",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgkLXzfm7qC",
-      "views": 335,
+      "views": 337,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1106,7 +1086,7 @@
       ],
       "post_id": "18116478338622280",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgldyqgkd21",
-      "views": 206,
+      "views": 207,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1129,7 +1109,7 @@
       ],
       "post_id": "18117128822590243",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgmAF7XjuUZ",
-      "views": 240,
+      "views": 242,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1152,7 +1132,7 @@
       ],
       "post_id": "17957613228337211",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgmwKW0latA",
-      "views": 613,
+      "views": 615,
       "replies": 1,
       "views_final": false,
       "slot": 3,
@@ -1175,7 +1155,7 @@
       ],
       "post_id": "18105124931401226",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgoClM5lK0a",
-      "views": 286,
+      "views": 301,
       "replies": 1,
       "views_final": false,
       "slot": 1,
@@ -1198,7 +1178,7 @@
       ],
       "post_id": "18117523343614130",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgok6VLjU0e",
-      "views": 153,
+      "views": 159,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1221,17 +1201,40 @@
       ],
       "post_id": "17973256521235592",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgpU92mIJ2a",
-      "views": null,
-      "replies": null,
+      "views": 386,
+      "replies": 1,
       "views_final": false,
       "slot": 3,
       "cross": "threads_sauna",
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-08 08:32",
+      "topic": "항아리바베큐가 딱 1대라서 생기는 일",
+      "hook": "fail",
+      "cta": "recommend",
+      "shape": "list",
+      "voice": "staff",
+      "text": "항아리바베큐는 체크인할 때 먼저 말해두는 게 편함\n\n부스 3개에 직화구이기 3대\n항아리는 딱 1대라서 다들 눈이 먼저 가는 게 이해는 됨\n나도 한 번쯤 써보고 싶은 쪽이라 할 말은 없음\n\n고기 굽는 데 항아리에 뭐 넣어보고 싶음? 하나만 알려줘?",
+      "len": 137,
+      "images": [
+        "90.png",
+        "38.png",
+        "77.png"
+      ],
+      "post_id": "18195150016409570",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DgqnZZtly8g",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 1,
+      "cross": null,
       "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-07 20:30"
+    "checked_at": "2026-12-08 08:30"
   }
 }
