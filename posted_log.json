@@ -1,26 +1,6 @@
 {
-  "count": 293,
+  "count": 294,
   "posts": [
-    {
-      "at": "2026-11-18 20:31",
-      "topic": "고기만 사 오면 되는 항아리바베큐, 진안 흑돼지 구워 먹는 저녁",
-      "hook": "provoke",
-      "cta": "ab",
-      "text": "여행 가서 고기 굽는 건 귀찮기만 하다는 말 틀림\n\n11월 셋째 주 평일 저녁 6시쯤 인근 정육점에서 산 흑돼지 600g 들고 바베큐장에 갔는데, 고기만 있으면 끝이었음 ㅋㅋ 장소는 무료고 집게 같은 도구는 빌려주고 숯만 4인분 2만원에 사면 됨 🥩 항아리에서 익어가는 흑돼지 기름 냄새에 초겨울 찬 공기가 섞이는데 추운 줄도 몰랐음. 난 직화구이보다 항아리가 훨씬 낫다고 봄. 이 저녁 뒤에 붙인 사우나 패키지 가격이랑 구성은 스레드 @jinan.sauna 가면 있음\n고기 구울 때 A 항아리 vs B 직화구이기, A/B로만\n#홍삼빌호텔 #진안여행 #진안가볼만한곳",
-      "len": 316,
-      "images": [
-        "60.png",
-        "22.png",
-        "18.png"
-      ],
-      "post_id": "18131842915879532",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Df4Z1fGG4vH",
-      "views": 15,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": "threads_sauna"
-    },
     {
       "at": "2026-11-19 08:31",
       "topic": "객실 창으로 마이산 보며 멍때리기",
@@ -1022,7 +1002,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgjbTbHlXed",
       "views": 315,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": null,
       "ig_reply": null
@@ -1181,8 +1161,8 @@
       ],
       "post_id": "17973256521235592",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgpU92mIJ2a",
-      "views": 387,
-      "replies": 1,
+      "views": 394,
+      "replies": 2,
       "views_final": false,
       "slot": 3,
       "cross": "threads_sauna",
@@ -1204,7 +1184,7 @@
       ],
       "post_id": "18195150016409570",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgqnZZtly8g",
-      "views": 205,
+      "views": 206,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1227,17 +1207,40 @@
       ],
       "post_id": "18648230113012161",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgrJuPtEZ0i",
-      "views": null,
-      "replies": null,
+      "views": 304,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": "threads_sauna",
       "ig_reply": "17876365905644766"
+    },
+    {
+      "at": "2026-12-08 20:32",
+      "topic": "사우나는 도착하자마자 시간부터 잡으라고 말하는 이유 (예약순, 22시 마감)",
+      "hook": "question",
+      "cta": null,
+      "shape": "list",
+      "voice": "staff",
+      "text": "저녁 먹고 사우나 가려다 시간이 다 찬 걸 본 사람\n체크인하면 사우나 시간부터 잡으라고 먼저 말함\n예약순이라 늦게 말하면 늦은 시간대만 남아 있을 때가 있어서\n바베큐가 길어지면 22시 마감이 은근 빠듯한 편\n스레드 @jinan.sauna 들어가면 패키지 가격도 나와 있음\n#전북여행",
+      "len": 157,
+      "images": [
+        "KakaoTalk_261120_123113_41.jpg",
+        "59.png",
+        "86.png"
+      ],
+      "post_id": "18421054705085069",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/Dgr5xdPnEFn",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": "threads_sauna",
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-08 13:30"
+    "checked_at": "2026-12-08 20:30"
   }
 }
