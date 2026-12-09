@@ -1,26 +1,6 @@
 {
-  "count": 296,
+  "count": 297,
   "posts": [
-    {
-      "at": "2026-11-19 20:32",
-      "topic": "제주·강원 대신 진안을 고른 이유",
-      "hook": "number",
-      "cta": "tag",
-      "text": "제주 항공권 창 닫고 차로 3시간 달린 이유\n\n11월 셋째 주에 제주랑 강원 사이에서 고민하다가 비행기에 렌트까지 생각하니 벌써 귀찮아서 서울서 차로 3시간이면 되는 진안으로 틀었음 ㅋㅋ 호텔 앞 잔디밭 텐트 사우나(2인용)에서 땀 빼고 나와 마이산 보는데 주변에 사람이 거의 없어서 엄청 조용했음 🏔️ 난 초겨울엔 바다보다 산 보면서 땀 빼는 게 더 낫다고 봄. 사우나 패키지 가격이랑 구성은 스레드 @jinan.sauna 가면 있음\n겨울바다보다 산멍이 더 맞는 친구 한 명 태그\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 287,
-      "images": [
-        "49.png",
-        "70.png",
-        "73.png"
-      ],
-      "post_id": "17979038816938705",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Df6-ofLkVkX",
-      "views": 132,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": "threads_sauna"
-    },
     {
       "at": "2026-11-20 08:31",
       "topic": "아이랑 1박2일, 차 덜 타고 걸어서 되는 마이산 코스",
@@ -1031,7 +1011,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgmAF7XjuUZ",
       "views": 244,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": null,
       "ig_reply": "18610498432065651"
@@ -1167,7 +1147,7 @@
       ],
       "post_id": "18648230113012161",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgrJuPtEZ0i",
-      "views": 307,
+      "views": 308,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1213,7 +1193,7 @@
       ],
       "post_id": "17916616002487551",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgtMKD5lJLo",
-      "views": 138,
+      "views": 143,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1236,17 +1216,40 @@
       ],
       "post_id": "18107947133569588",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgtujwBEfBR",
-      "views": null,
-      "replies": null,
+      "views": 601,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": "threads_sauna",
       "ig_reply": "18360899746174949"
+    },
+    {
+      "at": "2026-12-09 20:32",
+      "topic": "마이산 보이는 방이 43실 중 14실뿐이라는 것",
+      "hook": "number",
+      "cta": null,
+      "shape": "ssul",
+      "voice": "staff",
+      "text": "14실뿐인 마이산 뷰, 못 받은 손님이 창문부터 봄\n\n뷰 객실이 아닌 방에 들어가면 커튼부터 열어보는 손님이 많음. 안 보이면 살짝 머쓱해하는데 이쪽이 더 머쓱함. 그래서 그런 날은 호텔 앞 잔디밭 쪽을 한 번 알려줌. 사우나 있는 데가 마이산 조망이라 방에서 못 본 걸 거기서 보게 됨. 사우나 패키지 얼마인지는 스레드 @jinan.sauna 들어가면 나옴",
+      "len": 200,
+      "images": [
+        "72.png",
+        "76.png",
+        "12.png"
+      ],
+      "post_id": "18657604324057547",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/Dguem6LG5_I",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": "threads_sauna",
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-09 13:30"
+    "checked_at": "2026-12-09 20:30"
   }
 }
