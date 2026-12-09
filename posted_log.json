@@ -1,26 +1,6 @@
 {
-  "count": 297,
+  "count": 298,
   "posts": [
-    {
-      "at": "2026-11-20 08:31",
-      "topic": "아이랑 1박2일, 차 덜 타고 걸어서 되는 마이산 코스",
-      "hook": "compare",
-      "cta": "recommend",
-      "text": "아이랑 놀이공원 대신 걷는 1박2일을 골랐더니\n\n11월 셋째 주에 6살 조카 데리고 갔는데, 도착하자마자 차를 주차장에 세워두고 이틀 내내 시동 한 번 안 걸었음 ㅋㅋ 마이산 쪽으로 걸어 올라가는 길에 애가 낙엽을 12장 주워서 주머니에 넣더니, 숙소 돌아와서 바닥에 쫙 늘어놓고 한참 놀았음 🍂 난 애랑 가는 여행은 어디 가느냐보다 차에 안 타는 시간이 길수록 성공이라고 봄.\n애랑 가기 좋았던 1박 여행지 딱 하나만 알려줘\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 256,
-      "images": [
-        "14.png",
-        "86.png",
-        "17.png"
-      ],
-      "post_id": "17912032533569980",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Df8RB8IIFPc",
-      "views": 266,
-      "replies": 1,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-11-20 13:31",
       "topic": "마이산 한 바퀴 돌고 바베큐장에서 저녁 먹는 하루",
@@ -1034,7 +1014,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgmwKW0latA",
       "views": 616,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": null,
       "ig_reply": null
@@ -1055,7 +1035,7 @@
       ],
       "post_id": "18105124931401226",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgoClM5lK0a",
-      "views": 306,
+      "views": 307,
       "replies": 1,
       "views_final": false,
       "slot": 1,
@@ -1170,7 +1150,7 @@
       ],
       "post_id": "18421054705085069",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgr5xdPnEFn",
-      "views": 57,
+      "views": 58,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1193,7 +1173,7 @@
       ],
       "post_id": "17916616002487551",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgtMKD5lJLo",
-      "views": 143,
+      "views": 144,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1216,7 +1196,7 @@
       ],
       "post_id": "18107947133569588",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgtujwBEfBR",
-      "views": 601,
+      "views": 607,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1239,17 +1219,40 @@
       ],
       "post_id": "18657604324057547",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dguem6LG5_I",
-      "views": null,
-      "replies": null,
+      "views": 118,
+      "replies": 0,
       "views_final": false,
       "slot": 3,
       "cross": "threads_sauna",
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-10 08:32",
+      "topic": "출근길마다 보는 마이산 — 일하는 사람에게 마이산이란",
+      "hook": "twist",
+      "cta": null,
+      "shape": "ask",
+      "voice": "staff",
+      "text": "마이산 앞에서 일하는데 출근길엔 폰만 봄\n\n매일 보는 건 어느 순간부터 안 쳐다보게 되더라. 출근길에 매일 지나치는데 눈길 안 가는 거 뭐 있음?",
+      "len": 81,
+      "images": [
+        "KakaoTalk_261120_123050_51.jpg",
+        "KakaoTalk_261120_123052_121.jpg",
+        "100.png"
+      ],
+      "post_id": "18181741483451535",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/Dgvw8QkidfM",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 1,
+      "cross": null,
       "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-09 20:30"
+    "checked_at": "2026-12-10 08:30"
   }
 }
