@@ -1,26 +1,6 @@
 {
-  "count": 300,
+  "count": 301,
   "posts": [
-    {
-      "at": "2026-11-21 08:31",
-      "topic": "서울에서 3시간, 사람 없는 조용한 여행지를 찾는 사람들에게",
-      "hook": "number",
-      "cta": "tag",
-      "text": "서울에서 3시간 갔는데 마주친 사람이 딱 4명이었음\n\n11월 셋째 주 평일에 탑사 올라가는 20분 동안 만난 사람이 진짜 4명이 다였음 ㅋㅋ 첫눈 오기 전 초겨울이라 그런지 3시간 운전한 보람이 있었음. 저녁엔 호텔 앞 잔디밭 텐트 사우나(2인용)에서 땀 뺐는데 예약순이고 22시 마감이라 옆 텐트도 조용했음 ♨️ 수건이랑 사우나복, 생수가 무료라 진짜 몸만 가면 됨. 난 단풍철보다 이 시기가 훨씬 낫다고 봄 🍂\n맨날 사람 많은 데 싫다던 친구 한 명 태그\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 274,
-      "images": [
-        "30.png",
-        "16.png",
-        "todonoi_true_vertical.png"
-      ],
-      "post_id": "17888948544625785",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Df-10gEmOOF",
-      "views": 86,
-      "replies": 0,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-11-21 13:31",
       "topic": "호캉스 대신 별멍, 진안고원의 밤하늘",
@@ -1043,7 +1023,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgpU92mIJ2a",
       "views": 395,
       "replies": 2,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": "threads_sauna",
       "ig_reply": null
@@ -1133,7 +1113,7 @@
       ],
       "post_id": "17916616002487551",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgtMKD5lJLo",
-      "views": 144,
+      "views": 147,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1156,7 +1136,7 @@
       ],
       "post_id": "18107947133569588",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgtujwBEfBR",
-      "views": 613,
+      "views": 615,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1179,7 +1159,7 @@
       ],
       "post_id": "18657604324057547",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dguem6LG5_I",
-      "views": 122,
+      "views": 125,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1202,7 +1182,7 @@
       ],
       "post_id": "18181741483451535",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgvw8QkidfM",
-      "views": 404,
+      "views": 407,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1225,7 +1205,7 @@
       ],
       "post_id": "17966512583997559",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgwTWV8Feek",
-      "views": 163,
+      "views": 173,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1248,17 +1228,40 @@
       ],
       "post_id": "18139690789643886",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgxDZ-qnGs4",
-      "views": null,
-      "replies": null,
+      "views": 317,
+      "replies": 0,
       "views_final": false,
       "slot": 3,
       "cross": "threads_sauna",
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-11 08:32",
+      "topic": "서울에서 3시간, 전주역에서 45분 — 오는 길을 묻는 전화",
+      "hook": "number",
+      "cta": null,
+      "shape": "one",
+      "voice": "staff",
+      "text": "서울에서 3시간이라고 하면 전화기 너머가 잠깐 조용해짐\n\n휴게소 한 번 들르면 딱 맞는 거리인데, 계산하는 소리가 들리는 것 같아서 나도 말없이 기다림",
+      "len": 84,
+      "images": [
+        "22.png",
+        "48.png",
+        "54.png"
+      ],
+      "post_id": "18120678635030417",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DgyVvZNDjlT",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 1,
+      "cross": null,
       "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-10 20:30"
+    "checked_at": "2026-12-11 08:30"
   }
 }
