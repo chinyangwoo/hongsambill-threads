@@ -1,26 +1,6 @@
 {
-  "count": 298,
+  "count": 299,
   "posts": [
-    {
-      "at": "2026-11-20 13:31",
-      "topic": "마이산 한 바퀴 돌고 바베큐장에서 저녁 먹는 하루",
-      "hook": "insider",
-      "cta": "handsup",
-      "text": "걷고 온 날 저녁은 이 순서가 맞다는 거 푼다\n\n마이산 한 바퀴 돌고 내려오는 길에 정육점부터 들러서 삼겹살을 샀음. 바베큐장이 16시에 열려서 맞춰 갔더니 부스 3개 중 우리 팀뿐이었음 ㅋㅋ 장소는 무료고 집게는 빌리고 숯만 4인분 2만원 내면 끝 🔥 난 지친 날엔 사 먹는 것보다 직접 굽는 한 시간이 제일 맛있다고 봄. 이 저녁 먹고 몸 녹인 사우나 패키지 가격이랑 구성은 스레드 @jinan.sauna 가면 있음\n걷다가 배고파서 아무 데나 들어가 후회해본 사람 손\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 281,
-      "images": [
-        "74.png",
-        "12.png",
-        "23.png"
-      ],
-      "post_id": "17902656753612354",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Df8zW7XFhDu",
-      "views": 101,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": "threads_sauna"
-    },
     {
       "at": "2026-11-20 20:32",
       "topic": "마이산 처음 갈 때 모르면 손해 보는 것",
@@ -1037,7 +1017,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgoClM5lK0a",
       "views": 307,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null,
       "ig_reply": null
@@ -1104,7 +1084,7 @@
       ],
       "post_id": "18195150016409570",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgqnZZtly8g",
-      "views": 208,
+      "views": 209,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1150,7 +1130,7 @@
       ],
       "post_id": "18421054705085069",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgr5xdPnEFn",
-      "views": 58,
+      "views": 59,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1196,7 +1176,7 @@
       ],
       "post_id": "18107947133569588",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgtujwBEfBR",
-      "views": 607,
+      "views": 608,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1242,17 +1222,40 @@
       ],
       "post_id": "18181741483451535",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgvw8QkidfM",
-      "views": null,
-      "replies": null,
+      "views": 394,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
       "ig_reply": null
+    },
+    {
+      "at": "2026-12-10 13:33",
+      "topic": "펫룸과 드라이머신 있는 방 — 개가 주인보다 편한 호텔",
+      "hook": "insider",
+      "cta": "debate",
+      "shape": "list",
+      "voice": "staff",
+      "text": "펫룸 예약 전에 제일 먼저 물어볼 건 따로 있음\n열 개 중 드라이머신 있는 방은 세 개뿐이라 퍼스트 독룸이라고 부름\n겨울 산책 뒤엔 이 방부터 찾는 분이 많음\n사우나엔 개가 못 들어가는데, 패키지는 스레드 @jinan.sauna 계정 가면 나옴\n겨울에 개랑 자는 방은 넓은 것보다 말리는 기계가 먼저인 것 같은데 아닌 사람 있어?\n#전북여행",
+      "len": 190,
+      "images": [
+        "KakaoTalk_261120_123049_41.jpg",
+        "82.jpg",
+        "15.png"
+      ],
+      "post_id": "17966512583997559",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DgwTWV8Feek",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 2,
+      "cross": "threads_sauna",
+      "ig_reply": "18404756893204136"
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-10 08:30"
+    "checked_at": "2026-12-10 13:30"
   }
 }
