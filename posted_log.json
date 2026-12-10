@@ -1,26 +1,6 @@
 {
-  "count": 299,
+  "count": 300,
   "posts": [
-    {
-      "at": "2026-11-20 20:32",
-      "topic": "마이산 처음 갈 때 모르면 손해 보는 것",
-      "hook": "secret",
-      "cta": "metoo",
-      "text": "이거 올리면 사람 몰릴까 봐 진짜 아까운데 푼다\n\n11월 셋째 주 평일에 마이산을 처음 갔는데, 올라가기 전에 사우나부터 잡았음. 잔디밭 텐트 사우나(2인용)가 2개뿐이고 예약순이라 늦게 가면 자리가 없을 수도 있음 ㅋㅋ 그래서 마이산 한 바퀴 걷고 내려와 22시 마감 전에 땀 빼는데 추운 줄도 몰랐음 ♨️ 난 처음 가면 관광보다 예약 먼저 잡는 게 순서라고 봄. 이 사우나 패키지 가격이랑 구성은 스레드 @jinan.sauna 가면 있음\n여행 가면 관광보다 예약부터 잡는 사람 나만 아니지? ㅇㅇ\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 297,
-      "images": [
-        "todonoi_true_vertical.png",
-        "59.png",
-        "55.png"
-      ],
-      "post_id": "17891995644477877",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Df9jbZdm6ru",
-      "views": 208,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": "threads_sauna"
-    },
     {
       "at": "2026-11-21 08:31",
       "topic": "서울에서 3시간, 사람 없는 조용한 여행지를 찾는 사람들에게",
@@ -1040,7 +1020,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgok6VLjU0e",
       "views": 160,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": "threads_sauna",
       "ig_reply": "18647286655050145"
@@ -1176,7 +1156,7 @@
       ],
       "post_id": "18107947133569588",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgtujwBEfBR",
-      "views": 608,
+      "views": 613,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1199,7 +1179,7 @@
       ],
       "post_id": "18657604324057547",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dguem6LG5_I",
-      "views": 118,
+      "views": 122,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1222,7 +1202,7 @@
       ],
       "post_id": "18181741483451535",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgvw8QkidfM",
-      "views": 394,
+      "views": 404,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1245,17 +1225,40 @@
       ],
       "post_id": "17966512583997559",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgwTWV8Feek",
-      "views": null,
-      "replies": null,
+      "views": 163,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": "threads_sauna",
       "ig_reply": "18404756893204136"
+    },
+    {
+      "at": "2026-12-10 20:32",
+      "topic": "조식 시간(07~09시)과 아침에 마이산으로 걸어 나가는 손님들의 순서",
+      "hook": "question",
+      "cta": "metoo",
+      "shape": "ssul",
+      "voice": "staff",
+      "text": "휴가인데 조식 시간 맞추려고 알람 켜는 사람\n\n조식은 7시부터 9시인데 식당에 들어오는 순서가 거의 정해져 있음. 7시 땡 하면 밥보다 마이산 쪽으로 먼저 걸어 나갔다 오는 부지런한 팀이 앞이고, 8시 반 넘어 슬리퍼 끌고 내려오는 쪽은 대개 전날 밤 사우나 한 팀임. 사우나 패키지 얼마인지는 스레드 @jinan.sauna 가면 나옴. 나는 식당 들어오는 순서만 봐도 어젯밤이 대충 그려지는데 이거 나만 그럼?\n\n#국내여행",
+      "len": 237,
+      "images": [
+        "65.png",
+        "89.png",
+        "69.png"
+      ],
+      "post_id": "18139690789643886",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DgxDZ-qnGs4",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": "threads_sauna",
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-10 13:30"
+    "checked_at": "2026-12-10 20:30"
   }
 }
