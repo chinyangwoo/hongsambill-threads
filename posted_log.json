@@ -1,26 +1,6 @@
 {
-  "count": 301,
+  "count": 302,
   "posts": [
-    {
-      "at": "2026-11-21 13:31",
-      "topic": "호캉스 대신 별멍, 진안고원의 밤하늘",
-      "hook": "question",
-      "cta": "debate",
-      "text": "호캉스 가서 방에만 누워 있다 오는 사람?\n\n초겨울 평일에 진안 가서 저녁에 호텔 앞 잔디밭 텐트 사우나(2인용)에서 땀 빼고 나왔는데, 하늘이 생각보다 훨씬 어두워서 별이 꽤 보였음 ㅋㅋ 땀 식히면서 10분 동안 고개 들고 서서 별만 셌음 ✨ 방에서 넷플릭스 틀었으면 절대 못 봤을 장면이었음. 진안고원 밤공기가 차긴 한데 사우나 직후라 딱 좋았음 ♨️ 사우나 패키지 가격이랑 구성은 스레드 @jinan.sauna 가면 있음\n별멍은 호캉스보다 윗급이라고 봄, 반박 받음\n#홍삼빌호텔 #진안여행 #진안호텔",
-      "len": 282,
-      "images": [
-        "24.png",
-        "maisan_portrait_real.png",
-        "50.png"
-      ],
-      "post_id": "18223688641346658",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Df_YJ4RDqW3",
-      "views": 190,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": "threads_sauna"
-    },
     {
       "at": "2026-11-21 20:31",
       "topic": "진안 로컬 맛집과 숙소 주변 먹거리 이야기",
@@ -1046,7 +1026,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgqnZZtly8g",
       "views": 209,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null,
       "ig_reply": null
@@ -1205,7 +1185,7 @@
       ],
       "post_id": "17966512583997559",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgwTWV8Feek",
-      "views": 173,
+      "views": 174,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1228,7 +1208,7 @@
       ],
       "post_id": "18139690789643886",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgxDZ-qnGs4",
-      "views": 317,
+      "views": 321,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1251,17 +1231,40 @@
       ],
       "post_id": "18120678635030417",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgyVvZNDjlT",
-      "views": null,
-      "replies": null,
+      "views": 600,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
       "ig_reply": null
+    },
+    {
+      "at": "2026-12-11 13:33",
+      "topic": "진안이 어디냐는 질문을 받을 때",
+      "hook": "twist",
+      "cta": null,
+      "shape": "ssul",
+      "voice": "staff",
+      "text": "진안 어디냐는 전화는 마이산에서 끝남\n\n전주역에서 차로 45분쯤이라고 하면 아직 감이 안 오는 목소리임. 마이산 아시죠, 한마디에 아 거기, 하고 풀림. 그다음 질문은 거의 사우나로 넘어가는데 패키지 가격은 스레드 @jinan.sauna 보시라고 하고 끊음.\n\n#마이산",
+      "len": 150,
+      "images": [
+        "67.png",
+        "KakaoTalk_261120_123128_171.jpg",
+        "KakaoTalk_261120_123017_51.jpg"
+      ],
+      "post_id": "18112481258637266",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/Dgy4HaoFX4p",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 2,
+      "cross": "threads_sauna",
+      "ig_reply": "18437763295147178"
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-11 08:30"
+    "checked_at": "2026-12-11 13:30"
   }
 }
