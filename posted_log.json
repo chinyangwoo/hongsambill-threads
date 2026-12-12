@@ -1,26 +1,6 @@
 {
-  "count": 304,
+  "count": 305,
   "posts": [
-    {
-      "at": "2026-11-22 13:31",
-      "topic": "사람 몰리는 단풍 명소 대신 조용한 마이산 단풍",
-      "hook": "fail",
-      "cta": "recommend",
-      "text": "단풍 보러 제일 유명한 데부터 간 게 실수였음\n\n주차장 들어가는 데만 50분 걸리고 사진엔 사람 뒤통수만 찍혀서 그냥 차 돌려 진안으로 왔음. 마이산 탑사 올라가는 20분 동안 단풍은 아직 남아 있는데 마주친 사람이 대여섯 명뿐이었음 🍂 저녁엔 호텔 앞 잔디밭 텐트 사우나에서 땀 빼니까 날린 시간이 싹 보상됨 ♨️ 난 단풍은 절정 살짝 지난 때가 제일 좋다고 봄. 이날 몸 녹인 사우나 패키지 가격이랑 구성은 스레드 @jinan.sauna 가면 있음\n사람 안 붐비는 단풍 명소 너만 아는 데 하나만 적어줘\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 301,
-      "images": [
-        "17.png",
-        "57.png",
-        "69.png"
-      ],
-      "post_id": "18128543864316950",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgB881SDddB",
-      "views": 141,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": "threads_sauna"
-    },
     {
       "at": "2026-11-22 20:31",
       "topic": "고기만 사 오면 되는 항아리바베큐, 진안 흑돼지 구워 먹는 저녁",
@@ -1055,7 +1035,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgtMKD5lJLo",
       "views": 147,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null,
       "ig_reply": null
@@ -1191,7 +1171,7 @@
       ],
       "post_id": "18120678635030417",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgyVvZNDjlT",
-      "views": 618,
+      "views": 620,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1214,7 +1194,7 @@
       ],
       "post_id": "18112481258637266",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgy4HaoFX4p",
-      "views": 138,
+      "views": 139,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1237,7 +1217,7 @@
       ],
       "post_id": "18011222420791066",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgzoMZdlQ33",
-      "views": 216,
+      "views": 218,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1260,17 +1240,40 @@
       ],
       "post_id": "17912956290329961",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg06i4-lQdY",
-      "views": null,
-      "replies": null,
+      "views": 367,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
       "ig_reply": null
+    },
+    {
+      "at": "2026-12-12 13:33",
+      "topic": "객실 43실짜리 호텔에서 일한다는 것 — 손님 얼굴이 기억나는 규모",
+      "hook": "number",
+      "cta": null,
+      "shape": "ask",
+      "voice": "staff",
+      "text": "객실이 43실이라 둘째 날 아침이면 얼굴이 슬슬 외워짐\n사우나 가격이랑 구성은 @jinan.sauna 스레드에 있고, 나는 그거 말고 인사 수위가 늘 애매함\n여행 가서 직원이 먼저 알은체하면 반가움, 부담?\n\n#국내여행",
+      "len": 122,
+      "images": [
+        "41.png",
+        "KakaoTalk_261120_123125_131.jpg",
+        "KakaoTalk_20261031_165010605_12.jpg"
+      ],
+      "post_id": "18116192543463221",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/Dg1c6kFjVKd",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 2,
+      "cross": "threads_sauna",
+      "ig_reply": "18145273594715471"
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-12 08:30"
+    "checked_at": "2026-12-12 13:30"
   }
 }
