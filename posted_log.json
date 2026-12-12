@@ -1,26 +1,6 @@
 {
-  "count": 306,
+  "count": 307,
   "posts": [
-    {
-      "at": "2026-11-23 08:31",
-      "topic": "객실 창으로 마이산 보며 멍때리기",
-      "hook": "insider",
-      "cta": "tag",
-      "text": "혼자 쉬러 갈 때 아는 사람만 고르는 방 있음\n\n11월 마지막 주 평일에 혼자 갔는데 마이산 뷰 객실로 잡았음. 짐 풀고 창가 의자에 앉았다가 나도 모르게 40분을 폰도 안 보고 산만 봤음 ㅋㅋ 단풍 다 지고 첫눈 기다리는 산이라 색이 좀 쓸쓸한데 그게 오히려 좋았음 🍂 아침 7시에 커튼 열었을 때도 똑같이 멍했음. 난 혼자 여행은 관광지 돌아다니는 것보다 창 좋은 방이 반 이상이라고 봄 ☕\n맨날 멍때리고 싶다던 친구 한 명 태그\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 260,
-      "images": [
-        "todonoi_true_vertical.png",
-        "hotel_new_slide1.jpg",
-        "76.png"
-      ],
-      "post_id": "17925925920447298",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgD_ZShlG6y",
-      "views": 177,
-      "replies": 0,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-11-23 13:32",
       "topic": "마이산 탑사 돌탑, 사진이랑 실물이 다른 이유",
@@ -1061,7 +1041,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dguem6LG5_I",
       "views": 125,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": "threads_sauna",
       "ig_reply": null
@@ -1174,7 +1154,7 @@
       ],
       "post_id": "18112481258637266",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgy4HaoFX4p",
-      "views": 140,
+      "views": 142,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1220,7 +1200,7 @@
       ],
       "post_id": "17912956290329961",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg06i4-lQdY",
-      "views": 378,
+      "views": 382,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1243,7 +1223,7 @@
       ],
       "post_id": "18116192543463221",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg1c6kFjVKd",
-      "views": 147,
+      "views": 151,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1266,17 +1246,40 @@
       ],
       "post_id": "17893335639620197",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg2M-13nF4v",
-      "views": null,
-      "replies": null,
+      "views": 180,
+      "replies": 0,
       "views_final": false,
       "slot": 3,
       "cross": "threads_sauna",
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-13 08:32",
+      "topic": "체크아웃하고도 견사 앞에서 한참 안 떠나는 손님들",
+      "hook": "question",
+      "cta": null,
+      "shape": "ask",
+      "voice": "staff",
+      "text": "체크아웃하고 차 키 쥔 채로 한참 서 있어본 사람\n우리 호텔은 짐 다 싣고도 견사 앞을 못 뜨는 손님이 꽤 있는데, 천둥이는 짖지도 않고 쳐다만 봄\n여행 마지막 날 어디 앞에서 그랬음?\n\n#마이산",
+      "len": 109,
+      "images": [
+        "KakaoTalk_20261031_165010605_01.jpg",
+        "KakaoTalk_20261005_155309320_04.jpg",
+        "50.png"
+      ],
+      "post_id": "18364825849175455",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/Dg3fWjrFlNP",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 1,
+      "cross": null,
       "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-12 20:30"
+    "checked_at": "2026-12-13 08:30"
   }
 }
