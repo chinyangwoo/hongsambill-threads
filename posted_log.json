@@ -1,26 +1,6 @@
 {
-  "count": 305,
+  "count": 306,
   "posts": [
-    {
-      "at": "2026-11-22 20:31",
-      "topic": "고기만 사 오면 되는 항아리바베큐, 진안 흑돼지 구워 먹는 저녁",
-      "hook": "question",
-      "cta": "ab",
-      "text": "캠핑은 가고 싶은데 짐 싸는 게 지옥인 사람?\n\n초겨울에 진안 가서 마이산 내려오다 정육점에서 흑돼지 800g만 사 갔음 ㅋㅋ 바베큐장은 무료고 항아리바베큐도 있어서 진짜 고기만 들고 가면 됨. 숯은 4인분 2만원이고 집게는 빌려줘서 짐이 0이었음 🔥 항아리에서 나온 껍데기 쪽이 기름 쫙 빠져서 난 직화보다 이쪽이 압승이라고 봄. 묵은 김에 사우나까지 묶은 패키지 가격이랑 구성은 스레드 @jinan.sauna 가면 있음\n직화로 바싹 vs 항아리로 촉촉, A/B로만 골라봐\n#홍삼빌호텔 #진안여행 #진안호텔",
-      "len": 284,
-      "images": [
-        "14.png",
-        "16.png",
-        "hotel_new_slide5.jpg"
-      ],
-      "post_id": "18646905646029289",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgCtAyEoBRO",
-      "views": 230,
-      "replies": 1,
-      "views_final": true,
-      "slot": 3,
-      "cross": "threads_sauna"
-    },
     {
       "at": "2026-11-23 08:31",
       "topic": "객실 창으로 마이산 보며 멍때리기",
@@ -1058,7 +1038,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgtujwBEfBR",
       "views": 615,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": "threads_sauna",
       "ig_reply": "18360899746174949"
@@ -1194,7 +1174,7 @@
       ],
       "post_id": "18112481258637266",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgy4HaoFX4p",
-      "views": 139,
+      "views": 140,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1217,7 +1197,7 @@
       ],
       "post_id": "18011222420791066",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgzoMZdlQ33",
-      "views": 218,
+      "views": 220,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1240,7 +1220,7 @@
       ],
       "post_id": "17912956290329961",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg06i4-lQdY",
-      "views": 367,
+      "views": 378,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1263,17 +1243,40 @@
       ],
       "post_id": "18116192543463221",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg1c6kFjVKd",
-      "views": null,
-      "replies": null,
+      "views": 147,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": "threads_sauna",
       "ig_reply": "18145273594715471"
+    },
+    {
+      "at": "2026-12-12 20:32",
+      "topic": "사우나 패키지(1인 99,000원)에 뭐가 들어 있냐는 질문",
+      "hook": "fail",
+      "cta": null,
+      "shape": "one",
+      "voice": "staff",
+      "text": "패키지 조식이 포함인 걸 아침에야 아는 분이 있음\n구성은 @jinan.sauna 스레드에 다 있는데 막걸리 2병에 눈이 먼저 가서 그런 듯함\n\n#진안여행",
+      "len": 85,
+      "images": [
+        "11.png",
+        "KakaoTalk_261120_123017_51.jpg",
+        "KakaoTalk_261120_123130_181.jpg"
+      ],
+      "post_id": "17893335639620197",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/Dg2M-13nF4v",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": "threads_sauna",
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-12 13:30"
+    "checked_at": "2026-12-12 20:30"
   }
 }
