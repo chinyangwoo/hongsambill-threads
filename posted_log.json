@@ -1,26 +1,6 @@
 {
-  "count": 308,
+  "count": 309,
   "posts": [
-    {
-      "at": "2026-11-23 20:31",
-      "topic": "제주·강원 대신 진안을 고른 이유",
-      "hook": "twist",
-      "cta": "number",
-      "text": "제주행 결제 직전에 손이 멋대로 KTX 앱을 열었음\n\n11월 마지막 주에 혼자 쉬려는데 제주는 비행기값, 강원은 눈 오기 전 운전이 걸려서 전주역에서 차로 45분인 진안으로 틀었음 ㅋㅋ 해 지기 전에 도착해서 호텔 앞 잔디밭 장작 사우나에서 마이산 보며 땀 뺐는데, 비행기 타고 온 것보다 몸이 훨씬 덜 지쳤음 ♨️ 난 혼자 쉬는 여행은 멀리 가는 순간 반은 망한다고 봄. 그날 사진은 인스타 @hongsamhotel 가면 있음\n너 혼자 여행 갈 때 이동시간 최대 몇 시간까지 참음? 숫자만\n#홍삼빌호텔 #진안여행 #국내여행추천",
-      "len": 295,
-      "images": [
-        "65.png",
-        "70.png",
-        "75.png"
-      ],
-      "post_id": "18097121756690119",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgFRz7rFjT0",
-      "views": 186,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": "ig_hotel"
-    },
     {
       "at": "2026-11-24 08:32",
       "topic": "아이랑 1박2일, 차 덜 타고 걸어서 되는 마이산 코스",
@@ -1067,7 +1047,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgwTWV8Feek",
       "views": 174,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": "threads_sauna",
       "ig_reply": "18404756893204136"
@@ -1134,7 +1114,7 @@
       ],
       "post_id": "18112481258637266",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgy4HaoFX4p",
-      "views": 142,
+      "views": 143,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1180,7 +1160,7 @@
       ],
       "post_id": "17912956290329961",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg06i4-lQdY",
-      "views": 383,
+      "views": 384,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1203,7 +1183,7 @@
       ],
       "post_id": "18116192543463221",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg1c6kFjVKd",
-      "views": 153,
+      "views": 154,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1226,7 +1206,7 @@
       ],
       "post_id": "17893335639620197",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg2M-13nF4v",
-      "views": 187,
+      "views": 196,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1249,7 +1229,7 @@
       ],
       "post_id": "18364825849175455",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg3fWjrFlNP",
-      "views": 350,
+      "views": 358,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1272,17 +1252,40 @@
       ],
       "post_id": "17959467420315591",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg4BueQjOOV",
-      "views": null,
-      "replies": null,
+      "views": 15,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": "threads_sauna",
       "ig_reply": "18433188457146374"
+    },
+    {
+      "at": "2026-12-13 20:32",
+      "topic": "겨울에만 여는 사우나 — 3월 30일까지라는 것",
+      "hook": "insider",
+      "cta": null,
+      "shape": "ask",
+      "voice": "staff",
+      "text": "사우나 끝나는 날짜를 은근 다들 모르고 옴\n장작 사우나는 3월 30일까지만 열고, 패키지 구성은 스레드 @jinan.sauna 에 있음\n근데 사우나는 한겨울이랑 3월 말 중에 언제가 더 끌림?\n\n#전북여행",
+      "len": 114,
+      "images": [
+        "KakaoTalk_261120_123009_01.jpg",
+        "67.png",
+        "KakaoTalk_261120_123050_71.jpg"
+      ],
+      "post_id": "17973270690238120",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/Dg4xx3nEa41",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": "threads_sauna",
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-13 13:30"
+    "checked_at": "2026-12-13 20:30"
   }
 }
