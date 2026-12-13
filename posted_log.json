@@ -1,26 +1,6 @@
 {
-  "count": 309,
+  "count": 310,
   "posts": [
-    {
-      "at": "2026-11-24 08:32",
-      "topic": "아이랑 1박2일, 차 덜 타고 걸어서 되는 마이산 코스",
-      "hook": "question",
-      "cta": "handsup",
-      "text": "아이랑 여행 갔다가 카시트에서 하루 다 보낸 사람?\n\n6살 조카랑 11월 말에 1박2일로 다녀왔는데, 마이산 도보권 숙소로 잡았더니 체크인하고 이틀 동안 차 키를 안 만졌음 ㅋㅋ 탑사까지 20분 걸어 올라가는데 애가 낙엽 밟고 돌멩이 줍느라 안아달라는 소리를 한 번도 안 함 🍂 난 애랑 가는 여행은 코스 많은 것보다 차 타는 시간 줄이는 게 반 이상이라고 봄.\n애 태우고 이동만 두 시간 넘게 해본 사람 손\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 246,
-      "images": [
-        "breakfast.png",
-        "35.png",
-        "32.png"
-      ],
-      "post_id": "17920746150533228",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgGkOiAmvoD",
-      "views": 389,
-      "replies": 0,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-11-24 13:32",
       "topic": "마이산 한 바퀴 돌고 바베큐장에서 저녁 먹는 하루",
@@ -1070,7 +1050,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgxDZ-qnGs4",
       "views": 324,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": "threads_sauna",
       "ig_reply": null
@@ -1183,7 +1163,7 @@
       ],
       "post_id": "18116192543463221",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg1c6kFjVKd",
-      "views": 154,
+      "views": 155,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1206,7 +1186,7 @@
       ],
       "post_id": "17893335639620197",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg2M-13nF4v",
-      "views": 196,
+      "views": 197,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1229,7 +1209,7 @@
       ],
       "post_id": "18364825849175455",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg3fWjrFlNP",
-      "views": 358,
+      "views": 360,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1275,17 +1255,40 @@
       ],
       "post_id": "17973270690238120",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg4xx3nEa41",
-      "views": null,
-      "replies": null,
+      "views": 190,
+      "replies": 0,
       "views_final": false,
       "slot": 3,
       "cross": "threads_sauna",
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-14 08:32",
+      "topic": "구글 리뷰를 읽는 직원의 마음 (4.6점)",
+      "hook": "compare",
+      "cta": null,
+      "shape": "list",
+      "voice": "staff",
+      "text": "별 다섯 개 리뷰랑 별 네 개 리뷰는 읽는 속도가 다름\n\n다섯 개는 스크롤하다 보면 어느새 지나가 있음\n네 개는 두 번 읽음. 어디서 한 개 깎였는지 찾느라\n별 하나는 폰을 괜히 멀리 두고 읽는데 결국 끝까지 읽게 됨",
+      "len": 121,
+      "images": [
+        "KakaoTalk_261120_123133_211.jpg",
+        "26.png",
+        "49.png"
+      ],
+      "post_id": "18082803797725763",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/Dg6EIcFH8dh",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 1,
+      "cross": null,
       "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-13 20:30"
+    "checked_at": "2026-12-14 08:30"
   }
 }
