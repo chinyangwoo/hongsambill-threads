@@ -3717,7 +3717,7 @@
     "reach": 45,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18121529579005414": {
     "at": "2026-12-01 20:14",
@@ -3739,7 +3739,7 @@
     "reach": 43,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "17890208841623042": {
     "at": "2026-12-02 09:27",
@@ -3761,7 +3761,7 @@
     "reach": 32,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18185723260432863": {
     "at": "2026-12-03 02:53",
@@ -3783,7 +3783,7 @@
     "reach": 61,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18111549035625471": {
     "at": "2026-12-03 14:40",
@@ -3805,7 +3805,7 @@
     "reach": 28,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18127450301291892": {
     "at": "2026-12-04 06:53",
@@ -3827,7 +3827,7 @@
     "reach": 27,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18027577403715279": {
     "at": "2026-12-04 15:24",
@@ -3849,7 +3849,7 @@
     "reach": 43,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18080456966774613": {
     "at": "2026-12-04 20:18",
@@ -3867,11 +3867,11 @@
     "media_type": "FEED",
     "likes": 5,
     "comments": 1,
-    "views": 141,
-    "reach": 68,
+    "views": 143,
+    "reach": 69,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18108194735643318": {
     "at": "2026-12-05 12:52",
@@ -3893,7 +3893,7 @@
     "reach": 44,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18122236520087170": {
     "at": "2026-12-05 23:45",
@@ -3915,7 +3915,7 @@
     "reach": 35,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18132461050884661": {
     "at": "2026-12-06 12:31",
@@ -3937,7 +3937,7 @@
     "reach": 32,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18293227777290726": {
     "at": "2026-12-06 23:44",
@@ -3959,7 +3959,7 @@
     "reach": 48,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18402049861202287": {
     "at": "2026-12-07 12:50",
@@ -3981,7 +3981,7 @@
     "reach": 36,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18146773213591797": {
     "at": "2026-12-08 02:40",
@@ -4003,7 +4003,7 @@
     "reach": 38,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18087953978482754": {
     "at": "2026-12-08 16:54",
@@ -4021,11 +4021,11 @@
     "media_type": "FEED",
     "likes": 1,
     "comments": 1,
-    "views": 85,
-    "reach": 34,
+    "views": 87,
+    "reach": 36,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18116010833603308": {
     "at": "2026-12-09 02:14",
@@ -4043,11 +4043,11 @@
     "media_type": "FEED",
     "likes": 1,
     "comments": 1,
-    "views": 74,
-    "reach": 37,
+    "views": 75,
+    "reach": 38,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18119781020026334": {
     "at": "2026-12-09 16:11",
@@ -4065,11 +4065,11 @@
     "media_type": "FEED",
     "likes": 0,
     "comments": 1,
-    "views": 42,
-    "reach": 21,
+    "views": 45,
+    "reach": 23,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18124556098973068": {
     "at": "2026-12-10 04:29",
@@ -4087,11 +4087,11 @@
     "media_type": "FEED",
     "likes": 1,
     "comments": 1,
-    "views": 54,
-    "reach": 26,
+    "views": 57,
+    "reach": 27,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18123477106999695": {
     "at": "2026-12-10 19:51",
@@ -4109,11 +4109,11 @@
     "media_type": "FEED",
     "likes": 1,
     "comments": 1,
-    "views": 111,
-    "reach": 45,
+    "views": 115,
+    "reach": 46,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18108100655018695": {
     "at": "2026-12-11 06:25",
@@ -4131,11 +4131,11 @@
     "media_type": "FEED",
     "likes": 2,
     "comments": 1,
-    "views": 58,
+    "views": 60,
     "reach": 22,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18098522150270243": {
     "at": "2026-12-11 20:51",
@@ -4151,13 +4151,13 @@
     ],
     "permalink": "https://www.instagram.com/p/DgzqdQ2FQob/",
     "media_type": "FEED",
-    "likes": 3,
-    "comments": 1,
-    "views": 71,
-    "reach": 32,
+    "likes": 4,
+    "comments": 2,
+    "views": 75,
+    "reach": 35,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "17929812213444500": {
     "at": "2026-12-12 07:28",
@@ -4175,11 +4175,11 @@
     "media_type": "FEED",
     "likes": 1,
     "comments": 1,
-    "views": 55,
-    "reach": 26,
+    "views": 64,
+    "reach": 29,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "18167078575500581": {
     "at": "2026-12-12 21:00",
@@ -4197,11 +4197,11 @@
     "media_type": "FEED",
     "likes": 2,
     "comments": 1,
-    "views": 48,
-    "reach": 24,
+    "views": 53,
+    "reach": 25,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
   },
   "17960464812027507": {
     "at": "2026-12-13 06:05",
@@ -4217,12 +4217,56 @@
     ],
     "permalink": "https://www.instagram.com/p/Dg3On81lAKo/",
     "media_type": "FEED",
-    "likes": 1,
+    "likes": 3,
     "comments": 1,
-    "views": 38,
-    "reach": 14,
+    "views": 48,
+    "reach": 20,
     "saved": 0,
     "shares": 0,
-    "fetched_at": "2026-12-13 23:04"
+    "fetched_at": "2026-12-15 00:12"
+  },
+  "18215388691366543": {
+    "at": "2026-12-13 18:49",
+    "slot": "AM",
+    "format": "carousel",
+    "cta_type": "구매",
+    "topic": "2025 우리술품평회 저도수탁주 부문 최우수상 — 심사에서 좋은 평가를 받은 맛의 포인트를 가볍게",
+    "hook": "심사위원도 반한 포인트는요?",
+    "images": [
+      "drive_strawberry_rice_wine_6.png",
+      "83.png",
+      "86.png"
+    ],
+    "permalink": "https://www.instagram.com/p/Dg4mBkPob_z/",
+    "media_type": "FEED",
+    "likes": 2,
+    "comments": 1,
+    "views": 64,
+    "reach": 29,
+    "saved": 0,
+    "shares": 0,
+    "fetched_at": "2026-12-15 00:12"
+  },
+  "18122282341789398": {
+    "at": "2026-12-14 05:25",
+    "slot": "PM",
+    "format": "carousel",
+    "cta_type": "공유",
+    "topic": "퇴근하고 딱 한 잔, 6도라서 부담 없이 마무리하는 밤",
+    "hook": "퇴근하고 뭐 마셔요",
+    "images": [
+      "14.png",
+      "drive_STRAW_04.png",
+      "25.png"
+    ],
+    "permalink": "https://www.instagram.com/p/Dg5u2t9lFVc/",
+    "media_type": "FEED",
+    "likes": 1,
+    "comments": 1,
+    "views": 31,
+    "reach": 15,
+    "saved": 0,
+    "shares": 0,
+    "fetched_at": "2026-12-15 00:12"
   }
 }
