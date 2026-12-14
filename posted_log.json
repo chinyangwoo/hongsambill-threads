@@ -1,26 +1,6 @@
 {
-  "count": 311,
+  "count": 312,
   "posts": [
-    {
-      "at": "2026-11-24 20:32",
-      "topic": "마이산 처음 갈 때 모르면 손해 보는 것",
-      "hook": "fail",
-      "cta": "metoo",
-      "text": "숙소 하나 잘못 잡아서 반나절을 길에 버렸음\n\n처음엔 전주에 숙소 잡고 마이산만 찍고 오면 되겠지 했는데, 전주역에서 진안까지 차로 45분이라 왕복 1시간 반을 하루에 두 번 뛰니까 차에서만 3시간 날림 ㅋㅋ 다음엔 마이산 도보권 호텔로 잡고 아침에 걸어서 올라갔다 와서 조식 먹었는데 하루가 두 배로 길었음 ⛰️ 난 마이산은 뭘 보냐보다 어디서 자냐가 손익을 가른다고 봄. 마이산 뷰 객실 사진은 인스타 @hongsamhotel 가면 있음\n숙소 멀리 잡았다가 이동시간에 후회한 적 있으면 ㅇㅇ\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 294,
-      "images": [
-        "38.png",
-        "23.png",
-        "80.png"
-      ],
-      "post_id": "18109344065341696",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgH2nMtILqn",
-      "views": 306,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": "ig_hotel"
-    },
     {
       "at": "2026-11-25 08:31",
       "topic": "서울에서 3시간, 사람 없는 조용한 여행지를 찾는 사람들에게",
@@ -1099,7 +1079,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgzoMZdlQ33",
       "views": 220,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": "threads_sauna",
       "ig_reply": null
@@ -1143,7 +1123,7 @@
       ],
       "post_id": "18116192543463221",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg1c6kFjVKd",
-      "views": 156,
+      "views": 157,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1189,7 +1169,7 @@
       ],
       "post_id": "18364825849175455",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg3fWjrFlNP",
-      "views": 362,
+      "views": 368,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1212,7 +1192,7 @@
       ],
       "post_id": "17959467420315591",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg4BueQjOOV",
-      "views": 16,
+      "views": 20,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1235,7 +1215,7 @@
       ],
       "post_id": "17973270690238120",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg4xx3nEa41",
-      "views": 199,
+      "views": 208,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1258,7 +1238,7 @@
       ],
       "post_id": "18082803797725763",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg6EIcFH8dh",
-      "views": 116,
+      "views": 120,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1281,17 +1261,40 @@
       ],
       "post_id": "17892334086689481",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg7WhoTG7y-",
-      "views": null,
-      "replies": null,
+      "views": 154,
+      "replies": 0,
       "views_final": false,
       "slot": 3,
       "cross": "ig_hotel",
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-15 08:32",
+      "topic": "겨울 1박 여행, 사람들은 어디까지 운전해서 가는지 — 호텔 일하는 사람이 궁금한 것",
+      "hook": "provoke",
+      "cta": null,
+      "shape": "list",
+      "voice": "staff",
+      "text": "강아지 태운 차는 주차장에 들어오는 속도가 다름\n\n뒷좌석에 담요 깔린 차가 많음\n시동 끄고도 바로 안 내리고 한번 뒤돌아봄\n서울에서 보통 3시간 걸리는데 휴게소 몇 번 섰는지는 은근 내가 궁금함",
+      "len": 108,
+      "images": [
+        "13.png",
+        "KakaoTalk_261120_123056_201.jpg",
+        "45.png"
+      ],
+      "post_id": "17916170547667320",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/Dg8o7PSiVCr",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 1,
+      "cross": null,
       "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-14 20:30"
+    "checked_at": "2026-12-15 08:30"
   }
 }
