@@ -1,26 +1,6 @@
 {
-  "count": 310,
+  "count": 311,
   "posts": [
-    {
-      "at": "2026-11-24 13:32",
-      "topic": "마이산 한 바퀴 돌고 바베큐장에서 저녁 먹는 하루",
-      "hook": "compare",
-      "cta": "recommend",
-      "text": "하산 후 맛집 웨이팅 대신 이쪽을 골라봤는데\n\n마이산 한 바퀴 돌고 내려오는 길에 정육점에서 목살 600g 사서 호텔 바베큐장으로 갔음. 16시부터 열어서 해 지기 전에 직화구이기에 불을 붙였는데, 산 보면서 굽는 첫 점이 진짜 달았음 🔥 바베큐장은 무료고 숯만 4인분 2만원이었음. 난 등산 뒤 저녁은 웨이팅 1시간보다 내가 굽는 게 낫다고 봄 ⛰️ 마이산 사진은 인스타 @hongsamhotel 가면 있음\n고기 다음 마무리는 냉면·라면·볶음밥 중 하나만 골라줘\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 277,
-      "images": [
-        "12.png",
-        "hotel_new_slide7.jpg",
-        "87.png"
-      ],
-      "post_id": "18099694577540865",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgHGlK5G3ZI",
-      "views": 177,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": "ig_hotel"
-    },
     {
       "at": "2026-11-24 20:32",
       "topic": "마이산 처음 갈 때 모르면 손해 보는 것",
@@ -1073,7 +1053,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DgyVvZNDjlT",
       "views": 620,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null,
       "ig_reply": null
@@ -1096,7 +1076,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dgy4HaoFX4p",
       "views": 143,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": "threads_sauna",
       "ig_reply": "18437763295147178"
@@ -1163,7 +1143,7 @@
       ],
       "post_id": "18116192543463221",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg1c6kFjVKd",
-      "views": 155,
+      "views": 156,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1186,7 +1166,7 @@
       ],
       "post_id": "17893335639620197",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg2M-13nF4v",
-      "views": 197,
+      "views": 198,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1209,7 +1189,7 @@
       ],
       "post_id": "18364825849175455",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg3fWjrFlNP",
-      "views": 360,
+      "views": 362,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1232,7 +1212,7 @@
       ],
       "post_id": "17959467420315591",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg4BueQjOOV",
-      "views": 15,
+      "views": 16,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1255,7 +1235,7 @@
       ],
       "post_id": "17973270690238120",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg4xx3nEa41",
-      "views": 190,
+      "views": 199,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1278,17 +1258,40 @@
       ],
       "post_id": "18082803797725763",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg6EIcFH8dh",
-      "views": null,
-      "replies": null,
+      "views": 116,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-14 20:32",
+      "topic": "여행 가서 숙소를 고를 때 뭘 제일 먼저 보는지 — 호텔 일하는 사람이 궁금한 것",
+      "hook": "question",
+      "cta": null,
+      "shape": "ssul",
+      "voice": "staff",
+      "text": "강아지 둘 데리고 숙소 알아보다 요금표에서 멈춘 사람\n\n전화 오면 첫마디가 \"두 마리인데요\"인 경우가 은근 있음. 우리는 한 마리는 무료고 두 마리째부터 마리당 3만원이라 계산이 금방 끝나는데, 뭐가 더 붙을까 조심스럽게 물어보는 목소리가 많음. 호텔 사진은 인스타 @hongsamhotel 에 올려둠. 말해주면 그 자리에서 더하기 해드리는 게 제일 편함.",
+      "len": 199,
+      "images": [
+        "81.png",
+        "28.png",
+        "82.jpg"
+      ],
+      "post_id": "17892334086689481",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/Dg7WhoTG7y-",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": "ig_hotel",
       "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-14 08:30"
+    "checked_at": "2026-12-14 20:30"
   }
 }
