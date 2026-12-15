@@ -1,26 +1,6 @@
 {
-  "count": 313,
+  "count": 314,
   "posts": [
-    {
-      "at": "2026-11-25 13:32",
-      "topic": "호캉스 대신 별멍, 진안고원의 밤하늘",
-      "hook": "insider",
-      "cta": "blank",
-      "text": "밤에 슬쩍 나가본 사람만 아는 게 있음\n\n사우나 마감 22시 직전 타임에 땀 빼고 나와서 호텔 앞 잔디밭에 서 있었는데, 주변에 불빛이 거의 없어서 하늘이 확 내려앉아 있었음 ㅋㅋ 서울에선 별 대여섯 개 보이면 많이 본 건데 여긴 목 아파서 10분 넘게 서 있었음 ✨ 호캉스는 수영장보다 밤하늘이 이긴다는 게 내 의견임. 마이산 사진은 인스타 @hongsamhotel 가면 있음\n별 보면 같이 보고 싶은 사람 1순위: ___ 한 단어로\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 261,
-      "images": [
-        "82.jpg",
-        "25.png",
-        "27.png"
-      ],
-      "post_id": "18139452829660362",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgJrYvvlYtP",
-      "views": 135,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": "ig_hotel"
-    },
     {
       "at": "2026-11-25 20:32",
       "topic": "진안 로컬 맛집과 숙소 주변 먹거리 이야기",
@@ -1105,7 +1085,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg1c6kFjVKd",
       "views": 157,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": "threads_sauna",
       "ig_reply": "18145273594715471"
@@ -1172,7 +1152,7 @@
       ],
       "post_id": "17959467420315591",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg4BueQjOOV",
-      "views": 20,
+      "views": 21,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1195,7 +1175,7 @@
       ],
       "post_id": "17973270690238120",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg4xx3nEa41",
-      "views": 208,
+      "views": 210,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1218,7 +1198,7 @@
       ],
       "post_id": "18082803797725763",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg6EIcFH8dh",
-      "views": 120,
+      "views": 123,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1241,7 +1221,7 @@
       ],
       "post_id": "17892334086689481",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg7WhoTG7y-",
-      "views": 156,
+      "views": 158,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1264,7 +1244,7 @@
       ],
       "post_id": "17916170547667320",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg8o7PSiVCr",
-      "views": 682,
+      "views": 695,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1287,17 +1267,40 @@
       ],
       "post_id": "18394462831233297",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg9LR--mqtI",
-      "views": null,
-      "replies": null,
+      "views": 130,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": "ig_hotel",
       "ig_reply": "17960041758032774"
+    },
+    {
+      "at": "2026-12-15 20:32",
+      "topic": "주차하고 나면 차를 다시 안 쓰는 손님들 (무료 주차, 마이산 도보권)",
+      "hook": "twist",
+      "cta": null,
+      "shape": "ssul",
+      "voice": "staff",
+      "text": "앞유리 서리가 체크아웃 아침까지 그대로인 차\n\n겨울엔 주차장 50칸 중에 이런 차가 꼭 몇 대 있음. 도착해서 시동 끄고 마이산 쪽으로 걸어가고, 저녁엔 바베큐장 갔다 오니까 차는 이틀째 아침에도 같은 자리를 지키는 중. 서리 긁을 일이 없어서 손님은 편한데 차가 좀 머쓱해 보임. 마이산 가는 길 사진은 인스타 @hongsamhotel 에 있음.\n\n#전북여행",
+      "len": 201,
+      "images": [
+        "5.png",
+        "32.png",
+        "KakaoTalk_261120_123125_131.jpg"
+      ],
+      "post_id": "18442056487146959",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/Dg97WmaEXMG",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": "ig_hotel",
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-15 13:30"
+    "checked_at": "2026-12-15 20:30"
   }
 }
