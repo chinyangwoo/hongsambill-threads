@@ -1,26 +1,6 @@
 {
-  "count": 317,
+  "count": 318,
   "posts": [
-    {
-      "at": "2026-11-26 20:32",
-      "topic": "고기만 사 오면 되는 항아리바베큐, 진안 흑돼지 구워 먹는 저녁",
-      "hook": "question",
-      "cta": "handsup",
-      "text": "저녁 메뉴 고르다 매번 웨이팅에 지는 사람\n\n11월 끝자락에 둘이 내려가서 인근 정육점에서 흑돼지 600g 사 들고 호텔 바베큐장 갔음 ㅋㅋ 16시부터 열어서 해 지기 전에 불을 올렸는데, 지글거리는 소리 들으면서 찬바람 맞아도 하나도 안 추웠음 🔥 바베큐장은 무료고 고기만 사 가면 되는데, 숯은 4인분 2만원이고 집게 같은 도구는 그냥 빌려줌. 난 흑돼지는 양념 없이 소금만 찍어야 이긴다고 봄. 바베큐장 사진은 인스타 @hongsamhotel 가면 있음\n고기 굽다 한 번 태워서 숯덩이 만들어본 사람 손\n#홍삼빌호텔 #진안여행 #진안가볼만한곳",
-      "len": 306,
-      "images": [
-        "63.png",
-        "69.png",
-        "79.jpg"
-      ],
-      "post_id": "18101967314390646",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgNAM_Dkfxr",
-      "views": 83,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": "ig_hotel"
-    },
     {
       "at": "2026-11-27 08:31",
       "topic": "객실 창으로 마이산 보며 멍때리기",
@@ -1117,7 +1097,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg4xx3nEa41",
       "views": 211,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": "threads_sauna",
       "ig_reply": null
@@ -1184,7 +1164,7 @@
       ],
       "post_id": "17916170547667320",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg8o7PSiVCr",
-      "views": 700,
+      "views": 701,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1207,7 +1187,7 @@
       ],
       "post_id": "18394462831233297",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg9LR--mqtI",
-      "views": 138,
+      "views": 142,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1230,7 +1210,7 @@
       ],
       "post_id": "18442056487146959",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg97WmaEXMG",
-      "views": 307,
+      "views": 309,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1253,7 +1233,7 @@
       ],
       "post_id": "17921714424532250",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg_NuC4lgwt",
-      "views": 285,
+      "views": 289,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1276,7 +1256,7 @@
       ],
       "post_id": "18404541130160280",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg_wE4EDZjN",
-      "views": 31,
+      "views": 36,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1299,17 +1279,40 @@
       ],
       "post_id": "18160388977539169",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhAgK_hINab",
-      "views": null,
-      "replies": null,
+      "views": 219,
+      "replies": 0,
       "views_final": false,
       "slot": 3,
       "cross": "ig_hotel",
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-17 08:32",
+      "topic": "항아리바베큐가 딱 1대라서 생기는 일",
+      "hook": "twist",
+      "cta": null,
+      "shape": "ask",
+      "voice": "staff",
+      "text": "직화구이기는 3대인데 항아리 앞에서만 다들 멈춤\n항아리는 딱 1대뿐이라 괜히 더 귀해 보이나 싶음\n직화랑 항아리, 둘 중에 하나 고르라면 뭐가 끌림?",
+      "len": 83,
+      "images": [
+        "87.png",
+        "58.png",
+        "42.png"
+      ],
+      "post_id": "18131488738921381",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhByhfRmxZv",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 1,
+      "cross": null,
       "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-16 20:30"
+    "checked_at": "2026-12-17 08:30"
   }
 }
