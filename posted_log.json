@@ -1,26 +1,6 @@
 {
-  "count": 316,
+  "count": 317,
   "posts": [
-    {
-      "at": "2026-11-26 13:31",
-      "topic": "사람 몰리는 단풍 명소 대신 조용한 마이산 단풍",
-      "hook": "number",
-      "cta": "metoo",
-      "text": "단풍 명소 주차 대기만 2시간 하고 알게 된 것\n\n작년엔 유명한 단풍 명소 가서 줄만 서다가 정작 단풍은 10분 보고 왔음 ㅋㅋ 올해는 11월 마지막 주에 혼자 마이산 쪽으로 내려갔는데, 올라가는 길에 마주친 사람이 딱 세 명이었음. 반쯤 진 붉은 잎이 바닥에 깔려서 내 발소리만 들렸음 🍁 내려와서 호텔 앞 잔디밭 장작 사우나에서 몸 데우니까 하루가 그냥 완성됨. 난 단풍은 절정보다 끝물이 낫다고 봄. 그날 찍은 마이산 사진은 인스타 @hongsamhotel 가면 있음\n단풍 명소 가서 사람 구경만 하고 온 적 있으면 ㅇㅇ\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 312,
-      "images": [
-        "38.png",
-        "31.png",
-        "67.png"
-      ],
-      "post_id": "18233508682331617",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgMQH3hANHq",
-      "views": 148,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": "ig_hotel"
-    },
     {
       "at": "2026-11-26 20:32",
       "topic": "고기만 사 오면 되는 항아리바베큐, 진안 흑돼지 구워 먹는 저녁",
@@ -1114,7 +1094,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg4BueQjOOV",
       "views": 22,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": "threads_sauna",
       "ig_reply": "18433188457146374"
@@ -1273,7 +1253,7 @@
       ],
       "post_id": "17921714424532250",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg_NuC4lgwt",
-      "views": 273,
+      "views": 285,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1296,17 +1276,40 @@
       ],
       "post_id": "18404541130160280",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg_wE4EDZjN",
-      "views": null,
-      "replies": null,
+      "views": 31,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": "ig_hotel",
       "ig_reply": "17998619817066408"
+    },
+    {
+      "at": "2026-12-16 20:32",
+      "topic": "바베큐장을 처음 쓰는 손님들이 자주 놓치는 것 — 고기는 직접 사 와야 한다는 것",
+      "hook": "question",
+      "cta": "handsup",
+      "shape": "list",
+      "voice": "staff",
+      "text": "숙소에 바베큐장 있다고 빈손으로 출발하는 사람\n고기는 우리가 안 팖. 오는 길에 정육점부터 들러야 함\n숯은 4인분 2만원이고 집게 같은 도구는 그냥 빌려줌\n체크인하고서야 고기 어디서 사냐고 묻는 경우가 은근 있더라\n고기 고르는 동안 인스타 @hongsamhotel 에서 마이산 사진이나 보고 있으면 됨\n여행 가서 장 다 보고 계산대 앞에서 뭐 하나 빠뜨린 걸 알아챈 사람 있음?",
+      "len": 211,
+      "images": [
+        "98.png",
+        "33.png",
+        "49.png"
+      ],
+      "post_id": "18160388977539169",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhAgK_hINab",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": "ig_hotel",
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-16 13:30"
+    "checked_at": "2026-12-16 20:30"
   }
 }
