@@ -1,26 +1,6 @@
 {
-  "count": 318,
+  "count": 319,
   "posts": [
-    {
-      "at": "2026-11-27 08:31",
-      "topic": "객실 창으로 마이산 보며 멍때리기",
-      "hook": "secret",
-      "cta": "ab",
-      "text": "이거 올리면 방 잡기 힘들어질까 봐 숨겨왔는데\n\n11월 마지막 주 평일에 혼자 내려가서 체크인하고 짐도 안 풀고 창가에 앉았는데, 마이산 두 봉우리가 창에 딱 걸려 있어서 커피 식는 줄도 모르고 1시간 넘게 멍때림 ☕ 폰은 한 번도 안 봤음 ㅋㅋ 마이산 뷰 객실이 43실 중 14실뿐인 게 제일 아까움. 난 혼자 여행엔 관광지 세 군데보다 창 하나가 낫다고 생각함\n혼자 가면 A 창가 멍 vs B 사우나 멍, A/B로만\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 252,
-      "images": [
-        "32.png",
-        "breakfast.png",
-        "66.png"
-      ],
-      "post_id": "17908666416600574",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgOSlr3oEl4",
-      "views": 205,
-      "replies": 0,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-11-27 13:32",
       "topic": "마이산 탑사 돌탑, 사진이랑 실물이 다른 이유",
@@ -1120,7 +1100,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg6EIcFH8dh",
       "views": 124,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null,
       "ig_reply": null
@@ -1233,7 +1213,7 @@
       ],
       "post_id": "17921714424532250",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg_NuC4lgwt",
-      "views": 289,
+      "views": 290,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1279,7 +1259,7 @@
       ],
       "post_id": "18160388977539169",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhAgK_hINab",
-      "views": 219,
+      "views": 222,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1302,17 +1282,40 @@
       ],
       "post_id": "18131488738921381",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhByhfRmxZv",
-      "views": null,
-      "replies": null,
+      "views": 199,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
       "ig_reply": null
+    },
+    {
+      "at": "2026-12-17 13:33",
+      "topic": "장작 사우나에 불 지피는 일 — 일하는 사람 쪽에서 본 사우나",
+      "hook": "number",
+      "cta": null,
+      "shape": "ssul",
+      "voice": "staff",
+      "text": "22시 마감인데 내 사우나는 한참 전에 시작함\n\n배럴 안에 장작 넣고 불이 잡힐 때까지 쪼그려 앉아 있는데, 처음엔 연기만 나서 마이산이 살짝 뿌옇게 보임. 퇴근하고 차 문 열면 내 옷에서 장작 냄새가 먼저 남. 본인은 모르고 다니다 차에서 알게 되는 거. 그 잔디밭은 인스타 @hongsamhotel 가면 보임.\n\n#전북여행",
+      "len": 182,
+      "images": [
+        "62.png",
+        "KakaoTalk_261120_123123_121.jpg",
+        "홍삼빌호텔_전경_1위문구_1080.jpg"
+      ],
+      "post_id": "18125504836949045",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhCU6NukVKW",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 2,
+      "cross": "ig_hotel",
+      "ig_reply": "18094555211275421"
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-17 08:30"
+    "checked_at": "2026-12-17 13:30"
   }
 }
