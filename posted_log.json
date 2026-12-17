@@ -1,26 +1,6 @@
 {
-  "count": 320,
+  "count": 321,
   "posts": [
-    {
-      "at": "2026-11-27 20:31",
-      "topic": "제주·강원 대신 진안을 고른 이유",
-      "hook": "compare",
-      "cta": "tag",
-      "text": "비행기 값 아끼려 골랐는데 더 푹 쉬고 와버림\n\n11월 마지막 주에 혼자 전주역에서 KTX 내려서 차로 45분 달렸더니 공항 줄도 대기도 없이 바로 체크인함 ㅋㅋ 짐 던져놓고 해 지기 전에 호텔 앞 잔디밭 장작 사우나에 들어갔는데, 찬바람 맞으며 마이산 보다가 몸이 달아오르는 온도차에 제주·강원이 하나도 안 부러웠음 🔥 난 혼자 쉬러 갈 땐 가는 길이 짧은 쪽이 이긴다고 봄. 사우나 사진은 인스타 @hongsamhotel 가면 있음\n맨날 제주 가자고만 하는 친구 한 명 태그해\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 286,
-      "images": [
-        "45.png",
-        "05_maisan_finland_sauna.png",
-        "83.png"
-      ],
-      "post_id": "18117711836332672",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgPk_ZPoHaS",
-      "views": 333,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": "ig_hotel"
-    },
     {
       "at": "2026-11-28 08:31",
       "topic": "아이랑 1박2일, 차 덜 타고 걸어서 되는 마이산 코스",
@@ -1103,7 +1083,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg7WhoTG7y-",
       "views": 163,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": "ig_hotel",
       "ig_reply": null
@@ -1170,7 +1150,7 @@
       ],
       "post_id": "18442056487146959",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg97WmaEXMG",
-      "views": 309,
+      "views": 310,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1193,7 +1173,7 @@
       ],
       "post_id": "17921714424532250",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg_NuC4lgwt",
-      "views": 290,
+      "views": 291,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1216,7 +1196,7 @@
       ],
       "post_id": "18404541130160280",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg_wE4EDZjN",
-      "views": 36,
+      "views": 37,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1239,7 +1219,7 @@
       ],
       "post_id": "18160388977539169",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhAgK_hINab",
-      "views": 226,
+      "views": 227,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1262,7 +1242,7 @@
       ],
       "post_id": "18131488738921381",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhByhfRmxZv",
-      "views": 201,
+      "views": 204,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1285,7 +1265,7 @@
       ],
       "post_id": "18125504836949045",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhCU6NukVKW",
-      "views": 17,
+      "views": 20,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1308,17 +1288,40 @@
       ],
       "post_id": "18214194973369731",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhDE8x8myBe",
-      "views": null,
-      "replies": null,
+      "views": 160,
+      "replies": 0,
       "views_final": false,
       "slot": 3,
       "cross": "ig_hotel",
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-18 08:32",
+      "topic": "낮 사우나와 밤 사우나 — 직원 개인 취향",
+      "hook": "question",
+      "cta": "ab",
+      "shape": "ssul",
+      "voice": "staff",
+      "text": "겨울 여행 가서 해가 너무 일찍 져서 당황한 사람\n\n겨울엔 해가 일찍 져서 밤이 길어지는데, 사우나는 나 개인적으로 낮파임. 밤엔 장작 타는 소리랑 주황 불빛이 좋긴 한데 마이산이 그냥 까만 덩어리로만 보여서 좀 아쉬움. 낮엔 잔디밭 너머로 두 봉우리가 다 보임. 그래서 산 보면서 땀 빼는 쪽이 좋음, 불 보면서 땀 빼는 쪽이 좋음?",
+      "len": 187,
+      "images": [
+        "22.png",
+        "34.jpg",
+        "35.png"
+      ],
+      "post_id": "18056380256621766",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhEXUMIoFHQ",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 1,
+      "cross": null,
       "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-17 20:30"
+    "checked_at": "2026-12-18 08:30"
   }
 }
