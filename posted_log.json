@@ -1,26 +1,6 @@
 {
-  "count": 321,
+  "count": 322,
   "posts": [
-    {
-      "at": "2026-11-28 08:31",
-      "topic": "아이랑 1박2일, 차 덜 타고 걸어서 되는 마이산 코스",
-      "hook": "number",
-      "cta": "handsup",
-      "text": "애랑 1박2일인데 운전은 3시간이 전부였음\n\n서울에서 3시간 달려서 호텔 주차장에 대고 나서 차 키를 한 번도 안 만짐 ㅋㅋ 마이산이 도보권이라 애 손 잡고 탑사 쪽으로 슬슬 걸어 올라갔는데, 카시트에 묶여 있다 풀려난 애가 제일 신나서 앞장서더라 🍂 다음 날 아침도 호텔 조식 먹고 또 걸어 나감. 난 애랑 여행은 많이 보는 것보다 차에 덜 앉아 있는 쪽이 이긴다고 봄\n애랑 차 안에서 \"아직 멀었어?\" 들어본 사람 손\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 253,
-      "images": [
-        "hotel_new_slide1.jpg",
-        "20.png",
-        "11_digital_detox.png"
-      ],
-      "post_id": "18385329577232857",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgQ3YXmFmqs",
-      "views": 6112,
-      "replies": 1,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-11-28 13:31",
       "topic": "마이산 한 바퀴 돌고 바베큐장에서 저녁 먹는 하루",
@@ -1106,7 +1086,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg8o7PSiVCr",
       "views": 701,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null,
       "ig_reply": null
@@ -1196,7 +1176,7 @@
       ],
       "post_id": "18404541130160280",
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg_wE4EDZjN",
-      "views": 37,
+      "views": 38,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1219,7 +1199,7 @@
       ],
       "post_id": "18160388977539169",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhAgK_hINab",
-      "views": 227,
+      "views": 228,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1242,7 +1222,7 @@
       ],
       "post_id": "18131488738921381",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhByhfRmxZv",
-      "views": 204,
+      "views": 205,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1265,7 +1245,7 @@
       ],
       "post_id": "18125504836949045",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhCU6NukVKW",
-      "views": 20,
+      "views": 21,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1288,7 +1268,7 @@
       ],
       "post_id": "18214194973369731",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhDE8x8myBe",
-      "views": 160,
+      "views": 162,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1311,17 +1291,40 @@
       ],
       "post_id": "18056380256621766",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhEXUMIoFHQ",
-      "views": null,
-      "replies": null,
+      "views": 246,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
       "ig_reply": null
+    },
+    {
+      "at": "2026-12-18 13:33",
+      "topic": "사우나에 12세 미만과 반려견이 못 들어가서 생기는 장면",
+      "hook": "twist",
+      "cta": "recommend",
+      "shape": "one",
+      "voice": "staff",
+      "text": "사우나 텐트 앞에서 애랑 강아지가 같이 입장 거절당함\n둘 다 구경 담당임. 마이산 모습은 @hongsamhotel 인스타 계정에 있고, 기다릴 때 뭐 하는지 하나만 알려줄래?\n\n#마이산",
+      "len": 103,
+      "images": [
+        "KakaoTalk_261120_123132_201.jpg",
+        "69.png",
+        "45.png"
+      ],
+      "post_id": "18105864878550843",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhE5ug1m8Nv",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 2,
+      "cross": "ig_hotel",
+      "ig_reply": "18111902867457653"
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-18 08:30"
+    "checked_at": "2026-12-18 13:30"
   }
 }
