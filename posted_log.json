@@ -1,26 +1,6 @@
 {
-  "count": 322,
+  "count": 323,
   "posts": [
-    {
-      "at": "2026-11-28 13:31",
-      "topic": "마이산 한 바퀴 돌고 바베큐장에서 저녁 먹는 하루",
-      "hook": "question",
-      "cta": "number",
-      "text": "하루 종일 걷고 나면 고기 생각밖에 안 나는 사람?\n\n마이산 한 바퀴 돌고 나니까 폰 걸음수가 1만 4천 보 찍혀 있었음 ㅋㅋ 다리 풀리기 전에 정육점에서 목살 사 들고 16시 맞춰 호텔 바베큐장으로 갔는데, 숯 올리고 한 점 먹는 순간 걸은 게 전부 보상받는 기분이었음 🔥 바베큐장은 무료고 숯만 4인분 2만원임. 난 이런 날엔 삼겹살보다 목살이 맞다고 봄. 연기 폴폴 나던 그날 사진은 인스타 @hongsamhotel 에 올려놨음\n너네 하루 몇 보 걸으면 고기 먹을 자격 생김? 숫자만\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 291,
-      "images": [
-        "64.png",
-        "52.png",
-        "76.png"
-      ],
-      "post_id": "18094303367228151",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgRZuIAkU5A",
-      "views": 45,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": "ig_hotel"
-    },
     {
       "at": "2026-11-28 20:31",
       "topic": "마이산 처음 갈 때 모르면 손해 보는 것",
@@ -1109,7 +1089,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg9LR--mqtI",
       "views": 142,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": "ig_hotel",
       "ig_reply": "17960041758032774"
@@ -1268,7 +1248,7 @@
       ],
       "post_id": "18214194973369731",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhDE8x8myBe",
-      "views": 162,
+      "views": 164,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1291,7 +1271,7 @@
       ],
       "post_id": "18056380256621766",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhEXUMIoFHQ",
-      "views": 246,
+      "views": 250,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1314,17 +1294,40 @@
       ],
       "post_id": "18105864878550843",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhE5ug1m8Nv",
-      "views": null,
-      "replies": null,
+      "views": 8,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": "ig_hotel",
       "ig_reply": "18111902867457653"
+    },
+    {
+      "at": "2026-12-18 20:32",
+      "topic": "마이산 보이는 방이 43실 중 14실뿐이라는 것",
+      "hook": "insider",
+      "cta": null,
+      "shape": "ssul",
+      "voice": "staff",
+      "text": "마이산 보이는 방은 예약할 때 따로 봐야 함\n\n43실 중에 14실이라 생각보다 적음. 인스타 @hongsamhotel 에서 마이산 사진 보고 오는 손님이 많은데, 예약할 때 뷰 객실인지는 안 보고 넘어가는 경우가 꽤 있음. 체크인하는 자리에서 내가 먼저 말 꺼내기도 좀 머쓱해서 여기다 적어둠.",
+      "len": 164,
+      "images": [
+        "KakaoTalk_261120_123056_211.jpg",
+        "99.png",
+        "64.png"
+      ],
+      "post_id": "18113316890370604",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhFpxMxIWKD",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": "ig_hotel",
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-18 13:30"
+    "checked_at": "2026-12-18 20:30"
   }
 }
