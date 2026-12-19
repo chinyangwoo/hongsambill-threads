@@ -1,26 +1,6 @@
 {
-  "count": 325,
+  "count": 326,
   "posts": [
-    {
-      "at": "2026-11-29 13:32",
-      "topic": "호캉스 대신 별멍, 진안고원의 밤하늘",
-      "hook": "twist",
-      "cta": "recommend",
-      "text": "체크인만 하고 침대는 거의 쳐다도 안 봄\n\n11월 끝자락 평일에 혼자 내려가서 짐 던지고 호텔 앞 잔디밭 장작 사우나에 들어갔는데, 고개 들었더니 별이 쏟아져서 나올 타이밍을 놓침 ㅋㅋ 22시 마감이라 시간이 얼마 안 남았는데도 40분 넘게 목 꺾고 하늘만 봄 ✨ 호캉스 가면 침대에서 폰만 봤는데 이번엔 한 번도 안 켬. 난 혼자 쉬러 갈 땐 방 컨디션보다 밤하늘이 더 크다고 생각함. 마이산 실루엣 찍어둔 건 인스타 @hongsamhotel 가면 있음\n별 보러 가본 곳 중 제일 잘 보인 데 하나만 알려줘\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 302,
-      "images": [
-        "39.png",
-        "80.png",
-        "hotel_new_slide3.jpg"
-      ],
-      "post_id": "17958899295282676",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgT-ihDEU3M",
-      "views": 404,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": "ig_hotel"
-    },
     {
       "at": "2026-11-29 20:32",
       "topic": "진안 로컬 맛집과 숙소 주변 먹거리 이야기",
@@ -1118,7 +1098,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg_wE4EDZjN",
       "views": 38,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": "ig_hotel",
       "ig_reply": "17998619817066408"
@@ -1208,7 +1188,7 @@
       ],
       "post_id": "18214194973369731",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhDE8x8myBe",
-      "views": 167,
+      "views": 171,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1231,7 +1211,7 @@
       ],
       "post_id": "18056380256621766",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhEXUMIoFHQ",
-      "views": 260,
+      "views": 261,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1254,7 +1234,7 @@
       ],
       "post_id": "18105864878550843",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhE5ug1m8Nv",
-      "views": 16,
+      "views": 19,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1277,7 +1257,7 @@
       ],
       "post_id": "18113316890370604",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhFpxMxIWKD",
-      "views": 164,
+      "views": 168,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1300,7 +1280,7 @@
       ],
       "post_id": "18022905824974813",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhG8ICeI9FO",
-      "views": 415,
+      "views": 432,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1323,17 +1303,40 @@
       ],
       "post_id": "17918011827576028",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhHefcTHK_m",
-      "views": null,
-      "replies": null,
+      "views": 145,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": "ig_hotel",
       "ig_reply": "18034280507871147"
+    },
+    {
+      "at": "2026-12-19 20:32",
+      "topic": "조식 시간(07~09시)과 아침에 마이산으로 걸어 나가는 손님들의 순서",
+      "hook": "number",
+      "cta": null,
+      "shape": "list",
+      "voice": "staff",
+      "text": "겨울 아침엔 조식 07시 전에 현관이 먼저 붐빔\n커피 한 잔 들고 마이산 쪽으로 먼저 나가는 사람\n밥 먹고 가자던 일행은 식당에 아직 앉아 있음\n마지막은 9시 마감 앞두고 장갑 찾으러 방에 다시 올라가는 사람\n그 길에서 보이는 마이산은 인스타 @hongsamhotel 에도 있음\n#진안여행",
+      "len": 161,
+      "images": [
+        "41.png",
+        "60.png",
+        "홍삼빌호텔_전경_1080.jpg"
+      ],
+      "post_id": "17922051930265078",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhIOkUam6_L",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": "ig_hotel",
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-19 13:30"
+    "checked_at": "2026-12-19 20:30"
   }
 }
