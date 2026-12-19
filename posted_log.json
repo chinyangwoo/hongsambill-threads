@@ -1,26 +1,6 @@
 {
-  "count": 324,
+  "count": 325,
   "posts": [
-    {
-      "at": "2026-11-29 08:31",
-      "topic": "서울에서 3시간, 사람 없는 조용한 여행지를 찾는 사람들에게",
-      "hook": "insider",
-      "cta": "ab",
-      "text": "11월 말에 사람 없는 데 찾는 사람만 아는 팁 푼다\n\n서울에서 차로 3시간 내려가 홍삼빌호텔에 짐 던지고, 해 진 뒤에 호텔 앞 잔디밭 장작 사우나에 들어갔음 ㅋㅋ 단풍 지고 첫눈 오기 전이라 그런지 밤엔 나 말곤 아무도 없었고, 어두운 마이산 실루엣 보면서 몸 데우다 나오니까 찬 공기가 그렇게 좋을 수가 없었음 🌙 예약순에 22시 마감이라 늦으면 못 하니까 도착하면 시간부터 잡아둬. 난 사우나는 낮보다 밤이 두 배 낫다고 봄.\n사우나는 A 낮 B 밤, 너네는? A/B로만\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 285,
-      "images": [
-        "40.png",
-        "69.png",
-        "breakfast.png"
-      ],
-      "post_id": "17920691520522102",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgTcLqIHDfE",
-      "views": 3957,
-      "replies": 2,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-11-29 13:32",
       "topic": "호캉스 대신 별멍, 진안고원의 밤하늘",
@@ -1115,7 +1095,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/Dg_NuC4lgwt",
       "views": 291,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null,
       "ig_reply": null
@@ -1274,7 +1254,7 @@
       ],
       "post_id": "18105864878550843",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhE5ug1m8Nv",
-      "views": 14,
+      "views": 16,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1297,7 +1277,7 @@
       ],
       "post_id": "18113316890370604",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhFpxMxIWKD",
-      "views": 159,
+      "views": 164,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1320,17 +1300,40 @@
       ],
       "post_id": "18022905824974813",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhG8ICeI9FO",
-      "views": null,
-      "replies": null,
+      "views": 415,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
       "ig_reply": null
+    },
+    {
+      "at": "2026-12-19 13:33",
+      "topic": "펫룸과 드라이머신 있는 방 — 개가 주인보다 편한 호텔",
+      "hook": "question",
+      "cta": "handsup",
+      "shape": "ssul",
+      "voice": "staff",
+      "text": "눈 오는 날 산책하고 와서 개 발 닦다 진 빠지는 사람\n\n펫룸 10실 중 3실은 반려견 드라이머신이 있는 퍼스트 독룸임. 겨울엔 수건 한 장으로 끝날 일이 아니라서 이 방부터 찾는 분이 많음. 인스타 @hongsamhotel 가면 방이랑 마이산 사진 있고, 반려견은 1마리까지 무료인데 2마리째부턴 마리당 3만원임. 겨울 산책 끝나고 젖은 개 발 닦다가 수건 바닥난 사람 있음?\n\n#국내여행",
+      "len": 218,
+      "images": [
+        "57.png",
+        "KakaoTalk_261120_123052_111.jpg",
+        "29.png"
+      ],
+      "post_id": "17918011827576028",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhHefcTHK_m",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 2,
+      "cross": "ig_hotel",
+      "ig_reply": "18034280507871147"
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-19 08:30"
+    "checked_at": "2026-12-19 13:30"
   }
 }
