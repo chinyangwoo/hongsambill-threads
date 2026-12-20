@@ -1,26 +1,6 @@
 {
-  "count": 328,
+  "count": 329,
   "posts": [
-    {
-      "at": "2026-11-30 13:31",
-      "topic": "사람 몰리는 단풍 명소 대신 조용한 마이산 단풍",
-      "hook": "insider",
-      "cta": "metoo",
-      "text": "단풍철에 줄 안 서는 사람들만 아는 팁 푼다\n\n다들 유명 단풍 명소에서 주차 대기할 때 난 홍삼빌호텔 무료 주차장에 차 세워두고 걸어서 마이산 갔음 ㅋㅋ 12월 첫 주라 단풍이 반쯤 남아 있었는데, 탑사 가는 길에서 마주친 사람이 딱 3명이었음 🍂 붉은 잎 밟는 소리만 들려서 걷다 말고 폰 꺼낸 게 열 번은 넘음. 난 단풍은 절정보다 끝물이 낫다고 봄.\n걷다가 자꾸 폰부터 꺼내는 거 나만 그래? 맞으면 ㅇㅇ\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 247,
-      "images": [
-        "53.png",
-        "31.png",
-        "65.png"
-      ],
-      "post_id": "18374289412243601",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgWjTxbl5EX",
-      "views": 218,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": null
-    },
     {
       "at": "2026-11-30 20:31",
       "topic": "고기만 사 오면 되는 항아리바베큐, 진안 흑돼지 구워 먹는 저녁",
@@ -1127,7 +1107,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhCU6NukVKW",
       "views": 24,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": "ig_hotel",
       "ig_reply": "18094555211275421"
@@ -1148,7 +1128,7 @@
       ],
       "post_id": "18214194973369731",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhDE8x8myBe",
-      "views": 174,
+      "views": 175,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1240,7 +1220,7 @@
       ],
       "post_id": "18022905824974813",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhG8ICeI9FO",
-      "views": 448,
+      "views": 450,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1286,7 +1266,7 @@
       ],
       "post_id": "17922051930265078",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhIOkUam6_L",
-      "views": 227,
+      "views": 228,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1309,7 +1289,7 @@
       ],
       "post_id": "18400139218224430",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhJg8OND_YN",
-      "views": 279,
+      "views": 282,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1332,17 +1312,40 @@
       ],
       "post_id": "18115109000105920",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhKDR4_F0Rw",
-      "views": null,
-      "replies": null,
+      "views": 294,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": "ig_hotel",
       "ig_reply": "17876502939646867"
+    },
+    {
+      "at": "2026-12-20 20:32",
+      "topic": "호텔 밤이 너무 조용하다는 것 — 일하는 사람의 솔직한 생각",
+      "hook": "compare",
+      "cta": null,
+      "shape": "ask",
+      "voice": "staff",
+      "text": "도시 밤이랑 마이산 밤은 소리부터 다름\n\n밤 10시 넘으면 복도에서 내 발소리만 들려서 괜히 살금살금 다님. 사진은 인스타 @hongsamhotel 에 있는데, 여행 가서 이 정도로 조용한 밤은 좋음 심심함?",
+      "len": 116,
+      "images": [
+        "96.png",
+        "21.png",
+        "42.png"
+      ],
+      "post_id": "17996394939107192",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhKzUwolsa9",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": "ig_hotel",
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-20 13:30"
+    "checked_at": "2026-12-20 20:30"
   }
 }
