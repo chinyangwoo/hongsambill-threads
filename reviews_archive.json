@@ -1,9 +1,23 @@
 {
- "updated": "2026-12-14 19:14",
+ "updated": "2026-12-21 08:45",
  "average_rating": "4.7",
- "total_review_count": "276",
- "count": 276,
+ "total_review_count": "278",
+ "count": 278,
  "reviews": [
+  {
+   "id": "AbFvOqlM9Zo98HDWeujUUVm6OZYZos4JIlWh4rBdYwM-oKImKmOhGoy7tm8HjApw3bS8eBJXmDJcIQ",
+   "stars": 5,
+   "text": "편안하고 친절한 호텔이에요^^ 행복한 추억 가지고 갑니다^^ 봄 여름 가을이 더 기대되는.. 재방문 꼭 할 거에요!!",
+   "created": "2026-12-20",
+   "replied": true
+  },
+  {
+   "id": "AbFvOqnKfKXzYSQvZr0O8tKXFcRaO5w64Zcz8IVqpJ4qW1omHk81kn4A3DblqZn-Apxv7oG6LNO3",
+   "stars": 5,
+   "text": "이번 진안 여행에서 머물렀던 '홍삼빌' 덕분에 정말 편안하고 기분 좋은 휴식을 취하고 갑니다.\n숙소에 들어서자마자 느껴지는 깔끔하고 정돈된 분위기가 아주 인상적이었습니다. 객실 침구도 뽀송뽀송하고 청결하게 관리되어 있어서 여행의 피로를 말끔히 풀고 꿀잠을 잤네요. 직원분들도 한결같이 친절하게 응대해 주셔서 머무는 내내 대접받는 기분이 들었습니다.\n주변 자연 경관과 어우러져 조용하게 힐링하기에도 참 좋은 곳입니다. 덕분에 진안에 대한 좋은 추억을 안고 돌아갑니다. 다음번 진안 여행에도 망설임 없이 다시 찾고 싶은 숙소예요. 번창하세요!",
+   "created": "2026-12-17",
+   "replied": true
+  },
   {
    "id": "AbFvOqkj8qECga5-BHUkaVK1K6zyaSA0RNo7x9EWchhw88qEf4VXkMZ10HM0-kw_8bbQmGdVrT-LYg",
    "stars": 5,
@@ -796,7 +810,7 @@
    "replied": true
   },
   {
-   "id": "AbFvOqmUYTXHRLl9L4-kDQ6pSllQ3hDRw1b9R9auaff6avVCKay6bxqmo19EOYmn7kOrfEfkYmMxTw",
+   "id": "AbFvOqkeYHuTc0q5LqMQPfYSvq5kolyVNW9DiAVZsHIsKU-52EVTRuV8UNLbX52yI_OAh05M5w3pAA",
    "stars": 4,
    "text": "늦은밤 도착했지만 안내도 깔끔하고 서비스 좋네요. 객실도 깨끗하고 맘에들어요",
    "created": "2026-08-08",
