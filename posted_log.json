@@ -1,26 +1,6 @@
 {
-  "count": 330,
+  "count": 331,
   "posts": [
-    {
-      "at": "2026-12-01 08:31",
-      "topic": "객실 창으로 마이산 보며 멍때리기",
-      "hook": "number",
-      "cta": "number",
-      "text": "체크인하고 창문 앞에 앉았다가 95분이 사라짐\n\n12월 첫 주 평일에 혼자 내려가서 마이산 뷰 객실에 들어가자마자 의자를 창 쪽으로 돌려 앉았는데, 마이산이 창에 꽉 차서 폰 볼 생각이 안 들었음 ㅋㅋ 정신 차려보니 95분이 지났고 믹스커피는 이미 식어 있었음 ☕ 홍삼빌호텔 마이산 뷰 객실은 43실 중 14실뿐이라 예약할 때 뷰 객실인지 꼭 확인해. 난 호캉스는 나가서 노는 것보다 창 앞에 앉아 있는 게 본전 뽑는 거라고 봄.\n너네 폰 안 보고 멍때리는 시간 하루 몇 분? 숫자만\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 288,
-      "images": [
-        "41.png",
-        "55.png",
-        "19.png"
-      ],
-      "post_id": "17992255296091791",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgYlxTJgMLS",
-      "views": 158,
-      "replies": 0,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-12-01 13:31",
       "topic": "마이산 탑사 돌탑, 사진이랑 실물이 다른 이유",
@@ -1133,7 +1113,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhEXUMIoFHQ",
       "views": 264,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null,
       "ig_reply": null
@@ -1223,7 +1203,7 @@
       ],
       "post_id": "17918011827576028",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhHefcTHK_m",
-      "views": 167,
+      "views": 168,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1292,7 +1272,7 @@
       ],
       "post_id": "18115109000105920",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhKDR4_F0Rw",
-      "views": 302,
+      "views": 305,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1315,7 +1295,7 @@
       ],
       "post_id": "17996394939107192",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhKzUwolsa9",
-      "views": 275,
+      "views": 276,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1338,17 +1318,40 @@
       ],
       "post_id": "18169778980427893",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhMFtXJlKzv",
-      "views": null,
-      "replies": null,
+      "views": 287,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
       "ig_reply": null
+    },
+    {
+      "at": "2026-12-21 13:33",
+      "topic": "객실 43실짜리 호텔에서 일한다는 것 — 손님 얼굴이 기억나는 규모",
+      "hook": "secret",
+      "cta": "debate",
+      "shape": "list",
+      "voice": "staff",
+      "text": "이름보다 얼굴이 먼저 외워져서 좀 곤란함\n\n텐트 사우나는 2인용이 딱 두 개\n예약순이라 저녁엔 현관에서 같은 얼굴을 두 번 마주치기도 하고\n22시 마감 뒤에 나오는 사람들은 말수가 좀 줄어 있음\n\n호텔은 작을수록 사람이 기억에 남는다고 생각하는데 아닌 사람 있어?",
+      "len": 147,
+      "images": [
+        "KakaoTalk_261120_123050_51.jpg",
+        "84.png",
+        "KakaoTalk_261120_123048_11.jpg"
+      ],
+      "post_id": "18043209731905732",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhMoEbBEae0",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 2,
+      "cross": null,
+      "ig_reply": "18134162968637478"
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-21 08:30"
+    "checked_at": "2026-12-21 13:30"
   }
 }
