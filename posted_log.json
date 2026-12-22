@@ -1,26 +1,6 @@
 {
-  "count": 335,
+  "count": 336,
   "posts": [
-    {
-      "at": "2026-12-02 20:31",
-      "topic": "마이산 처음 갈 때 모르면 손해 보는 것",
-      "hook": "twist",
-      "cta": "tag",
-      "text": "도착하고 나서 차 키를 한 번도 안 썼음\n\n서울에서 3시간 운전해 내려와서 마이산은 당연히 또 차로 가는 줄 알았음 ㅋㅋ 근데 홍삼빌호텔이 마이산 도보권이라 무료 주차장에 세워두고 12월 첫 주 찬 공기 맞으며 그냥 걸어감 🚶 처음 가는 사람들은 주차부터 걱정하는데 그 고민 자체가 필요 없었음. 난 처음 가는 산은 입구 가까운 숙소부터 잡는 게 제일 안 손해라고 봄.\n운전대 잡기 싫어하는 친구 한 명 태그해\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 247,
-      "images": [
-        "52.png",
-        "47.png",
-        "38.png"
-      ],
-      "post_id": "18028436939942033",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Dgcc97sG4Ii",
-      "views": 1240,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": null
-    },
     {
       "at": "2026-12-03 08:31",
       "topic": "서울에서 3시간, 사람 없는 조용한 여행지를 찾는 사람들에게",
@@ -1148,7 +1128,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhIOkUam6_L",
       "views": 232,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": "ig_hotel",
       "ig_reply": null
@@ -1284,7 +1264,7 @@
       ],
       "post_id": "17924155692253687",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhNYHAUkWtg",
-      "views": 139,
+      "views": 140,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1307,7 +1287,7 @@
       ],
       "post_id": "18112577815957837",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhOqfeaiYm2",
-      "views": 409,
+      "views": 417,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1330,7 +1310,7 @@
       ],
       "post_id": "17972940714012414",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhPM3GZIUm_",
-      "views": 44,
+      "views": 47,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1353,10 +1333,33 @@
       ],
       "post_id": "18115050368240984",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhP854yFjnb",
+      "views": 417,
+      "replies": 0,
+      "views_final": false,
+      "slot": 3,
+      "cross": null,
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-23 08:32",
+      "topic": "구글 리뷰를 읽는 직원의 마음 (4.6점)",
+      "hook": "number",
+      "cta": null,
+      "shape": "ask",
+      "voice": "staff",
+      "text": "4.6점 앞에서 가끔 0.4가 신경 쓰임\n별 4개 남긴 리뷰는 괜히 두 번 읽게 되더라\n숙소에 별 4개 줄 때 제일 아쉬운 건 보통 뭐임?\n\n#진안여행",
+      "len": 84,
+      "images": [
+        "45.png",
+        "34.png",
+        "KakaoTalk_261120_123131_191.jpg"
+      ],
+      "post_id": "18587078860074670",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhRPUS8kb8f",
       "views": null,
       "replies": null,
       "views_final": false,
-      "slot": 3,
+      "slot": 1,
       "cross": null,
       "ig_reply": null
     }
@@ -1364,6 +1367,6 @@
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-22 20:30"
+    "checked_at": "2026-12-23 08:30"
   }
 }
