@@ -1,26 +1,6 @@
 {
-  "count": 333,
+  "count": 334,
   "posts": [
-    {
-      "at": "2026-12-02 08:32",
-      "topic": "아이랑 1박2일, 차 덜 타고 걸어서 되는 마이산 코스",
-      "hook": "fail",
-      "cta": "debate",
-      "text": "애 데리고 일정 5개 욱여넣은 거 진짜 후회함\n\n처음엔 가는 길에 들를 데까지 5곳을 짰는데, 서울에서 3시간 달려온 애가 카시트에서 이미 녹초라 전부 접었음 ㅋㅋ 홍삼빌호텔 무료 주차장에 차 세워두고 마이산 쪽으로 걸어서 다녀오는 것만 남겼더니 오히려 애가 제일 신나 했음 🚶 차를 안 타니까 카시트 실랑이도 없고, 힘들다 하면 그 자리에서 바로 쉬었음. 난 애랑은 코스 개수보다 차 덜 타는 게 훨씬 중요하다고 봄.\n애랑 여행은 하루 일정 2개 넘으면 망함, 아니라는 사람?\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 285,
-      "images": [
-        "31.png",
-        "running.png",
-        "43.png"
-      ],
-      "post_id": "18153050848559606",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgbKlMiEXqT",
-      "views": 181,
-      "replies": 0,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-12-02 13:32",
       "topic": "마이산 한 바퀴 돌고 바베큐장에서 저녁 먹는 하루",
@@ -1142,7 +1122,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhG8ICeI9FO",
       "views": 454,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null,
       "ig_reply": null
@@ -1347,17 +1327,40 @@
       ],
       "post_id": "18112577815957837",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhOqfeaiYm2",
-      "views": null,
-      "replies": null,
+      "views": 405,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
       "ig_reply": null
+    },
+    {
+      "at": "2026-12-22 13:32",
+      "topic": "비·바람 심한 날 바베큐장을 닫아야 할 때",
+      "hook": "twist",
+      "cta": null,
+      "shape": "one",
+      "voice": "staff",
+      "text": "바람 센 날엔 풍속 앱을 손님보다 내가 더 자주 봄\n바베큐장 닫기로 한 날엔 쌓아둔 숯 포대를 괜히 한 번 더 쳐다보게 됨\n\n#전북여행",
+      "len": 75,
+      "images": [
+        "KakaoTalk_261120_123128_161.jpg",
+        "KakaoTalk_261120_123055_191.jpg",
+        "KakaoTalk_261120_123114_51.jpg"
+      ],
+      "post_id": "17972940714012414",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhPM3GZIUm_",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 2,
+      "cross": null,
+      "ig_reply": "18104741348427969"
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-22 08:30"
+    "checked_at": "2026-12-22 13:30"
   }
 }
