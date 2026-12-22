@@ -1,26 +1,6 @@
 {
-  "count": 334,
+  "count": 335,
   "posts": [
-    {
-      "at": "2026-12-02 13:32",
-      "topic": "마이산 한 바퀴 돌고 바베큐장에서 저녁 먹는 하루",
-      "hook": "number",
-      "cta": "number",
-      "text": "1만 8천 보 찍은 날 먹은 저녁이 아직도 생각남\n\n12월 첫 주에 홍삼빌호텔 무료 주차장에 차 세워두고 마이산 한 바퀴 돌고 왔더니 폰 걸음 수가 진짜 18,000이었음 ㅋㅋ 다리 풀려서 오는 길에 정육점에서 삼겹살 사 들고 바베큐장 갔는데, 숯 4인분 2만원이고 집게는 빌려주고 장소 이용은 무료였음 🔥 찬바람에 얼었던 손이 불판 앞에서 녹는 게 맛의 반이었음. 난 바베큐는 고기 등급보다 얼마나 걷고 왔냐가 맛을 정한다고 봄.\n너네 여행 가면 하루에 몇 보 걸음? 숫자만\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 284,
-      "images": [
-        "hotel_new_slide9.jpg",
-        "78.png",
-        "83.png"
-      ],
-      "post_id": "18116158547130377",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Dgbs7ZQmziE",
-      "views": 148,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": null
-    },
     {
       "at": "2026-12-02 20:31",
       "topic": "마이산 처음 갈 때 모르면 손해 보는 것",
@@ -1145,7 +1125,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhHefcTHK_m",
       "views": 171,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": "ig_hotel",
       "ig_reply": "18034280507871147"
@@ -1212,7 +1192,7 @@
       ],
       "post_id": "18115109000105920",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhKDR4_F0Rw",
-      "views": 309,
+      "views": 310,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1304,7 +1284,7 @@
       ],
       "post_id": "17924155692253687",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhNYHAUkWtg",
-      "views": 137,
+      "views": 139,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1327,7 +1307,7 @@
       ],
       "post_id": "18112577815957837",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhOqfeaiYm2",
-      "views": 405,
+      "views": 409,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1350,17 +1330,40 @@
       ],
       "post_id": "17972940714012414",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhPM3GZIUm_",
-      "views": null,
-      "replies": null,
+      "views": 44,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": null,
       "ig_reply": "18104741348427969"
+    },
+    {
+      "at": "2026-12-22 20:32",
+      "topic": "겨울에만 여는 사우나 — 3월 30일까지라는 것",
+      "hook": "provoke",
+      "cta": "metoo",
+      "shape": "ssul",
+      "voice": "staff",
+      "text": "솔직히 3월 30일은 너무 애매한 날짜임\n\n시즌 끝이 3월 30일인데 달력 볼 때마다 하루만 더 하면 31일이라 깔끔할 텐데 싶음. 3월에도 사우나 되냐고 묻는 손님이 보통인데 되긴 됨, 30일까지. 장작 쌓인 걸 보면 마지막 날이 괜히 머릿속에서 계산되고 있고. 이런 어정쩡한 날짜에 혼자 걸리는 거 나만 그런가?",
+      "len": 176,
+      "images": [
+        "67.png",
+        "KakaoTalk_261120_123111_31.jpg",
+        "KakaoTalk_261120_123055_191.jpg"
+      ],
+      "post_id": "18115050368240984",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhP854yFjnb",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": null,
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-22 13:30"
+    "checked_at": "2026-12-22 20:30"
   }
 }
