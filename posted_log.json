@@ -1,26 +1,6 @@
 {
-  "count": 337,
+  "count": 338,
   "posts": [
-    {
-      "at": "2026-12-03 13:32",
-      "topic": "호캉스 대신 별멍, 진안고원의 밤하늘",
-      "hook": "insider",
-      "cta": "recommend",
-      "text": "아는 사람만 아는 밤 9시 이후 시간대 푼다\n\n서울에서 차로 3시간 내려와 12월 첫 주 평일에 홍삼빌호텔을 잡았는데, 낮에 마이산 걸어서 다녀오고 밤 9시 반쯤 호텔 앞 잔디밭에 나가봄 ㅋㅋ 불빛이 별로 없어서 마이산 능선 위로 별이 꽉 찼고, 목도리 두르고 15분을 멍하니 서 있었음 ✨ 호캉스는 방에서 눕는 거라 생각했는데 이날은 밖이 압승이었음. 난 겨울 별멍은 멀리 산 안 올라가도 숙소 앞이면 충분하다고 봄.\n별멍할 때 같이 먹으면 좋은 따뜻한 간식 하나만 알려줘\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 283,
-      "images": [
-        "17.png",
-        "05_maisan_finland_sauna.png",
-        "hotel_new_slide3.jpg"
-      ],
-      "post_id": "17998771118995040",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgeRsPVDp4X",
-      "views": 110,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": null
-    },
     {
       "at": "2026-12-03 20:32",
       "topic": "진안 로컬 맛집과 숙소 주변 먹거리 이야기",
@@ -1154,7 +1134,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhKDR4_F0Rw",
       "views": 310,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": "ig_hotel",
       "ig_reply": "17876502939646867"
@@ -1313,7 +1293,7 @@
       ],
       "post_id": "18115050368240984",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhP854yFjnb",
-      "views": 418,
+      "views": 420,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1336,7 +1316,7 @@
       ],
       "post_id": "18587078860074670",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhRPUS8kb8f",
-      "views": 181,
+      "views": 186,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1359,17 +1339,40 @@
       ],
       "post_id": "18154078834602746",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhRxn_jDizr",
-      "views": null,
-      "replies": null,
+      "views": 46,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": null,
       "ig_reply": "18001463397116893"
+    },
+    {
+      "at": "2026-12-23 20:32",
+      "topic": "겨울 1박 여행, 사람들은 어디까지 운전해서 가는지 — 호텔 일하는 사람이 궁금한 것",
+      "hook": "insider",
+      "cta": null,
+      "shape": "ssul",
+      "voice": "staff",
+      "text": "주차장 번호판 보면 몇 시에 출발했는지 감이 옴\n\n서울 번호판은 보통 체크인 시간보다 한참 일찍 들어옴. 서울에서 3시간이니까 막히기 전에 새벽같이 나왔겠다 싶음. 객실은 아직 청소 중이라 내가 괜히 미안해지는데, 차에서 내려 마이산부터 한참 올려다보는 사람이 많아서 그 사이에 방이 준비됨.\n\n#홍삼빌호텔",
+      "len": 171,
+      "images": [
+        "54.png",
+        "35.png",
+        "30.png"
+      ],
+      "post_id": "17919610263563071",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhShsfpoRDc",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": null,
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-23 13:30"
+    "checked_at": "2026-12-23 20:30"
   }
 }
