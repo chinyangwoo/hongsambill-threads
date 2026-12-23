@@ -1,26 +1,6 @@
 {
-  "count": 336,
+  "count": 337,
   "posts": [
-    {
-      "at": "2026-12-03 08:31",
-      "topic": "서울에서 3시간, 사람 없는 조용한 여행지를 찾는 사람들에게",
-      "hook": "question",
-      "cta": "ab",
-      "text": "서울 탈출했는데 또 줄 서고 있는 사람\n\n서울에서 차로 3시간 내려와 12월 첫 주 평일 아침에 마이산 쪽으로 걸었는데, 가는 내내 마주친 사람이 딱 3명이었음 ㅋㅋ 돌탑 앞에서 사진 찍는데 내 차례 기다릴 필요도 없고 줄 설 일도 없었음 🍂 홍삼빌호텔이 마이산 도보권이라 그냥 걸어 나가면 끝이었음. 난 조용한 여행지는 너무 유명해지기 전에 가야 한다고 봄.\n너네는 A 조용한 데 vs B 북적여도 핫플, A/B로만\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 251,
-      "images": [
-        "hotel_slide2.png",
-        "56.png",
-        "42.png"
-      ],
-      "post_id": "18119186162123246",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgdvXWnj93I",
-      "views": 2667,
-      "replies": 1,
-      "views_final": true,
-      "slot": 1,
-      "cross": null
-    },
     {
       "at": "2026-12-03 13:32",
       "topic": "호캉스 대신 별멍, 진안고원의 밤하늘",
@@ -1151,7 +1131,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhJg8OND_YN",
       "views": 298,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null,
       "ig_reply": null
@@ -1333,7 +1313,7 @@
       ],
       "post_id": "18115050368240984",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhP854yFjnb",
-      "views": 417,
+      "views": 418,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1356,17 +1336,40 @@
       ],
       "post_id": "18587078860074670",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhRPUS8kb8f",
-      "views": null,
-      "replies": null,
+      "views": 181,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
       "ig_reply": null
+    },
+    {
+      "at": "2026-12-23 13:32",
+      "topic": "여행 가서 숙소를 고를 때 뭘 제일 먼저 보는지 — 호텔 일하는 사람이 궁금한 것",
+      "hook": "question",
+      "cta": null,
+      "shape": "one",
+      "voice": "staff",
+      "text": "숙소 예약 전에 별점 낮은 후기부터 읽는 사람\n우리 호텔 후기도 그렇게 읽을 텐데, 어느 줄에서 멈추는지 일하다 가끔 궁금함",
+      "len": 69,
+      "images": [
+        "69.png",
+        "KakaoTalk_261120_123035_181.jpg",
+        "홍삼빌호텔_전경_1위문구_1080.jpg"
+      ],
+      "post_id": "18154078834602746",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhRxn_jDizr",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 2,
+      "cross": null,
+      "ig_reply": "18001463397116893"
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-23 08:30"
+    "checked_at": "2026-12-23 13:30"
   }
 }
