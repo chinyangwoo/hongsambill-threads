@@ -1,26 +1,6 @@
 {
-  "count": 340,
+  "count": 341,
   "posts": [
-    {
-      "at": "2026-12-04 13:32",
-      "topic": "사람 몰리는 단풍 명소 대신 조용한 마이산 단풍",
-      "hook": "fail",
-      "cta": "tag",
-      "text": "단풍 구경 간다고 한 짓을 아직도 후회함\n\n작년 10월에 유명한 단풍 명소 간다고 주차장 진입만 2시간 기다렸는데 정작 단풍은 사람 머리 사이로 봤음 ㅋㅋ 올해는 12월 첫 주에 홍삼빌호텔 잡고 마이산까지 걸어갔더니 끝물 단풍이 조용히 남아 있었음 🍁 주차 걱정도 없고 돌탑 쪽 길도 한산했음. 난 단풍은 절정보다 끝물이 진짜 낫다고 봄.\n단풍철에 줄 서는 거 질색인 친구 한 명 태그해\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 234,
-      "images": [
-        "hotel_new_slide2.jpg",
-        "86.png",
-        "65.png"
-      ],
-      "post_id": "18131336906487721",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Dgg2idaDY-x",
-      "views": 442,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": null
-    },
     {
       "at": "2026-12-04 20:31",
       "topic": "고기만 사 오면 되는 항아리바베큐, 진안 흑돼지 구워 먹는 저녁",
@@ -1163,7 +1143,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhMoEbBEae0",
       "views": 180,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": null,
       "ig_reply": "18134162968637478"
@@ -1276,7 +1256,7 @@
       ],
       "post_id": "18587078860074670",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhRPUS8kb8f",
-      "views": 190,
+      "views": 191,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1322,7 +1302,7 @@
       ],
       "post_id": "17919610263563071",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhShsfpoRDc",
-      "views": 283,
+      "views": 284,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1345,7 +1325,7 @@
       ],
       "post_id": "18032079821932049",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhT0GqZoBT-",
-      "views": 176,
+      "views": 184,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1368,17 +1348,40 @@
       ],
       "post_id": "18140690171493058",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhUWcMbDZ14",
-      "views": null,
-      "replies": null,
+      "views": 230,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": null,
       "ig_reply": "17943812310409232"
+    },
+    {
+      "at": "2026-12-24 20:32",
+      "topic": "총지배견 천둥이의 근무 태도 — 짖지 않고 사람만 좋아하는 허스키",
+      "hook": "secret",
+      "cta": "metoo",
+      "shape": "one",
+      "voice": "staff",
+      "text": "짖는 소리가 없어서 천둥이 잘 있나 가끔 확인하러 감\n소나무 그늘에 그냥 누워 있는 걸 봐야 마음이 놓이는데, 나만 이러나?\n\n#진안여행",
+      "len": 76,
+      "images": [
+        "47.png",
+        "KakaoTalk_261120_123130_181.jpg",
+        "77.png"
+      ],
+      "post_id": "17905891047611422",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhVGe6JG9x5",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": null,
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-24 13:30"
+    "checked_at": "2026-12-24 20:30"
   }
 }
