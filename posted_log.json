@@ -1,26 +1,6 @@
 {
-  "count": 341,
+  "count": 342,
   "posts": [
-    {
-      "at": "2026-12-04 20:31",
-      "topic": "고기만 사 오면 되는 항아리바베큐, 진안 흑돼지 구워 먹는 저녁",
-      "hook": "compare",
-      "cta": "blank",
-      "text": "제주 흑돼지 웨이팅에 지쳐서 이번엔 딴 데로 갔는데\n12월 첫 주에 홍삼빌호텔 바베큐장(16~22시, 이용 무료)을 쓰려고 근처 정육점에서 진안 흑돼지만 사 들고 감 ㅋㅋ 숯 4인분 2만원 사서 항아리바베큐에 넣고 찬바람 맞으며 기다리다 뚜껑 열었는데 올라오는 김이 진짜 반칙이었음 🔥 집게도 빌려줘서 내가 한 건 고기 사 온 것뿐임. 근데 고기는 식당보다 직접 구워야 두 배 맛있다는 생각은 안 바뀜.\n고기 구울 때 제일 먼저 올리는 거: ___ 한 단어로\n#홍삼빌호텔 #진안여행 #마이산",
-      "len": 274,
-      "images": [
-        "40.png",
-        "21.png",
-        "56.png"
-      ],
-      "post_id": "17904834768387169",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DghmjrwkTJb",
-      "views": 374,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": null
-    },
     {
       "at": "2026-12-05 08:32",
       "topic": "겨울에만 여는 사우나 — 3월 30일까지라는 것",
@@ -1166,7 +1146,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhNYHAUkWtg",
       "views": 141,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": null,
       "ig_reply": null
@@ -1325,7 +1305,7 @@
       ],
       "post_id": "18032079821932049",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhT0GqZoBT-",
-      "views": 184,
+      "views": 187,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1348,7 +1328,7 @@
       ],
       "post_id": "18140690171493058",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhUWcMbDZ14",
-      "views": 230,
+      "views": 237,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1371,10 +1351,33 @@
       ],
       "post_id": "17905891047611422",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhVGe6JG9x5",
+      "views": 231,
+      "replies": 0,
+      "views_final": false,
+      "slot": 3,
+      "cross": null,
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-25 08:33",
+      "topic": "아이들이 체크인보다 견사를 먼저 찾는 풍경 (천둥이와 크루)",
+      "hook": "provoke",
+      "cta": null,
+      "shape": "ask",
+      "voice": "staff",
+      "text": "솔직히 체크인 카운터는 천둥이한테 상대가 안 됨\n\n짐은 차에 그대로 두고 소나무 쪽 견사부터 걸어가는 손님이 보통 있음. 숙소 도착하면 제일 먼저 어디부터 가?",
+      "len": 89,
+      "images": [
+        "60.png",
+        "99.png",
+        "49.png"
+      ],
+      "post_id": "18160046305549302",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhWY-LmnZyi",
       "views": null,
       "replies": null,
       "views_final": false,
-      "slot": 3,
+      "slot": 1,
       "cross": null,
       "ig_reply": null
     }
@@ -1382,6 +1385,6 @@
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-24 20:30"
+    "checked_at": "2026-12-25 08:31"
   }
 }
