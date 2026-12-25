@@ -1,29 +1,6 @@
 {
-  "count": 344,
+  "count": 345,
   "posts": [
-    {
-      "at": "2026-12-05 20:32",
-      "topic": "여행 가서 숙소를 고를 때 뭘 제일 먼저 보는지 — 호텔 일하는 사람이 궁금한 것",
-      "hook": "number",
-      "cta": null,
-      "shape": "ask",
-      "voice": "staff",
-      "text": "평점 4.6 확인하고 나면 그다음에 뭘 누르는지 궁금함\n직원끼리 방 사진 순서 정하다 매번 의견이 갈려서 묻는데, 숙소는 사진부터 넘김 리뷰부터 읽음?\n\n#국내여행",
-      "len": 91,
-      "images": [
-        "KakaoTalk_20261031_165010605_09.jpg",
-        "KakaoTalk_261120_123051_81.jpg",
-        "KakaoTalk_261120_123128_171.jpg"
-      ],
-      "post_id": "18000226635071740",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgkLXzfm7qC",
-      "views": 337,
-      "replies": 0,
-      "views_final": true,
-      "slot": 3,
-      "cross": null,
-      "ig_reply": null
-    },
     {
       "at": "2026-12-06 08:32",
       "topic": "겨울 1박 여행, 사람들은 어디까지 운전해서 가는지 — 호텔 일하는 사람이 궁금한 것",
@@ -1169,7 +1146,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhP854yFjnb",
       "views": 421,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 3,
       "cross": null,
       "ig_reply": null
@@ -1190,7 +1167,7 @@
       ],
       "post_id": "18587078860074670",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhRPUS8kb8f",
-      "views": 191,
+      "views": 192,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1213,7 +1190,7 @@
       ],
       "post_id": "18154078834602746",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhRxn_jDizr",
-      "views": 57,
+      "views": 58,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1236,7 +1213,7 @@
       ],
       "post_id": "17919610263563071",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhShsfpoRDc",
-      "views": 284,
+      "views": 285,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1259,7 +1236,7 @@
       ],
       "post_id": "18032079821932049",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhT0GqZoBT-",
-      "views": 191,
+      "views": 194,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1282,7 +1259,7 @@
       ],
       "post_id": "18140690171493058",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhUWcMbDZ14",
-      "views": 238,
+      "views": 239,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1305,7 +1282,7 @@
       ],
       "post_id": "17905891047611422",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhVGe6JG9x5",
-      "views": 239,
+      "views": 240,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1328,7 +1305,7 @@
       ],
       "post_id": "18160046305549302",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhWY-LmnZyi",
-      "views": 210,
+      "views": 220,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1351,7 +1328,7 @@
       ],
       "post_id": "18359044327269784",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhW7N-SG7cV",
-      "views": 42,
+      "views": 44,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1374,10 +1351,33 @@
       ],
       "post_id": "18423079195086641",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhXrTGHG0qV",
+      "views": 170,
+      "replies": 0,
+      "views_final": false,
+      "slot": 3,
+      "cross": null,
+      "ig_reply": null
+    },
+    {
+      "at": "2026-12-26 08:32",
+      "topic": "장작 사우나에 불 지피는 일 — 일하는 사람 쪽에서 본 사우나",
+      "hook": "question",
+      "cta": "debate",
+      "shape": "list",
+      "voice": "staff",
+      "text": "사우나 들어가자마자 온도계부터 보는 사람\n장작은 스위치가 없어서 불 붙이고 한참 지켜봐야 함\n배럴 안쪽이 데워지면서 나무가 딱딱 소리를 냄\n옷에 연기 냄새 배는 건 내 몫인데 뭐, 그것도\n장작 사우나는 기다리는 시간까지 한 세트라고 생각하는데 전기가 낫다는 사람 없어?\n#국내여행",
+      "len": 156,
+      "images": [
+        "78.png",
+        "91.png",
+        "KakaoTalk_261120_123106_01.jpg"
+      ],
+      "post_id": "18120142742278668",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhY9sfEiR8V",
       "views": null,
       "replies": null,
       "views_final": false,
-      "slot": 3,
+      "slot": 1,
       "cross": null,
       "ig_reply": null
     }
@@ -1385,6 +1385,6 @@
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-25 20:30"
+    "checked_at": "2026-12-26 08:30"
   }
 }
