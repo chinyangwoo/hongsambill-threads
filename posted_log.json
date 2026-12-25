@@ -1,29 +1,6 @@
 {
-  "count": 342,
+  "count": 343,
   "posts": [
-    {
-      "at": "2026-12-05 08:32",
-      "topic": "겨울에만 여는 사우나 — 3월 30일까지라는 것",
-      "hook": "insider",
-      "cta": null,
-      "shape": "ask",
-      "voice": "staff",
-      "text": "장작 사우나 언제까지 하냐는 질문이 은근 자주 나옴\n3월 30일이 마지막인데 난 솔직히 바람 풀린 3월 저녁이 제일 좋아 보임\n장작 사우나는 몇 월에 제일 땡겨?",
-      "len": 90,
-      "images": [
-        "6.png",
-        "KakaoTalk_261120_123107_11.jpg",
-        "28.png"
-      ],
-      "post_id": "17900530890682691",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Dgi4-Afl3-L",
-      "views": 788,
-      "replies": 0,
-      "views_final": true,
-      "slot": 1,
-      "cross": null,
-      "ig_reply": null
-    },
     {
       "at": "2026-12-05 13:32",
       "topic": "구글 리뷰를 읽는 직원의 마음 (4.6점)",
@@ -1169,7 +1146,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhOqfeaiYm2",
       "views": 418,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null,
       "ig_reply": null
@@ -1305,7 +1282,7 @@
       ],
       "post_id": "18032079821932049",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhT0GqZoBT-",
-      "views": 187,
+      "views": 191,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1328,7 +1305,7 @@
       ],
       "post_id": "18140690171493058",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhUWcMbDZ14",
-      "views": 237,
+      "views": 238,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1351,7 +1328,7 @@
       ],
       "post_id": "17905891047611422",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhVGe6JG9x5",
-      "views": 231,
+      "views": 237,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1374,17 +1351,40 @@
       ],
       "post_id": "18160046305549302",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhWY-LmnZyi",
-      "views": null,
-      "replies": null,
+      "views": 204,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
       "ig_reply": null
+    },
+    {
+      "at": "2026-12-25 13:32",
+      "topic": "바베큐장을 처음 쓰는 손님들이 자주 놓치는 것 — 고기는 직접 사 와야 한다는 것",
+      "hook": "insider",
+      "cta": "recommend",
+      "shape": "one",
+      "voice": "staff",
+      "text": "바베큐장은 있는데 고기는 없다는 말에 표정이 바뀌는 손님이 있음\n숯이랑 집게는 우리가 챙기는데 고기는 각자 몫이라, 장 볼 때 제일 먼저 카트에 넣는 거 뭐임?",
+      "len": 89,
+      "images": [
+        "26.png",
+        "KakaoTalk_261120_123125_131.jpg",
+        "KakaoTalk_20261031_165010605_01.jpg"
+      ],
+      "post_id": "18359044327269784",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhW7N-SG7cV",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 2,
+      "cross": null,
+      "ig_reply": "18043207688888429"
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-25 08:31"
+    "checked_at": "2026-12-25 13:30"
   }
 }
