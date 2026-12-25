@@ -1,29 +1,6 @@
 {
-  "count": 343,
+  "count": 344,
   "posts": [
-    {
-      "at": "2026-12-05 13:32",
-      "topic": "구글 리뷰를 읽는 직원의 마음 (4.6점)",
-      "hook": "twist",
-      "cta": "metoo",
-      "shape": "ssul",
-      "voice": "staff",
-      "text": "리뷰 알림 오면 프런트에서 괜히 등을 돌림\n\n4.6이라는 숫자는 손님한테 그냥 숫자인데 우리는 소수점 아래를 자꾸 들여다봄. 별 다섯 개는 읽고 바로 넘기면서 글자 없이 별 네 개만 찍힌 건 세 번쯤 다시 봄. 뭘 놓쳤나 싶어서 수건부터 주차선까지 머릿속으로 한 바퀴 돌고 있음. 남이 찍은 별 하나 때문에 혼자 이러는 거 나만 그럼?\n\n#전북여행",
-      "len": 194,
-      "images": [
-        "KakaoTalk_261120_123104_281.jpg",
-        "KakaoTalk_261120_123016_41.jpg",
-        "KakaoTalk_261120_123012_21.jpg"
-      ],
-      "post_id": "18107642333529754",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/DgjbTbHlXed",
-      "views": 315,
-      "replies": 0,
-      "views_final": true,
-      "slot": 2,
-      "cross": null,
-      "ig_reply": null
-    },
     {
       "at": "2026-12-05 20:32",
       "topic": "여행 가서 숙소를 고를 때 뭘 제일 먼저 보는지 — 호텔 일하는 사람이 궁금한 것",
@@ -1169,7 +1146,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhPM3GZIUm_",
       "views": 48,
       "replies": 1,
-      "views_final": false,
+      "views_final": true,
       "slot": 2,
       "cross": null,
       "ig_reply": "18104741348427969"
@@ -1328,7 +1305,7 @@
       ],
       "post_id": "17905891047611422",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhVGe6JG9x5",
-      "views": 237,
+      "views": 239,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1351,7 +1328,7 @@
       ],
       "post_id": "18160046305549302",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhWY-LmnZyi",
-      "views": 204,
+      "views": 210,
       "replies": 0,
       "views_final": false,
       "slot": 1,
@@ -1374,17 +1351,40 @@
       ],
       "post_id": "18359044327269784",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhW7N-SG7cV",
-      "views": null,
-      "replies": null,
+      "views": 42,
+      "replies": 1,
       "views_final": false,
       "slot": 2,
       "cross": null,
       "ig_reply": "18043207688888429"
+    },
+    {
+      "at": "2026-12-25 20:32",
+      "topic": "항아리바베큐가 딱 1대라서 생기는 일",
+      "hook": "number",
+      "cta": null,
+      "shape": "ask",
+      "voice": "staff",
+      "text": "직화구이기는 3대인데 다들 항아리 1대부터 쳐다봄\n뚜껑 열리는 걸 구경하는 건지 나는 아직도 잘 모르겠음.\n고기 굽는다면 항아리랑 직화 중에 어디로 가겠음?\n#전북여행",
+      "len": 93,
+      "images": [
+        "74.png",
+        "19.png",
+        "KakaoTalk_261120_123052_101.jpg"
+      ],
+      "post_id": "18423079195086641",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhXrTGHG0qV",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 3,
+      "cross": null,
+      "ig_reply": null
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-25 13:30"
+    "checked_at": "2026-12-25 20:30"
   }
 }
