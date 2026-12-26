@@ -1,29 +1,6 @@
 {
-  "count": 345,
+  "count": 346,
   "posts": [
-    {
-      "at": "2026-12-06 08:32",
-      "topic": "겨울 1박 여행, 사람들은 어디까지 운전해서 가는지 — 호텔 일하는 사람이 궁금한 것",
-      "hook": "fail",
-      "cta": null,
-      "shape": "ssul",
-      "voice": "staff",
-      "text": "트렁크에 집게까지 싣고 오는 분이 은근 많음\n\n짐 내려드리다 보면 아이스박스 옆에 집게가 비닐에 돌돌 싸여 있을 때가 있음. 바베큐장 도구는 빌려드려서 안 들고 와도 되는데, 그 말을 할 타이밍은 보통 이미 지나 있음. 멀리서 운전해 온 차라 괜히 짐 하나라도 덜어드리고 싶어짐. 숯은 4인분 2만원에 팔고 있어서 그것도 안 챙겨도 됨.\n\n#진안여행",
-      "len": 195,
-      "images": [
-        "C안 · 페이스북 게시용 1080×1080@1x.png",
-        "KakaoTalk_261120_123051_81.jpg",
-        "KakaoTalk_261120_123107_11.jpg"
-      ],
-      "post_id": "18116478338622280",
-      "permalink": "https://www.threads.com/@hongsamhotel/post/Dgldyqgkd21",
-      "views": 208,
-      "replies": 0,
-      "views_final": true,
-      "slot": 1,
-      "cross": null,
-      "ig_reply": null
-    },
     {
       "at": "2026-12-06 13:32",
       "topic": "체크인할 때 손님들이 제일 먼저 묻는 것 — 마이산까지 걸어갈 수 있냐는 질문",
@@ -1169,7 +1146,7 @@
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhRPUS8kb8f",
       "views": 192,
       "replies": 0,
-      "views_final": false,
+      "views_final": true,
       "slot": 1,
       "cross": null,
       "ig_reply": null
@@ -1328,7 +1305,7 @@
       ],
       "post_id": "18359044327269784",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhW7N-SG7cV",
-      "views": 44,
+      "views": 45,
       "replies": 1,
       "views_final": false,
       "slot": 2,
@@ -1351,7 +1328,7 @@
       ],
       "post_id": "18423079195086641",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhXrTGHG0qV",
-      "views": 170,
+      "views": 173,
       "replies": 0,
       "views_final": false,
       "slot": 3,
@@ -1374,17 +1351,40 @@
       ],
       "post_id": "18120142742278668",
       "permalink": "https://www.threads.com/@hongsamhotel/post/DhY9sfEiR8V",
-      "views": null,
-      "replies": null,
+      "views": 384,
+      "replies": 0,
       "views_final": false,
       "slot": 1,
       "cross": null,
       "ig_reply": null
+    },
+    {
+      "at": "2026-12-26 13:32",
+      "topic": "사우나는 도착하자마자 시간부터 잡으라고 말하는 이유 (예약순, 22시 마감)",
+      "hook": "twist",
+      "cta": null,
+      "shape": "one",
+      "voice": "staff",
+      "text": "체크인하다 말고 사우나 시간부터 잡자고 하면 내 말이 빨라짐\n2인용 텐트는 2개고 22시에 닫으니까 짐은 이따 풀어도 되는데 자리는 이따 없을 수 있음",
+      "len": 84,
+      "images": [
+        "KakaoTalk_20261031_165010605.jpg",
+        "KakaoTalk_261120_123107_11.jpg",
+        "16.png"
+      ],
+      "post_id": "18189717976429453",
+      "permalink": "https://www.threads.com/@hongsamhotel/post/DhZgAupEX1m",
+      "views": null,
+      "replies": null,
+      "views_final": false,
+      "slot": 2,
+      "cross": null,
+      "ig_reply": "18118953128269962"
     }
   ],
   "account": {
     "username": "hongsamhotel",
     "id_match": true,
-    "checked_at": "2026-12-26 08:30"
+    "checked_at": "2026-12-26 13:30"
   }
 }
