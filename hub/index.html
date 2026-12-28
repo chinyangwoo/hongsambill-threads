@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>B.O.M 홍삼빌호텔 — 마이산을 봄.</title>
+<meta name="description" content="Breath Of Maisan. 전북 진안 마이산 바로 앞, 홍삼빌호텔. 인스타그램, 스레드, 진안사우나, 전화 예약 1661-3889.">
+<link rel="canonical" href="https://www.hongsamhotel.kr/">
+<meta property="og:title" content="B.O.M 홍삼빌호텔 — 마이산을 봄.">
+<meta property="og:description" content="마이산 바로 앞 호텔. 겨울 장작 사우나 운영 중. 예약 1661-3889">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bom-maisan.netlify.app/">
+<meta property="og:site_name" content="홍삼빌호텔 B.O.M">
+<meta property="og:image" content="https://bom-maisan.netlify.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="안개 낀 마이산 두 봉우리와 '마이산을 봄.' 글씨">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E7ECEA">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+  /* 안개 낀 마이산에서 가져온 색 — 안개, 바위, 이끼, 소나무 */
+  :root {
+    --mist: #E7ECEA;
+    --mist-deep: #D5DDDA;
+    --rock: #26302F;
+    --rock-soft: #5E6B69;
+    --moss: #3F5E4F;
+    --pine: #22392F;
+    --serif: "Gowun Batang", "Nanum Myeongjo", serif;
+    --sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--mist);
+    color: var(--rock);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.55;
+    word-break: keep-all;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--moss); outline-offset: 3px; }
+
+  /* ── 산: 사진이 화면을 채우고, 아래쪽이 안개색으로 녹아 페이지와 이어진다 ── */
+  /* 휴대폰: 사진은 위쪽 띠(--ph 높이)에만 두고, 제목은 그 아래 안개 속에 둔다 → 봉우리를 가리지 않음 */
+  .peak {
+    --ph: 118vw;
+    position: relative;
+    background: var(--mist) url("maisan_hero.jpg") 47.5% 0 / auto var(--ph) no-repeat;
+    padding: calc(var(--ph) - 56px) 24px 28px;
+    color: #fff;
+  }
+  .peak::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background:
+      linear-gradient(180deg, rgba(38,48,47,0.28) 0, rgba(38,48,47,0) 120px),
+      linear-gradient(180deg, rgba(231,236,234,0) calc(var(--ph) - 150px), var(--mist) calc(var(--ph) - 8px));
+  }
+  .mark { position: absolute; z-index: 1; top: max(20px, env(safe-area-inset-top)); left: 24px; }
+  .title { position: relative; z-index: 1; }
+  .mark { display: flex; align-items: baseline; gap: 10px; font-size: 13px; letter-spacing: 0.02em; }
+  .mark b { font-family: var(--serif); font-size: 19px; font-weight: 700; letter-spacing: 0.08em; }
+  .mark span { opacity: 0.85; }
+  .title { color: var(--rock); }
+  .title h1 {
+    font-family: var(--serif); font-weight: 700;
+    font-size: clamp(52px, 16vw, 84px); line-height: 1.02; letter-spacing: -0.03em;
+    margin: 0;
+  }
+  .title p { margin: 12px 0 0; font-size: 15px; color: var(--rock-soft); }
+
+  /* ── 아래: 조용한 목록. 카드 대신 가는 선으로 나눈 줄 ── */
+  main { padding: 4px 24px 40px; max-width: 520px; }
+
+  .week {
+    display: none; text-decoration: none;
+    margin: 0 0 28px; padding: 2px 0 2px 16px;
+    border-left: 2px solid var(--moss);
+    font-family: var(--serif);
+  }
+  .week small { display: block; font-family: var(--sans); font-size: 13px; color: var(--moss); margin-bottom: 2px; }
+  .week strong { display: block; font-size: 20px; line-height: 1.35; font-weight: 700; }
+  .week em { display: block; font-style: normal; font-size: 14px; color: var(--rock-soft); margin-top: 4px; }
+
+  .call {
+    display: flex; justify-content: space-between; align-items: center;
+    text-decoration: none; color: var(--mist);
+    background: var(--pine);
+    border-radius: 999px;
+    padding: 17px 24px;
+    font-size: 17px; font-weight: 600;
+  }
+  .call span:last-child { font-family: var(--serif); font-size: 19px; letter-spacing: 0.02em; }
+  .call:active { background: var(--rock); }
+
+  .ways { list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--mist-deep); }
+  .ways li { border-bottom: 1px solid var(--mist-deep); }
+  .ways a {
+    display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 16px;
+    padding: 18px 2px; text-decoration: none; min-height: 72px;
+  }
+  .ways .name { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; }
+  .ways .what { grid-column: 1; font-size: 14px; color: var(--rock-soft); margin-top: 2px; }
+  .ways .at { grid-row: 1 / span 2; grid-column: 2; font-family: var(--serif); font-size: 14px; color: var(--moss); }
+  .ways a:active .name { color: var(--moss); }
+
+  footer { margin-top: 36px; font-size: 13px; color: var(--rock-soft); line-height: 1.7; }
+  footer a { text-decoration-color: var(--mist-deep); text-underline-offset: 3px; }
+
+  /* 한 번만 움직인다: 처음 열릴 때 제목이 안개 속에서 떠오른다 */
+  @media (prefers-reduced-motion: no-preference) {
+    .title { animation: rise 1.4s cubic-bezier(.2,.7,.2,1) both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+  }
+
+  /* 넓은 화면: 산은 왼쪽에 고정, 오른쪽에서 길을 고른다 */
+  @media (min-width: 900px) {
+    body { display: grid; grid-template-columns: 1.15fr 1fr; min-height: 100vh; }
+    .peak {
+      position: sticky; top: 0; height: 100vh; padding: 40px 48px 48px;
+      background: var(--mist-deep) url("maisan_hero.jpg") 47.5% 60% / cover no-repeat;
+      display: flex; flex-direction: column; justify-content: flex-end;
+    }
+    .mark { top: 40px; left: 48px; }
+    .peak::after { background: linear-gradient(180deg, rgba(38,48,47,0.28) 0%, rgba(38,48,47,0) 22%), linear-gradient(90deg, rgba(231,236,234,0) 60%, rgba(231,236,234,0.55) 100%), linear-gradient(180deg, rgba(231,236,234,0) 55%, rgba(231,236,234,0.8) 100%); }
+    main { padding: 18vh 56px 56px; align-self: start; }
+  }
+</style>
+</head>
+<body>
+  <header class="peak" role="img" aria-label="구름에 반쯤 잠긴 마이산 암마이봉과 수마이봉">
+    <div class="mark"><b>B.O.M</b><span>Breath Of Maisan</span></div>
+    <div class="title">
+      <h1>마이산을<br>봄.</h1>
+      <p>홍삼빌호텔, 전북 진안 마이산 바로 앞</p>
+    </div>
+  </header>
+
+  <main>
+    <a class="week" id="week" href="#" data-target="banner">
+      <small>이번 주</small>
+      <strong id="week-title"></strong>
+      <em id="week-where"></em>
+    </a>
+
+    <a class="call" href="tel:16613889" data-target="call">
+      <span>전화로 예약</span><span>1661-3889</span>
+    </a>
+
+    <ul class="ways">
+      <li data-src="ig"><a href="https://www.instagram.com/hongsamhotel/" data-target="ig" rel="noopener">
+        <span class="name">인스타그램</span><span class="what">마이산이 보이는 객실과 사계절</span><span class="at">@hongsamhotel</span></a></li>
+      <li data-src="th"><a href="https://www.threads.com/@hongsamhotel" data-target="th" rel="noopener">
+        <span class="name">스레드</span><span class="what">총지배견 천둥이와 호텔 뒷이야기</span><span class="at">@hongsamhotel</span></a></li>
+      <li data-src="sa"><a href="https://www.threads.com/@jinan.sauna" data-target="sa" rel="noopener">
+        <span class="name">진안사우나</span><span class="what">잔디밭 장작 배럴 사우나, 1박 패키지 99,000원</span><span class="at">@jinan.sauna</span></a></li>
+      <li data-src="fb"><a href="https://www.facebook.com/1370592286129185" data-target="fb" rel="noopener">
+        <span class="name">페이스북</span><span class="what">오시는 길과 시설 안내</span><span class="at">홍삼빌호텔</span></a></li>
+      <li><a href="https://www.hongsamhotel.kr/" data-target="site" rel="noopener">
+        <span class="name">채팅으로 문의</span><span class="what">카카오톡, 네이버톡톡, 위챗 상담</span><span class="at">홈페이지</span></a></li>
+    </ul>
+
+    <footer>
+      전북 진안군 진안읍 외사양길 16-14<br>
+      <a href="https://www.hongsamhotel.kr/">www.hongsamhotel.kr</a>
+    </footer>
+  </main>
+
+<script>
+(function () {
+  var API = "https://keudubzdzechqommscxq.supabase.co/rest/v1/rpc/";
+  var KEY = "sb_publishable_2Txh41lZBqgt7V0GShux7Q_cQJTUaDM";
+  var SOURCES = ["ig", "th", "sa", "fb"];
+  var CH_TO_SRC = { ig_hotel: "ig", threads_hotel: "th", threads_sauna: "sa" };
+  var NAME = { ig: "인스타그램", th: "스레드 @hongsamhotel", sa: "진안사우나" };
+  var URL_OF = {
+    ig: "https://www.instagram.com/hongsamhotel/",
+    th: "https://www.threads.com/@hongsamhotel",
+    sa: "https://www.threads.com/@jinan.sauna"
+  };
+
+  // 어느 계정에서 왔는지 (?from=ig|th|sa|fb). 같은 방문 동안은 유지.
+  var source = "direct";
+  try {
+    var q = new URLSearchParams(location.search).get("from");
+    if (q && SOURCES.indexOf(q) >= 0) { source = q; sessionStorage.setItem("bom_from", q); }
+    else { var s = sessionStorage.getItem("bom_from"); if (s && SOURCES.indexOf(s) >= 0) source = s; }
+  } catch (e) {}
+
+  // 출발 계정과 같은 줄은 숨긴다
+  if (source !== "direct") {
+    var same = document.querySelector('.ways li[data-src="' + source + '"]');
+    if (same) same.style.display = "none";
+  }
+
+  function rpc(name, body, keepalive) {
+    return fetch(API + name, {
+      method: "POST", keepalive: !!keepalive,
+      headers: { "apikey": KEY, "Authorization": "Bearer " + KEY, "Content-Type": "application/json" },
+      body: JSON.stringify(body)
+    });
+  }
+
+  // 누르면 기록만 보내고 바로 이동 (기록 실패해도 이동은 된다). 이름·기기·IP는 저장하지 않는다.
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest("a[data-target]");
+    if (!a) return;
+    try { rpc("sns_hub_click", { p_source: source, p_target: a.getAttribute("data-target") }, true); } catch (e) {}
+  });
+
+  // 이번 주: 창고의 주간 캘린더를 읽어 표시. 없거나 실패하면 숨긴 채로 둔다.
+  try {
+    rpc("sns_context", { p_channel: "hub" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        var w = d && d.week;
+        if (!w || !w.theme_title) return;
+        var src = CH_TO_SRC[w.special_channel];
+        if (!src || src === source) return;
+        document.getElementById("week-title").textContent = w.theme_title;
+        document.getElementById("week-where").textContent = NAME[src] + "에서 먼저 공개합니다";
+        var b = document.getElementById("week");
+        b.href = URL_OF[src];
+        b.style.display = "block";
+      })
+      .catch(function () {});
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>

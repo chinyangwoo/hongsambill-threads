@@ -1,0 +1,37 @@
+# 조식이 들어간 기존 게시물 정리 (대표 지시 2026-12-28). 수동 실행 전용.
+name: 조식 게시물 정리
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = 찾기만, false = 삭제"
+        required: false
+        default: "true"
+        type: string
+      channels:
+        description: "threads,instagram,facebook 중 쉼표로"
+        required: false
+        default: "threads,instagram,facebook"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 조식 게시물 찾기·삭제
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          CHANNELS: ${{ inputs.channels }}
+        run: python delete_breakfast_posts.py
